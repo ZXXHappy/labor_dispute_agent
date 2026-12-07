@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818b287dfc018b50e301d94b58",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818b287dfc018b50e301d94b58",
+      "ossFile": {
+        "ossWordPath": "prod/20230927/b5a347400a6e464288498c969618d0d6.docx",
+        "ossWordOfdPath": "prod/20230927/b5a347400a6e464288498c969618d0d6.ofd",
+        "ossWordOfdSize": 150296,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818b287dfc018b50e301d94b58",
+          "title": "内蒙古自治区就业促进条例",
+          "gbrq": "2023-09-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127ebf13f2ba2",
+          "title": "内蒙古自治区就业促进条例",
+          "gbrq": "2011-11-21",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a4639018f6088ffdd10ae",
+          "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第十四号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018f614789a51291",
+          "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区就业促进条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018f6089148f10fa",
+          "title": "关于《内蒙古自治区就业促进条例（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018f6089285d10b4",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区就业促进条例（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2023-09-27",
+      "sxrq": "2023-12-01",
+      "title": "内蒙古自治区就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "839aa2313b1eb389294cd58bff9916b2d67eada90ed787dd6d0c809978167863"
+}

@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f12760193ec6834103779",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f12760193ec6834103779",
+      "ossFile": {
+        "ossWordPath": "prod/20241129/bd81467a099f4a3bab4df50c7b1b8972.docx",
+        "ossWordOfdPath": "prod/20241129/bd81467a099f4a3bab4df50c7b1b8972.ofd",
+        "ossWordOfdSize": 162710,
+        "ossPdfPath": "prod/20241129/1fa8019dec534c30b7efc95f5333bd8e.pdf",
+        "ossPdfOfdPath": "prod/20241129/1fa8019dec534c30b7efc95f5333bd8e.ofd",
+        "ossPdfOfdSize": 735158
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b019401f115770754",
+          "title": "辽宁省人力资源市场条例的公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019401f109ad074c",
+          "title": "辽宁省人力资源市场条例的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019401f1042f07c3",
+          "title": "辽宁省人力资源市场条例修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019401f0fd910743",
+          "title": "辽宁省人力资源市场条例审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019401f11b950757",
+          "title": "辽宁省人力资源市场条例修改意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": "2024-11-29",
+      "sxrq": "2025-02-01",
+      "title": "辽宁省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "37a1b505110e06e45b054c53d622a7f17516e67b1979e0fe466c7842838dd61b"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127c6d81807aa",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127c6d81807aa",
+      "ossFile": {
+        "ossWordPath": "prod/20100325/23c1b28b8dca40f3b44c06dfb3d046c9.doc",
+        "ossWordOfdPath": "prod/20100325/23c1b28b8dca40f3b44c06dfb3d046c9.ofd",
+        "ossWordOfdSize": 106231,
+        "ossPdfPath": "prod/20100325/5b77ff80c69c4ce399d2ed654bda1f20.pdf",
+        "ossPdfOfdPath": "prod/20100325/5b77ff80c69c4ce399d2ed654bda1f20.ofd",
+        "ossPdfOfdSize": 1532564
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2010-03-25",
+      "sxrq": null,
+      "title": "内蒙古自治区劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c5b4c48389c6da6b6ad80ab3be6c46213f3197bd08ea27d5c05c7554b15476c0"
+}

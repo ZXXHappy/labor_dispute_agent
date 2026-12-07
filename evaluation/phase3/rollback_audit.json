@@ -1,0 +1,95 @@
+{
+  "collection": "labor_law_v3_1024",
+  "rows": 276,
+  "backup_sha256": "fe82bbb7558664f42cc1b4d7695431eb6f4fdf53a52f101939541e1f2f0b1c15",
+  "restore_collection": "test_phase3_rollback_acc8c7ce7fb04b8d9457f99d366ba520",
+  "restore_full_fields_equal": true,
+  "embedding_calls": 0,
+  "assets": [
+    {
+      "path": "data/docxs/中华人民共和国劳动争议调解仲裁法_20071229.docx",
+      "bytes": 25649,
+      "sha256": "9bc113c9324fd4ba1b0569b8545e8e3e7b8022554a54eb6029616f38c2ff495c"
+    },
+    {
+      "path": "data/docxs/中华人民共和国劳动合同法_20121228.docx",
+      "bytes": 35403,
+      "sha256": "ede08615cfea42f23c6650c852cd5a3a7641bd176c12b2d34428cce5822938dc"
+    },
+    {
+      "path": "data/docxs/工伤保险条例_20101220.docx",
+      "bytes": 27214,
+      "sha256": "4c68623fbe60b6d86d50e793d8f3e48f9775d81b2121c3bf41c306bbbad83dad"
+    },
+    {
+      "path": "data/txts/中华人民共和国劳动合同法实施条例.txt",
+      "bytes": 12921,
+      "sha256": "69e7ca5ab5299350f61e92745ab1a8cb6a2690e75839b7aac7d38ea5f35fa6f5"
+    },
+    {
+      "path": "data/txts/企业职工患病或非因工负伤医疗期规定.txt",
+      "bytes": 2573,
+      "sha256": "de026e19592fde6247670408b850e21c7b267771c9d0de534c5a5b854c92de9b"
+    },
+    {
+      "path": "data/txts/职工带薪年休假条例.txt",
+      "bytes": 2996,
+      "sha256": "83bd0635936045a089582befb93a5d6b0dd165f90e068303e44aa72d58b72b39"
+    },
+    {
+      "path": "data/vector/bailian/text-embedding-v3/chroma.sqlite3",
+      "bytes": 2830336,
+      "sha256": "f7937d8709a34f583c38233f947bb38775f3fec013af821c630c935fae44ea1d"
+    },
+    {
+      "path": "data/vector/bailian/text-embedding-v3/6b329433-54c1-4603-9ec6-59c3be390b62/data_level0.bin",
+      "bytes": 423600,
+      "sha256": "b64863699cab94a9df09ea6783bffa0499d1e71bdddb0a4c6e380f3547daee15"
+    },
+    {
+      "path": "data/vector/bailian/text-embedding-v3/6b329433-54c1-4603-9ec6-59c3be390b62/header.bin",
+      "bytes": 100,
+      "sha256": "bf12d4486518c7addf488cb4854526902c78e91951990e1e2f4e055cec814e5d"
+    },
+    {
+      "path": "data/vector/bailian/text-embedding-v3/6b329433-54c1-4603-9ec6-59c3be390b62/length.bin",
+      "bytes": 400,
+      "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+    },
+    {
+      "path": "data/vector/bailian/text-embedding-v3/6b329433-54c1-4603-9ec6-59c3be390b62/link_lists.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/vector/local/chroma.sqlite3",
+      "bytes": 4091904,
+      "sha256": "8a14390d48933f5675bfac8c35bde53d83792f11c111f660763cfb8c6d2727fe"
+    },
+    {
+      "path": "data/vector/local/f761ad27-e7ea-4da6-b698-8a8e3ccd0bee/data_level0.bin",
+      "bytes": 1019008,
+      "sha256": "e71ee634464202da18f5cddd8b4ee36e51202eb53e7b43e130537f87a8a2012b"
+    },
+    {
+      "path": "data/vector/local/f761ad27-e7ea-4da6-b698-8a8e3ccd0bee/header.bin",
+      "bytes": 100,
+      "sha256": "b118afc334fcc376a4a1024f24c43515a149164563c0dcd2c2ac4e584646a168"
+    },
+    {
+      "path": "data/vector/local/f761ad27-e7ea-4da6-b698-8a8e3ccd0bee/index_metadata.pickle",
+      "bytes": 23956,
+      "sha256": "fc74a467eedceaffafccab8ca11a120c581231cf85da3b56c71972c10b3a86df"
+    },
+    {
+      "path": "data/vector/local/f761ad27-e7ea-4da6-b698-8a8e3ccd0bee/length.bin",
+      "bytes": 2432,
+      "sha256": "701a51bc3833529a5a9b3de5fe512e98a1ce6aed89464a8730f437aabc9748fc"
+    },
+    {
+      "path": "data/vector/local/f761ad27-e7ea-4da6-b698-8a8e3ccd0bee/link_lists.bin",
+      "bytes": 5016,
+      "sha256": "5736d26528b2da989d01b8e41b8d6a933d6c58b3ebc5ef31a59c9937ea2459cf"
+    }
+  ]
+}

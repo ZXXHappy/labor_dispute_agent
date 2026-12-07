@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5ba681ce0d40168500364bb0bb7",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5ba681ce0d40168500364bb0bb7",
+      "ossFile": {
+        "ossWordPath": "prod/20181130/f23bbd110def42b08cf223009e3173e8.docx",
+        "ossWordOfdPath": "prod/20181130/f23bbd110def42b08cf223009e3173e8.ofd",
+        "ossWordOfdSize": 138493,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2018-11-30",
+      "sxrq": "2019-03-01",
+      "title": "陕西省企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d321ab7664b21220a98cad1a92a9ea720ee84a64896817499d244b0296c07779"
+}

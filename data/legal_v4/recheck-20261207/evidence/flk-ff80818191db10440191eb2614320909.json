@@ -1,0 +1,6 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818191db10440191eb2614320909",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+}

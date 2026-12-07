@@ -1,0 +1,44 @@
+{
+  "tables": {
+    "case_commits": {
+      "count": 6,
+      "original_rows_preserved": 4,
+      "sha256": "e6a6758897d7e632f7d87ebc92cf2fb942aa26058273f33fb3af6f6cbba71891"
+    },
+    "case_turns": {
+      "count": 8,
+      "original_rows_preserved": 5,
+      "sha256": "5c54de72e9f4eece37730a6448938e4e49461abb44abc8cc372bd7d8b7a3db1e"
+    },
+    "cases": {
+      "count": 13,
+      "original_rows_preserved": 11,
+      "sha256": "02f41f16e0022d8c226c270a335ea13591fe1ab635749a7434204aebebaa7004"
+    },
+    "turn_events": {
+      "count": 132,
+      "original_rows_preserved": 81,
+      "sha256": "2818f7e95fec84d1f23f45ab2251558ac09613111f03d92ef462215568c63c24"
+    }
+  },
+  "grants": [
+    "GRANT USAGE ON *.* TO `labor_app`@`%`",
+    "GRANT SELECT, INSERT, UPDATE, DELETE ON `labor\\_business`.* TO `labor_app`@`%`"
+  ],
+  "checkpoint": {
+    "checkpoints": {
+      "original_rows_preserved": 205,
+      "current_rows": 232
+    },
+    "writes": {
+      "original_rows_preserved": 506,
+      "current_rows": 587
+    }
+  },
+  "configuration": {
+    "collection": "labor_law_v4_1024",
+    "business_database": "labor_business",
+    "checkpoint_backend": "sqlite"
+  },
+  "mysql_restart_verified": true
+}

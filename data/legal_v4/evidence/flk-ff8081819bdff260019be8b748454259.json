@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819bdff260019be8b748454259",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819bdff260019be8b748454259",
+      "ossFile": {
+        "ossWordPath": "prod/20260115/c6229c8110fe4a13b1285a7d47f9bd26.docx",
+        "ossWordOfdPath": "prod/20260115/c6229c8110fe4a13b1285a7d47f9bd26.ofd",
+        "ossWordOfdSize": 152867,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819bdff260019be8b748454259",
+          "title": "海南省实施《中华人民共和国就业促进法》办法",
+          "gbrq": "2026-01-15",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161280048394194",
+          "title": "海南省实施《中华人民共和国就业促进法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "bd0303c3731d4a6b96cdd039a0eafa56",
+          "title": "海南省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "972b7130cd45470b9701f6fb5ef83345",
+          "title": "海南省人民代表大会常务委员会关于修改《海南经济特区公共信息标志标准化管理规定》等七件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "87e7f0dbef0e4fa992df5f018da127bd",
+          "title": "关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的起草说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "e6bbe45793814af099c22f8829991543",
+          "title": "海南省人大常委会法制工作委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》的审查意见",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "91f56546798942708128763c41641b47",
+          "title": "海南省人大法制委员会关于《〈海南经济特区公共信息标志标准化管理规定〉等七件法规的修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2026-01-15",
+      "sxrq": "2026-01-15",
+      "title": "海南省实施《中华人民共和国就业促进法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "21e94f29365d9d1953d55fd480e366ec84cd735be96975f8cdf71678f06212da"
+}

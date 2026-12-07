@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161285bdb791b29",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161285bdb791b29",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/2ee0933010704843ba27e580a13089a9.docx",
+        "ossWordOfdPath": "prod/19700101/2ee0933010704843ba27e580a13089a9.ofd",
+        "ossWordOfdSize": 126107,
+        "ossPdfPath": "prod/19700101/4728563a14784a6990c1f0a4fc0548f3.pdf",
+        "ossPdfOfdPath": "prod/19700101/4728563a14784a6990c1f0a4fc0548f3.ofd",
+        "ossPdfOfdSize": 230731
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "上海市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "上海市集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c7c43180c8d70ef55f50a2723b847a1ffd5cd8ce3c98dcfff7ebcc938743235b"
+}

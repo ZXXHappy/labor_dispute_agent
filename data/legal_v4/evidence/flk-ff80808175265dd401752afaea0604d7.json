@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808175265dd401752afaea0604d7",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808175265dd401752afaea0604d7",
+      "ossFile": {
+        "ossWordPath": "prod/20200924/ab8966ba992944bb86f27fa2409da120.docx",
+        "ossWordOfdPath": "prod/20200924/ab8966ba992944bb86f27fa2409da120.ofd",
+        "ossWordOfdSize": 143616,
+        "ossPdfPath": "prod/20200924/e9b37f58102145e38e9190fad3fbc0be.pdf",
+        "ossPdfOfdPath": "prod/20200924/e9b37f58102145e38e9190fad3fbc0be.ofd",
+        "ossPdfOfdSize": 1186072
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80808175265dd401752afaea0604d7",
+          "title": "浙江省工伤保险条例",
+          "gbrq": "2020-09-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161282b23356e1a",
+          "title": "浙江省工伤保险条例",
+          "gbrq": "2017-09-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2020-09-24",
+      "sxrq": "2020-09-24",
+      "title": "浙江省工伤保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "2b31856709efbdacd37fdcb507fb9778ab6891c97dfc10cf7c9c45cca0308c5d"
+}

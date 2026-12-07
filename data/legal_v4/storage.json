@@ -1,0 +1,17 @@
+{
+  "generation": "f834b0bf102aa193686c4bb67d2c5352af05e5a9df1dbaf2b604b33bd6625335",
+  "collection": "labor_law_v4_1024",
+  "dimension": 1024,
+  "model": "text-embedding-v3",
+  "parent_backend": "mysql",
+  "database": "legal_knowledge",
+  "status": "accepted",
+  "parents": 19233,
+  "chunks": 19237,
+  "last_run": {
+    "new_chunks": 0,
+    "seconds": 8.83,
+    "embedding_retries": 0,
+    "cache_corruptions_recovered": 0
+  }
+}

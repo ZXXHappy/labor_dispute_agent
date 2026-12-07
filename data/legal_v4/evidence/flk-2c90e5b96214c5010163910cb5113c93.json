@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5b96214c5010163910cb5113c93",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5b96214c5010163910cb5113c93",
+      "ossFile": {
+        "ossWordPath": "prod/20050325/d38f9d704ac940c9a7893b1cc4939b54.doc",
+        "ossWordOfdPath": "prod/20050325/d38f9d704ac940c9a7893b1cc4939b54.ofd",
+        "ossWordOfdSize": 143364,
+        "ossPdfPath": "prod/20050325/e749a826a6434328b4609fab8d12d47a.pdf",
+        "ossPdfOfdPath": "prod/20050325/e749a826a6434328b4609fab8d12d47a.ofd",
+        "ossPdfOfdSize": 299800
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁夏回族自治区人大常务委员会",
+      "gbrq": "2005-03-25",
+      "sxrq": null,
+      "title": "宁夏回族自治区劳动合同条例 ",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e7edfc1b827cc95649bf11ce9534c8adadef09756b6934f667c4b70f82113b12"
+}

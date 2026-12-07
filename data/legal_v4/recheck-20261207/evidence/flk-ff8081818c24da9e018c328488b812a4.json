@@ -1,0 +1,93 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24da9e018c328488b812a4",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24da9e018c328488b812a4",
+      "ossFile": {
+        "ossWordPath": "prod/20230927/0ac52aacb5924602bc024d92a212e95b.docx",
+        "ossWordOfdPath": "prod/20230927/0ac52aacb5924602bc024d92a212e95b.ofd",
+        "ossWordOfdSize": 231685,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818c24da9e018c328488b812a4",
+          "title": "陕西省安全生产条例",
+          "gbrq": "2023-09-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff808081736bb19d0174347b99987ea7",
+          "title": "陕西省安全生产条例",
+          "gbrq": "2020-06-11",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161284540fb0495",
+          "title": "陕西省安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce31f018c5cfcdcf008f4",
+          "title": "《陕西省安全生产条例》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c5cfd1e7908ed",
+          "title": "《陕西省安全生产条例》草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3cdbf6018c5cfd08a10956",
+          "title": "《陕西省安全生产条例》修改情况汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3cdbf6018c5cfcf51f0953",
+          "title": "《陕西省安全生产条例》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3cdbf6018c5cfd417c095d",
+          "title": "《陕西省安全生产条例》修改情况说明",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2023-09-27",
+      "sxrq": "2023-12-01",
+      "title": "陕西省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "2e4cdd19dd465cb065aa1b0a1545fc4237fc4d167372d822f58f2e0130c1614c"
+}

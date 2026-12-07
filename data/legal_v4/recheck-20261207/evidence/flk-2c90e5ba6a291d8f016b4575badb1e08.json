@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5ba6a291d8f016b4575badb1e08",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5ba6a291d8f016b4575badb1e08",
+      "ossFile": {
+        "ossWordPath": "prod/20190521/24fd5201452443999227551bcc6aa905.docx",
+        "ossWordOfdPath": "prod/20190521/24fd5201452443999227551bcc6aa905.ofd",
+        "ossWordOfdSize": 185239,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "2c90e5ba6a291d8f016b4575badb1e08",
+          "title": "广东省劳动保障监察条例",
+          "gbrq": "2019-05-21",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127e73b3b2665",
+          "title": "广东省劳动保障监察条例",
+          "gbrq": "2012-11-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广东省人民代表大会常务委员会",
+      "gbrq": "2019-05-21",
+      "sxrq": "2019-05-21",
+      "title": "广东省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "63e856affc9e0e4845f96e94c7b97e26ba7e261c8779e77d9dae30329ba58d87"
+}

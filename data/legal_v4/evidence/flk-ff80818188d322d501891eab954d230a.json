@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818188d322d501891eab954d230a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818188d322d501891eab954d230a",
+      "ossFile": {
+        "ossWordPath": "prod/20221130/32098ecc47e94b299f5b5e75b517d265.docx",
+        "ossWordOfdPath": "prod/20221130/32098ecc47e94b299f5b5e75b517d265.ofd",
+        "ossWordOfdSize": 162598,
+        "ossPdfPath": "prod/20221130/9eeeae79a5f5425eae6799b98c198413.pdf",
+        "ossPdfOfdPath": "prod/20221130/9eeeae79a5f5425eae6799b98c198413.ofd",
+        "ossPdfOfdSize": 704558
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818188d322d501891eab954d230a",
+          "title": "云南省实施《中华人民共和国工会法》办法",
+          "gbrq": "2022-11-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161284d063b0bc9",
+          "title": "云南省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-11-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818a21e8b2018a8c2656291aad",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018a8c262b5d1a55",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e8b2018a8c266d001aae",
+          "title": "审查结果的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "云南省人民代表大会常务委员会",
+      "gbrq": "2022-11-30",
+      "sxrq": "2022-11-30",
+      "title": "云南省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "068c06be03dc671eb8466261648069445114be5eabdd740740572b0304df7074"
+}

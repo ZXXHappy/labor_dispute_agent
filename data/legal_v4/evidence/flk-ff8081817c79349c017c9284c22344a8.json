@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817c79349c017c9284c22344a8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817c79349c017c9284c22344a8",
+      "ossFile": {
+        "ossWordPath": "prod/20100813/53e82fd86b8c44749abf824ac37551d9.docx",
+        "ossWordOfdPath": "prod/20100813/53e82fd86b8c44749abf824ac37551d9.ofd",
+        "ossWordOfdSize": 115996,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7b934017c9b74ebbb0bc1",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7b934017c9b74ee7d0bc3",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7b934017c9b74f3650bc4",
+          "title": "集体合同修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c9b74d4d50ce5",
+          "title": "审议结果的报告最终定稿",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黑龙江省人民代表大会常务委员会",
+      "gbrq": "2010-08-13",
+      "sxrq": "2010-10-01",
+      "title": "黑龙江省集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "12ba30d60d0ef7879ea4c0401d15d1195c9ae2a95b3ec0cc87bed53a1453d2a1"
+}

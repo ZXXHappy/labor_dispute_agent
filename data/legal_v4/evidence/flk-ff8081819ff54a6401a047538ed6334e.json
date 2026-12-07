@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819ff54a6401a047538ed6334e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819ff54a6401a047538ed6334e",
+      "ossFile": {
+        "ossWordPath": "prod/20260731/6c3d53b02fe74ba19cbd5faece091bee.docx",
+        "ossWordOfdPath": "prod/20260731/6c3d53b02fe74ba19cbd5faece091bee.ofd",
+        "ossWordOfdSize": 175523,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819ff54a6401a047538ed6334e",
+          "title": "青海省实施《中华人民共和国工会法》办法",
+          "gbrq": "2026-07-31",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127fd99e83e9f",
+          "title": "青海省实施《中华人民共和国工会法》办法",
+          "gbrq": "2003-09-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "c440cefe0ec64bb08e23be83908e429a",
+          "title": "青海省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "5f16f3ea402e4179983f2318fd9e8c24",
+          "title": "青海省人大社会建设委员会关于《青海省实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "622307e72b084476b370a74b3de06ef3",
+          "title": "青海省人大法制委员会关于《青海省实施〈中华人民共和国工会法〉办法（修订草案修改稿）》修改情况的汇报（书面）",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "c208b02ac09648f698204feb51e3b95f",
+          "title": "青海省人大法制委员会关于《青海省实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "青海省人民代表大会常务委员会",
+      "gbrq": "2026-07-31",
+      "sxrq": "2026-10-01",
+      "title": "青海省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "73c8f6db558b5e84582acbae2170069e5b97dfc0f1a6bcb8b0e603c6478ed3d8"
+}

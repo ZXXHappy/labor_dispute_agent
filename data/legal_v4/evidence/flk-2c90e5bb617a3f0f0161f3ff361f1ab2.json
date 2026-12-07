@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5bb617a3f0f0161f3ff361f1ab2",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5bb617a3f0f0161f3ff361f1ab2",
+      "ossFile": {
+        "ossWordPath": "prod/20140410/233f8824c0ad4ad3b1f15809e5b99045.docx",
+        "ossWordOfdPath": "prod/20140410/233f8824c0ad4ad3b1f15809e5b99045.ofd",
+        "ossWordOfdSize": 125734,
+        "ossPdfPath": "prod/20140410/b04aabdcb2eb4730b73e0b7777f53cde.pdf",
+        "ossPdfOfdPath": "prod/20140410/b04aabdcb2eb4730b73e0b7777f53cde.ofd",
+        "ossPdfOfdSize": 3841012
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁波市人民代表大会常务委员会",
+      "gbrq": "2014-04-10",
+      "sxrq": "2014-05-01",
+      "title": "宁波市企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "dee5cbc121bc6d9d7c48c6a7ebc6f4795088d5851ef0366ce2087ab738af7fb8"
+}

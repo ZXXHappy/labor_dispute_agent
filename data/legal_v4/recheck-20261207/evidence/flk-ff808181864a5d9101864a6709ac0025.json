@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181864a5d9101864a6709ac0025",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181864a5d9101864a6709ac0025",
+      "ossFile": {
+        "ossWordPath": "prod/20210326/31bce391b8444dc18f3d42b3a379a707.docx",
+        "ossWordOfdPath": "prod/20210326/31bce391b8444dc18f3d42b3a379a707.ofd",
+        "ossWordOfdSize": 166626,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818191d66d8d019222c24f501686",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db55220192029d97e90a11",
+          "title": "起草说明  ",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191d66d8d0192029d9c090ca6",
+          "title": "修改情况的汇报  ",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db55220192029da5600a14",
+          "title": "审议结果的报告  ",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": "2021-03-26",
+      "sxrq": "2021-06-30",
+      "title": "江西省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "910690d813054601961b89fc798e884abd63a47b891861d73c6e99b461d83394"
+}

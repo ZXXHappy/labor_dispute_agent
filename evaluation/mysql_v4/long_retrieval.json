@@ -1,0 +1,12 @@
+{
+  "long_over_300": {
+    "questions": 14,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.9642857142857143
+  },
+  "long_over_1000": {
+    "questions": 5,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.9
+  }
+}

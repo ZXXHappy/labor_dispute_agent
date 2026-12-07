@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127f26a4b323c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127f26a4b323c",
+      "ossFile": {
+        "ossWordPath": "prod/19950118/4e95035fa82d45b4b4e2b5546914ce7f.docx",
+        "ossWordOfdPath": "prod/19950118/4e95035fa82d45b4b4e2b5546914ce7f.ofd",
+        "ossWordOfdSize": 69104,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "1995-01-18",
+      "sxrq": null,
+      "title": "长春经济技术开发区劳动管理规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e28d62d685c801ff7bf424c444cdd3ce3ac9cc26662afb4e2ca3c89d270c44ae"
+}

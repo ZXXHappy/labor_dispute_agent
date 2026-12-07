@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=402881e45ffbbe41015ffc450153086b",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "402881e45ffbbe41015ffc450153086b",
+      "ossFile": {
+        "ossWordPath": "prod/20030128/41936d80506e4210aedb7e3e05b6f0ac.docx",
+        "ossWordOfdPath": "prod/20030128/41936d80506e4210aedb7e3e05b6f0ac.ofd",
+        "ossWordOfdSize": 40044,
+        "ossPdfPath": "prod/20030128/570fd7cf979040d2a3e1dca525b37a8a.pdf",
+        "ossPdfOfdPath": "prod/20030128/570fd7cf979040d2a3e1dca525b37a8a.ofd",
+        "ossPdfOfdSize": 218061
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "司法解释",
+      "zdjgName": "最高人民检察院",
+      "gbrq": "2003-01-28",
+      "sxrq": "2003-01-30",
+      "title": "最高人民检察院关于挪用失业保险基金和下岗职工基本生活保障资金的行为适用法律问题的批复",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "bc4f3a1e438291820f8754c50cf4f527ea2ef994163b647ebd94be8ea9e6f1fa"
+}

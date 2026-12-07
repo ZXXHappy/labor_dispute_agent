@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817fc0f0f0017fd50af097164f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817fc0f0f0017fd50af097164f",
+      "ossFile": {
+        "ossWordPath": "prod/20190731/218b63bacbcd422aaa494a05de391af1.doc",
+        "ossWordOfdPath": "prod/20190731/218b63bacbcd422aaa494a05de391af1.ofd",
+        "ossWordOfdSize": 173663,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817fc0f0f0017fd50af097164f",
+          "title": "陕西省就业促进条例",
+          "gbrq": "2019-07-31",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128474b990661",
+          "title": "陕西省就业促进条例",
+          "gbrq": "2012-07-12",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817fe2c259017fe4addbde0544",
+          "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fe2df95017fe4ade6930504",
+          "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》决定文本",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fddac6e017fe4ade1730fe9",
+          "title": "《陕西省人民代表大会常务委员会关于修改〈陕西省产品质量监督管理条例〉等二十七部地方性法规的决定》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2019-07-31",
+      "sxrq": "2019-07-31",
+      "title": "陕西省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "b297612df40f5e27262399d6aa900835c4965f97190664ea796228f4c16b5f30"
+}

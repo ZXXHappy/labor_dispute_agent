@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819ff54a6401a01377d55b15b2",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819ff54a6401a01377d55b15b2",
+      "ossFile": {
+        "ossWordPath": "prod/20260730/d29587bbbc29478fb7839578245a62e9.docx",
+        "ossWordOfdPath": "prod/20260730/d29587bbbc29478fb7839578245a62e9.ofd",
+        "ossWordOfdSize": 141021,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819ff54a6401a01377d55b15b2",
+          "title": "吉林省实施《中华人民共和国工会法》若干规定",
+          "gbrq": "2026-07-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127e4977a239f",
+          "title": "吉林省实施《中华人民共和国工会法》若干规定",
+          "gbrq": "2002-09-27",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "4b8f5f23e0c64245ad83ae5a26a0b63e",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a2e55a5df20e4d62a7a2cd739b1c2a92",
+          "title": "吉林省人大社会建设委员会关于《吉林省实施〈中华人民共和国工会法〉若干规定(修订草案)》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "87a1f03da90d4624aa08eef1eb438c53",
+          "title": "吉林省人大法制委员会关于《吉林省实施〈中华人民共和国工会法〉若干规定（修订草案修改稿）》主要问题修改意见的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "dea1bb4f255a4757b2599fba5daca0c9",
+          "title": "吉林省人大法制委员会关于《吉林省实施〈中华人民共和国工会法〉若干规定（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2026-07-30",
+      "sxrq": "2026-09-01",
+      "title": "吉林省实施《中华人民共和国工会法》若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e479d51bc830159549a9968cdb59c50348ef8c9e13169094572e2400012fbc08"
+}

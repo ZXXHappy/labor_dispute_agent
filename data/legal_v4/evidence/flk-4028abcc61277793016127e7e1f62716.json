@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e7e1f62716",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e7e1f62716",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/748f3d0b766f4cad995e5de125edc01d.docx",
+        "ossWordOfdPath": "prod/19700101/748f3d0b766f4cad995e5de125edc01d.ofd",
+        "ossWordOfdSize": 128952,
+        "ossPdfPath": "prod/19700101/c9c9caf6b5bc4ad1bab2f4821811e911.pdf",
+        "ossPdfOfdPath": "prod/19700101/c9c9caf6b5bc4ad1bab2f4821811e911.ofd",
+        "ossPdfOfdSize": 3582209
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "陕西省企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "349cff21d271219fa5bd9399e8ca99b3e8daca47328aab0731ffe0a55a858f23"
+}

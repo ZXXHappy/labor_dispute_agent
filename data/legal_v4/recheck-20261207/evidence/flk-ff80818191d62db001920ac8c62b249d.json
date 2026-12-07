@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818191d62db001920ac8c62b249d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818191d62db001920ac8c62b249d",
+      "ossFile": {
+        "ossWordPath": "prod/20201125/5c34fb3c647b4bfb9676b23970282e96.docx",
+        "ossWordOfdPath": "prod/20201125/5c34fb3c647b4bfb9676b23970282e96.ofd",
+        "ossWordOfdSize": 175077,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818191d62db001920ac8c62b249d",
+          "title": "江西省就业促进条例",
+          "gbrq": "2020-11-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612812686352f9",
+          "title": "江西省就业促进条例",
+          "gbrq": "2009-03-21",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0192dc043bb84345",
+          "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192dc090d4f427a",
+          "title": "江西省人民代表大会常务委员会关于修改《江西省消防条例》等11件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192dc04d488434a",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192d2e48ae5365f",
+          "title": "审查报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192d2e485b63711",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": "2020-11-25",
+      "sxrq": "2020-11-25",
+      "title": "江西省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e83e18a134e8784924981c87c896084288cf166d0a4e06b9b8a15b8c8ead3bcc"
+}

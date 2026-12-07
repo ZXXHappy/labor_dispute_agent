@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819c46f9bb019cf4b722a64c5a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819c46f9bb019cf4b722a64c5a",
+      "ossFile": {
+        "ossWordPath": "prod/20251128/5d3db6fb24234cf8b02f4e92ac1fe091.docx",
+        "ossWordOfdPath": "prod/20251128/5d3db6fb24234cf8b02f4e92ac1fe091.ofd",
+        "ossWordOfdSize": 130147,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819c46f9bb019cf4b722a64c5a",
+          "title": "海南省城镇从业人员失业保险条例",
+          "gbrq": "2025-11-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128646c44235b",
+          "title": "海南省城镇从业人员失业保险条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "d7d53e985af4460b8f089905bc70fe4e",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "02a8410242904c629a1ebf90e3d8dffb",
+          "title": "海南省人民代表大会常务委员会关于修改《海南省城镇从业人员失业保险条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "2263bd48cc0d4fc896d1486b18f701b2",
+          "title": "关于《海南省城镇从业人员失业保险条例（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "b974089e328f431c84f67cc8e6f67ac6",
+          "title": "海南省人大法制委员会关于《海南省城镇从业人员失业保险条例（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "e1305bf00a714bc68455f6200f1b28c8",
+          "title": "海南省人大常委会法制工作委员会关于《海南省城镇从业人员失业保险条例 （修正草案）》的审查意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2025-11-28",
+      "sxrq": "2025-12-01",
+      "title": "海南省城镇从业人员失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a86320b2fcebe6648813d370e751d9306d4a7e192d491894f43293e7328099bd"
+}

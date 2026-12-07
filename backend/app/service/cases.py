@@ -3,6 +3,7 @@
 import asyncio
 import hashlib
 import json
+import logging
 from contextlib import asynccontextmanager
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -10,7 +11,7 @@ from uuid import uuid4
 
 from langchain_core.messages import AIMessage, HumanMessage
 from sqlalchemy import select
-from sqlalchemy.dialects.sqlite import insert
+from sqlalchemy.exc import SQLAlchemyError
 
 from ..database import Database
 from ..exceptions import CaseNotFoundError, RequestConflictError, TurnNotFoundError
@@ -53,21 +54,21 @@ class CaseRepository:
             updated_at=record.updated_at,
         )
 
-    def list_cases(self) -> list[CaseSummary]:
-        with self.database.session() as session:
-            records = session.scalars(
+    async def list_cases(self) -> list[CaseSummary]:
+        async with self.database.session() as session:
+            records = (await session.scalars(
                 select(CaseRecord).order_by(CaseRecord.updated_at.desc(), CaseRecord.created_at.desc())
-            ).all()
+            )).all()
             return [self._summary(record) for record in records]
 
-    def get_summary(self, case_id: str) -> CaseSummary | None:
-        with self.database.session() as session:
-            record = session.get(CaseRecord, case_id)
+    async def get_summary(self, case_id: str) -> CaseSummary | None:
+        async with self.database.session() as session:
+            record = await session.get(CaseRecord, case_id)
             return self._summary(record) if record else None
 
-    def save_turn(self, case_id: str, first_message: str, new_case: bool) -> None:
+    async def save_turn(self, case_id: str, first_message: str, new_case: bool) -> None:
         now = _timestamp()
-        with self.database.session() as session:
+        async with self.database.session() as session:
             if new_case:
                 session.add(
                     CaseRecord(
@@ -78,7 +79,7 @@ class CaseRepository:
                     )
                 )
             else:
-                record = session.get(CaseRecord, case_id)
+                record = await session.get(CaseRecord, case_id)
                 if record is None:
                     raise CaseNotFoundError
                 record.updated_at = now
@@ -104,91 +105,93 @@ class CaseRepository:
                         message="本轮分析未完成，已提交的历史结果仍可查看。", last_stage=record.last_stage)
         self._event(session, record, "done", status=record.status)
 
-    def reserve_turn(self, request_id: str, message: str, case_id: str | None) -> tuple[dict, bool]:
+    async def reserve_turn(self, request_id: str, message: str, case_id: str | None) -> tuple[dict, bool]:
         fingerprint = hashlib.sha256(json.dumps(
             {"case_id": case_id, "message": message}, ensure_ascii=False, sort_keys=True,
         ).encode("utf-8")).hexdigest()
         now = _timestamp()
-        with self.database.session() as session:
+        async with self.database.session() as session:
             # The unique constraint is the arbiter, including across connections.
-            created = session.execute(insert(TurnRecord).values(
-                turn_id=str(uuid4()), request_id=request_id, request_hash=fingerprint,
+            candidate_id = str(uuid4())
+            await session.execute(self.database.insert_ignore(TurnRecord, dict(
+                turn_id=candidate_id, request_id=request_id, request_hash=fingerprint,
                 case_id=case_id if case_id is not None else str(uuid4()),
                 status="pending", last_stage="waiting_for_case", created_at=now, updated_at=now,
-            ).on_conflict_do_nothing(index_elements=["request_id"])).rowcount == 1
-            record = session.scalar(select(TurnRecord).where(TurnRecord.request_id == request_id))
+            ), "request_id"))
+            record = await session.scalar(select(TurnRecord).where(TurnRecord.request_id == request_id))
+            created = record.turn_id == candidate_id
             if record.request_hash != fingerprint:
                 raise RequestConflictError
-            if created or session.scalar(select(TurnEventRecord.id).where(TurnEventRecord.turn_id == record.turn_id).limit(1)) is None:
+            if created or await session.scalar(select(TurnEventRecord.id).where(TurnEventRecord.turn_id == record.turn_id).limit(1)) is None:
                 self._event(session, record, "start", status=record.status)
                 if record.status in {"succeeded", "failed"}:
                     self._terminal_events(session, record)
             return self._turn(record), created
 
-    def events(self, turn_id: str, after: int) -> list[dict]:
-        with self.database.session() as session:
-            return [{"id": item.id, "event": item.event, "data": item.data} for item in session.scalars(
+    async def events(self, turn_id: str, after: int) -> list[dict]:
+        async with self.database.session() as session:
+            return [{"id": item.id, "event": item.event, "data": item.data} for item in (await session.scalars(
                 select(TurnEventRecord).where(TurnEventRecord.turn_id == turn_id, TurnEventRecord.id > after)
-                .order_by(TurnEventRecord.id).limit(100))]
+                .order_by(TurnEventRecord.id).limit(100)))]
 
-    def get_turn(self, turn_id: str) -> dict | None:
-        with self.database.session() as session:
-            record = session.get(TurnRecord, turn_id)
+    async def get_turn(self, turn_id: str) -> dict | None:
+        async with self.database.session() as session:
+            record = await session.get(TurnRecord, turn_id)
             return self._turn(record) if record else None
 
-    def progress(self, turn_id: str, stage: str) -> None:
-        with self.database.session() as session:
-            record = session.get(TurnRecord, turn_id)
+    async def progress(self, turn_id: str, stage: str) -> None:
+        async with self.database.session() as session:
+            record = await session.get(TurnRecord, turn_id)
             if record.status in {"pending", "running"}:
                 record.status, record.last_stage, record.updated_at = "running", stage, _timestamp()
                 if stage in NODE_LABELS:
                     self._event(session, record, "node_start", node=stage, label=NODE_LABELS[stage])
 
-    def node_end(self, turn_id: str, node: str) -> None:
-        with self.database.session() as session:
-            record = session.get(TurnRecord, turn_id)
+    async def node_end(self, turn_id: str, node: str) -> None:
+        async with self.database.session() as session:
+            record = await session.get(TurnRecord, turn_id)
             self._event(session, record, "node_end", node=node, label=NODE_LABELS[node])
 
-    def fail_turn(self, turn_id: str, code: str) -> None:
-        with self.database.session() as session:
-            record = session.get(TurnRecord, turn_id)
+    async def fail_turn(self, turn_id: str, code: str) -> None:
+        async with self.database.session() as session:
+            record = await session.get(TurnRecord, turn_id)
             if record and record.status in {"pending", "running"}:
                 record.status, record.error_code, record.updated_at = "failed", code, _timestamp()
                 self._terminal_events(session, record)
 
-    def recover_incomplete_turns(self) -> None:
+    async def recover_incomplete_turns(self) -> None:
         # Single-process startup only: never replay an interrupted graph automatically.
-        with self.database.session() as session:
-            for record in session.scalars(select(TurnRecord).where(TurnRecord.status.in_(["pending", "running"]))):
-                if session.scalar(select(TurnEventRecord.id).where(TurnEventRecord.turn_id == record.turn_id).limit(1)) is None:
+        async with self.database.session() as session:
+            for record in (await session.scalars(select(TurnRecord).where(TurnRecord.status.in_(["pending", "running"])))):
+                if await session.scalar(select(TurnEventRecord.id).where(TurnEventRecord.turn_id == record.turn_id).limit(1)) is None:
                     self._event(session, record, "start", status=record.status)
                 record.status, record.error_code, record.updated_at = "failed", "interrupted", _timestamp()
                 self._terminal_events(session, record)
 
-    def view(self, case_id: str) -> tuple[CaseSummary | None, dict | None, set[str]]:
-        with self.database.session() as session:
-            case = session.get(CaseRecord, case_id)
-            commit = session.get(CaseCommitRecord, case_id)
+    async def view(self, case_id: str) -> tuple[CaseSummary | None, dict | None, set[str]]:
+        async with self.database.session() as session:
+            case = await session.get(CaseRecord, case_id)
+            commit = await session.get(CaseCommitRecord, case_id)
             published = {"checkpoint_id": commit.checkpoint_id} if commit else None
-            approved = set(session.scalars(select(TurnRecord.turn_id).where(
+            approved = set(await session.scalars(select(TurnRecord.turn_id).where(
                 TurnRecord.case_id == case_id, TurnRecord.status == "succeeded")))
             return self._summary(case) if case else None, published, approved
 
-    def ensure_commit(self, case_id: str, checkpoint_id: str | None) -> None:
-        with self.database.session() as session:
-            session.execute(insert(CaseCommitRecord).values(
+    async def ensure_commit(self, case_id: str, checkpoint_id: str | None) -> None:
+        async with self.database.session() as session:
+            await session.execute(self.database.insert_ignore(CaseCommitRecord, dict(
                 case_id=case_id, checkpoint_id=checkpoint_id, facts_version=checkpoint_id,
-            ).on_conflict_do_nothing(index_elements=["case_id"]))
+            ), "case_id"))
 
-    def commit_turn(self, turn_id: str, checkpoint_id: str, response: dict) -> None:
-        with self.database.session() as session:
-            record = session.get(TurnRecord, turn_id)
+    async def commit_turn(self, turn_id: str, checkpoint_id: str, response: dict) -> None:
+        async with self.database.session() as session:
+            record = await session.get(TurnRecord, turn_id)
             if record.status != "running":
                 raise RuntimeError("Turn is not running")
             record.status, record.last_stage = "succeeded", "committed"
             record.checkpoint_id, record.facts_version = checkpoint_id, turn_id
             record.response, record.updated_at = response, _timestamp()
-            commit = session.get(CaseCommitRecord, record.case_id)
+            commit = await session.get(CaseCommitRecord, record.case_id)
             commit.checkpoint_id, commit.turn_id, commit.facts_version = checkpoint_id, turn_id, turn_id
             # Events become visible in the same commit as the saved response/pointer.
             self._terminal_events(session, record)
@@ -243,7 +246,7 @@ class CaseService:
     async def _write(self, operation, *args):
         # A running ORM commit cannot be cancelled. Retain the case lock until it
         # finishes, so cancellation cannot let the next turn race that commit.
-        save = asyncio.create_task(self.workers.run(operation, *args))
+        save = asyncio.create_task(operation(*args))
         try:
             return await asyncio.shield(save)
         except asyncio.CancelledError:
@@ -259,7 +262,7 @@ class CaseService:
             raise
 
     async def list_cases(self) -> list[CaseSummary]:
-        return await self.workers.run(self.repository.list_cases)
+        return await self.repository.list_cases()
 
     async def get_case(self, case_id: str) -> CaseDetail | None:
         summary, state, history = await self._case_state(case_id)
@@ -274,7 +277,7 @@ class CaseService:
         )
 
     async def _case_state(self, case_id: str):
-        summary, published, approved = await self.workers.run(self.repository.view, case_id)
+        summary, published, approved = await self.repository.view(case_id)
         if summary is None:
             return None, {}, []
         draft = await self.analyzer.get_conversation(case_id)
@@ -294,7 +297,7 @@ class CaseService:
         return summary, state, history
 
     async def get_turn(self, turn_id: str) -> dict:
-        turn = await self.workers.run(self.repository.get_turn, turn_id)
+        turn = await self.repository.get_turn(turn_id)
         if turn is None:
             raise TurnNotFoundError
         return turn
@@ -304,8 +307,8 @@ class CaseService:
         request_id = request_id if request_id is not None else str(uuid4())
         reserved = []
 
-        def reserve():
-            reservation = self.repository.reserve_turn(request_id, message, case_id)
+        async def reserve():
+            reservation = await self.repository.reserve_turn(request_id, message, case_id)
             reserved.append(reservation)
             return reservation
 
@@ -348,7 +351,7 @@ class CaseService:
         idle = 0
         text_offset = 0
         while True:
-            events = await self.workers.run(self.repository.events, turn_id, after)
+            events = await self.repository.events(turn_id, after)
             for event in events:
                 after = event["id"]
                 yield encode_event(event)
@@ -375,11 +378,11 @@ class CaseService:
         case_id, turn_id = turn["case_id"], turn["turn_id"]
         try:
             async with self._case_lock(case_id):
-                if not new_case and await self.workers.run(self.repository.get_summary, case_id) is None:
+                if not new_case and await self.repository.get_summary(case_id) is None:
                     raise CaseNotFoundError
                 await self._write(self.repository.progress, turn_id, "prepare")
                 await self._write(self.repository.save_turn, case_id, message, new_case)
-                _, published, _ = await self.workers.run(self.repository.view, case_id)
+                _, published, _ = await self.repository.view(case_id)
                 if published is None:
                     baseline = await self.analyzer.completed_snapshot(case_id)
                     checkpoint = baseline.config["configurable"]["checkpoint_id"] if baseline else None
@@ -420,7 +423,11 @@ class CaseService:
                 await self._write(self.repository.commit_turn, turn_id, checkpoint_id, response)
                 return response
         except BaseException as exc:
-            await self._write(self.repository.fail_turn, turn_id, "cancelled" if isinstance(exc, asyncio.CancelledError) else "execution_failed")
+            try:
+                await self._write(self.repository.fail_turn, turn_id, "cancelled" if isinstance(exc, asyncio.CancelledError) else "execution_failed")
+            except SQLAlchemyError:
+                # 数据库失联时不能覆盖原异常；待下次启动将未完成 Turn 标为 interrupted。
+                logging.getLogger(__name__).error("turn_failure_persistence_unavailable")
             exc.turn_id, exc.request_id = turn_id, turn["request_id"]
             raise
         finally:

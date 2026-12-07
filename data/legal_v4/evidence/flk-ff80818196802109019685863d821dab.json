@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818196802109019685863d821dab",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818196802109019685863d821dab",
+      "ossFile": {
+        "ossWordPath": "prod/20250403/d8df37807db04b86911f087cc5b7e3cb.docx",
+        "ossWordOfdPath": "prod/20250403/d8df37807db04b86911f087cc5b7e3cb.ofd",
+        "ossWordOfdSize": 153278,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818196802109019685863d821dab",
+          "title": "海南省实施《中华人民共和国工会法》若干规定",
+          "gbrq": "2025-04-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127fcced93dc5",
+          "title": "海南省实施《中华人民共和国工会法》若干规定",
+          "gbrq": "2006-12-31",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181966737700196aa0d16603708",
+          "title": "《海南省人民代表大会常务委员会关于修改〈海南省实施《中华人民共和国工会法》若干规定〉等二件地方性法规的决定》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819667441b0196aa0c97bc377f",
+          "title": "海南省人民代表大会常务委员会关于修改《海南省实施中华人民共和国工会法若干规定》等二件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181966737700196aa0cf1a93702",
+          "title": "关于《〈海南省实施《中华人民共和国工会法》若干规定〉等二件法规修正案（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181966737700196aa0cded436fe",
+          "title": "审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2025-04-03",
+      "sxrq": "2025-05-01",
+      "title": "海南省实施《中华人民共和国工会法》若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "74edad5376051fc69cc916ce4fabe97d84ce850126dda68798395d034ec6199e"
+}

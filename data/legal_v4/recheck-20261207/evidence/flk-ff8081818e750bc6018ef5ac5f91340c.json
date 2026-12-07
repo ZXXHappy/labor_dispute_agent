@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818e750bc6018ef5ac5f91340c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818e750bc6018ef5ac5f91340c",
+      "ossFile": {
+        "ossWordPath": "prod/20240328/713b7012ed43487bad1e69e8eb74b5e7.docx",
+        "ossWordOfdPath": "prod/20240328/713b7012ed43487bad1e69e8eb74b5e7.ofd",
+        "ossWordOfdSize": 213851,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818e750bc6018ef5ac5f91340c",
+          "title": "广西壮族自治区安全生产条例",
+          "gbrq": "2024-03-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816eb1afb8016eb5d0f12430c9",
+          "title": "广西壮族自治区安全生产条例",
+          "gbrq": "2016-11-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818f197cf0018f3475ddfc0bab",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf0018f3475b5d70ba6",
+          "title": "自治区人民政府关于《广西壮族自治区安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf0018f34759fab0ba4",
+          "title": "自治区人大法制委员会关于《广西壮族自治区安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf0018f3475f2ff0bad",
+          "title": "自治区人大社会建设委员会关于《广西壮族自治区安全生产条例（修订草案）》的审议报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf0018f347608d70baf",
+          "title": "自治区人大法制委员会关于《广西壮族自治区安全生产条例（修订草案）》的修改说明",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广西壮族自治区人大常务委员会",
+      "gbrq": "2024-03-28",
+      "sxrq": "2024-06-01",
+      "title": "广西壮族自治区安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a9a3647fa08d1f58ff8e3bb001148f2c1c38320f461257225c42aa440b30d4b1"
+}

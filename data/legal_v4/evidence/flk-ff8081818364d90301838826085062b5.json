@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d90301838826085062b5",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d90301838826085062b5",
+      "ossFile": {
+        "ossWordPath": "prod/20220926/5225d5967dd647cea0be029a635dd4f1.docx",
+        "ossWordOfdPath": "prod/20220926/5225d5967dd647cea0be029a635dd4f1.ofd",
+        "ossWordOfdSize": 105186,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181835fb68f0183bb57735e2b2c",
+          "title": "湖南省第十三届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fa4200183bb575be22bdc",
+          "title": "关于《湖南省工会劳动法律监督条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fa4200183bb574d232bd9",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省工会劳动法律监督条例（草案）》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb68f0183bb573ed52b24",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省工会劳动法律监督条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2022-09-26",
+      "sxrq": "2022-12-01",
+      "title": "湖南省工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "869fe892822c81e81c08f370dac53215f515284c3d4261944c83c012bf8d8304"
+}

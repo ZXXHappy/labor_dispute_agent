@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e1173f1ff9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e1173f1ff9",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/4072b150b4a64351ae9435572f3f0126.docx",
+        "ossWordOfdPath": "prod/19700101/4072b150b4a64351ae9435572f3f0126.ofd",
+        "ossWordOfdSize": 131968,
+        "ossPdfPath": "prod/19700101/85b56b2a8c774b90bd3c6d7eef628edf.pdf",
+        "ossPdfOfdPath": "prod/19700101/85b56b2a8c774b90bd3c6d7eef628edf.ofd",
+        "ossPdfOfdSize": 11280421
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "西安市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "西安市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "938446b8b9324e3eee44bd29f3da5832faa02ec98f4aa929586f3b95c6fc6bd0"
+}

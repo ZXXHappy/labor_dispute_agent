@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818225750b01827c8deb1b0bfd",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818225750b01827c8deb1b0bfd",
+      "ossFile": {
+        "ossWordPath": "prod/20220728/34cadd6f6e7841c29f783ecca01c9093.doc",
+        "ossWordOfdPath": "prod/20220728/34cadd6f6e7841c29f783ecca01c9093.ofd",
+        "ossWordOfdSize": 196342,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818225750b01827c8deb1b0bfd",
+          "title": "湖南省安全生产条例",
+          "gbrq": "2022-07-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161286c869a2aed",
+          "title": "湖南省安全生产条例",
+          "gbrq": "2014-11-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818182cf5cec0182d2aa20d301c7",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818182cf5c220182d2a9e3ca0184",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818182cf5cec0182d2a9c29901c2",
+          "title": "修改情况汇报（常委会）",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818182cf5c220182d2a99d9f0181",
+          "title": "审议结果报告（常委会）",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2022-07-28",
+      "sxrq": "2022-09-01",
+      "title": "湖南省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "36814a0f018b972f95ec3482992242e21363eec314e7197d15ca168fcbc12d18"
+}

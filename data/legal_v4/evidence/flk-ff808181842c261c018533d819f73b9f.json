@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181842c261c018533d819f73b9f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181842c261c018533d819f73b9f",
+      "ossFile": {
+        "ossWordPath": "prod/20221124/3459f2467c2c469d850c264f797dd641.docx",
+        "ossWordOfdPath": "prod/20221124/3459f2467c2c469d850c264f797dd641.ofd",
+        "ossWordOfdSize": 204788,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181842c261c018533d819f73b9f",
+          "title": "浙江省安全生产条例",
+          "gbrq": "2022-11-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285c3b5c1b81",
+          "title": "浙江省安全生产条例",
+          "gbrq": "2016-07-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818184cc7d4d018534a1c4fd1913",
+          "title": "浙江省安全生产条例（公告）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7866018534a1b2de18e8",
+          "title": "浙江省安全生产条例（草案说明）",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7866018534a19c9118e4",
+          "title": "浙江省安全生产条例（审议结果报告）",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2022-11-24",
+      "sxrq": "2023-03-01",
+      "title": "浙江省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "dd5fc33620222da6ac6c66ce421cb66019bdc8bb5affa4aca9718616924afea4"
+}

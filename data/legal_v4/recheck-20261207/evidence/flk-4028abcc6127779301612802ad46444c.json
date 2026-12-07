@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612802ad46444c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612802ad46444c",
+      "ossFile": {
+        "ossWordPath": "prod/20040924/6cbd436746a2416ba1c1ebdb6c0dac79.docx",
+        "ossWordOfdPath": "prod/20040924/6cbd436746a2416ba1c1ebdb6c0dac79.ofd",
+        "ossWordOfdSize": 105413,
+        "ossPdfPath": "prod/20040924/29eaf57a733e43c6a09391249e08fb75.pdf",
+        "ossPdfOfdPath": "prod/20040924/29eaf57a733e43c6a09391249e08fb75.ofd",
+        "ossPdfOfdSize": 115171
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2004-09-24",
+      "sxrq": null,
+      "title": "湖北省劳动和社会保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "03211fb601480977b99028704f83a314b01ce3a3da716cf8bdef131503b27cb1"
+}

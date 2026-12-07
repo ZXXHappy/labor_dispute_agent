@@ -1,0 +1,636 @@
+{
+  "http": 200,
+  "seconds": 9.55920389998937,
+  "first_text_seconds": 4.8618637000327,
+  "frames": [
+    {
+      "event": "start",
+      "data": {
+        "status": "pending",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "understand",
+        "label": "整理案情",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "understand",
+        "label": "整理案情",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "retrieve",
+        "label": "检索与重排",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "retrieve",
+        "label": "检索与重排",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "choose_tools",
+        "label": "选择工具",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "choose_tools",
+        "label": "选择工具",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "tools",
+        "label": "执行工具",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "tools",
+        "label": "执行工具",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "collect_tools",
+        "label": "整理工具结果",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "collect_tools",
+        "label": "整理工具结果",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "analyze",
+        "label": "生成分析",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "根据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬，劳动者在遭遇拖欠时有权向当地"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "人民法院申请支付令。鉴于工作地点和劳动合同履行地均为广东省广州市，适用《广东省工资支付条例》。该条例规定，连续拖欠工资"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "二个月以上或累计达三个月以上的，人力资源社会保障部门可实施重点监察并责令改正；若逾期"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "不支付，还可责令加付赔偿金。用户目前拖欠三个月工资，符合上述地方性法规中关于行政干预"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "和处罚的条件。然而，申请支付令通常要求债权债务关系明确且无其他纠纷，若"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "公司对拖欠金额有异议或缺乏书面确认，可能需通过劳动仲裁解决"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "。此外，若涉及合伙企业等特殊主体，责任承担方式另有规定。当前分析"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "基于已检索到的全国及广东地方法规，未包含"
+      }
+    },
+    {
+      "event": "text_delta",
+      "data": {
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "text": "具体金额计算，因本轮未调用补偿试算工具且目标为追讨欠薪而非解除补偿。"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "analyze",
+        "label": "生成分析",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_start",
+      "data": {
+        "node": "record",
+        "label": "保存对话",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "node_end",
+      "data": {
+        "node": "record",
+        "label": "保存对话",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    },
+    {
+      "event": "result",
+      "data": {
+        "facts": {
+          "工作地点": "广东省广州市",
+          "工资拖欠情况": "公司拖欠三个月工资",
+          "劳动合同履行地": "广州"
+        },
+        "result": {
+          "facts": [
+            "工作地点：广东省广州市",
+            "劳动合同履行地：广州",
+            "工资拖欠情况：公司拖欠三个月工资"
+          ],
+          "issues": [
+            "拖欠工资事实的认定与证据充分性",
+            "追讨欠薪的法律途径选择（行政投诉、支付令或仲裁）"
+          ],
+          "analysis": "根据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬，劳动者在遭遇拖欠时有权向当地人民法院申请支付令。鉴于工作地点和劳动合同履行地均为广东省广州市，适用《广东省工资支付条例》。该条例规定，连续拖欠工资二个月以上或累计达三个月以上的，人力资源社会保障部门可实施重点监察并责令改正；若逾期不支付，还可责令加付赔偿金。用户目前拖欠三个月工资，符合上述地方性法规中关于行政干预和处罚的条件。然而，申请支付令通常要求债权债务关系明确且无其他纠纷，若公司对拖欠金额有异议或缺乏书面确认，可能需通过劳动仲裁解决。此外，若涉及合伙企业等特殊主体，责任承担方式另有规定。当前分析基于已检索到的全国及广东地方法规，未包含具体金额计算，因本轮未调用补偿试算工具且目标为追讨欠薪而非解除补偿。",
+          "articles": [
+            {
+              "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+              "city": "",
+              "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+              "pages": [],
+              "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+              "law_name": "中华人民共和国劳动合同法",
+              "province": "",
+              "unit_kind": "article",
+              "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+              "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+              "source_type": "legal",
+              "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+              "region_level": "national",
+              "article_label": "第三十条",
+              "article_number": "三十"
+            },
+            {
+              "id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+              "city": "",
+              "text": "用人单位连续拖欠或者克扣劳动者工资二个月以上或者情节特别严重的，人力资源社会保障部门应当责令其改正并作出行政处理决定。用人单位在规定的期限内拒不执行行政处理决定的，人力资源社会保障部门可以依法申请人民法院强制执行。",
+              "pages": [],
+              "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+              "law_name": "广东省工资支付条例",
+              "province": "广东省",
+              "unit_kind": "article",
+              "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+              "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+              "source_type": "legal",
+              "provision_id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+              "region_level": "provincial",
+              "article_label": "第五十三条",
+              "article_number": "五十三"
+            },
+            {
+              "id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+              "city": "",
+              "text": "县级以上人民政府根据本行政区域内工资支付的实际情况，建立工资支付预警制度。\n人力资源社会保障部门可以对连续拖欠劳动者工资二个月以上或者累计拖欠达三个月以上的用人单位实施工资支付重点监察；情节严重的，可以向社会公布。\n纳入工资支付重点监察的用人单位，付清原拖欠的劳动者工资，且在六个月期限内未再发生新的拖欠的，人力资源社会保障部门应当解除其重点监察；已向社会公布的，应当在原公布范围内公示解除重点监察。",
+              "pages": [],
+              "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+              "law_name": "广东省工资支付条例",
+              "province": "广东省",
+              "unit_kind": "article",
+              "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+              "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+              "source_type": "legal",
+              "provision_id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+              "region_level": "provincial",
+              "article_label": "第四十一条",
+              "article_number": "四十一"
+            },
+            {
+              "id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+              "city": "",
+              "text": "用人单位有下列情形之一的，由人力资源社会保障部门分别责令限期支付劳动者的工资报酬、劳动者工资低于当地最低工资标准的差额、加班或者延长工作时间的工资。逾期不支付的，责令用人单位按照应付金额百分之五十以上一倍以下的标准计算，向劳动者加付赔偿金：（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按照规定支付劳动者加班或者延长工作时间工资的。",
+              "pages": [],
+              "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+              "law_name": "广东省工资支付条例",
+              "province": "广东省",
+              "unit_kind": "article",
+              "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+              "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+              "source_type": "legal",
+              "provision_id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+              "region_level": "provincial",
+              "article_label": "第五十六条",
+              "article_number": "五十六"
+            },
+            {
+              "id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+              "city": "",
+              "text": "用人单位有下列情形之一的，劳动者有权向人力资源社会保障部门举报投诉：\n（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按规定支付劳动者加班或者延长工作时间工资的；（四）其他侵害劳动者合法工资报酬权益的行为。",
+              "pages": [],
+              "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+              "law_name": "广东省工资支付条例",
+              "province": "广东省",
+              "unit_kind": "article",
+              "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+              "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+              "source_type": "legal",
+              "provision_id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+              "region_level": "provincial",
+              "article_label": "第四十七条",
+              "article_number": "四十七"
+            }
+          ],
+          "suggestions": [
+            "建议优先收集能直接证明欠薪金额的书面证据，以评估向法院申请支付令的成功率",
+            "若证据不足或公司配合度低，可向广州市当地人力资源社会保障部门进行举报投诉，启动行政监察程序"
+          ],
+          "tool_results": [
+            {
+              "name": "lookup_law_article",
+              "result": {
+                "status": "ok",
+                "article": {
+                  "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                  "city": "",
+                  "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+                  "pages": [],
+                  "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+                  "law_name": "中华人民共和国劳动合同法",
+                  "province": "",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+                  "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+                  "source_type": "legal",
+                  "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                  "region_level": "national",
+                  "article_label": "第三十条",
+                  "article_number": "三十"
+                }
+              },
+              "tool_call_id": "call_95cc5071ba1f4fe7b6319045"
+            }
+          ],
+          "missing_information": [
+            "是否有书面证据（如欠条、对账单、银行流水）证明拖欠金额无争议",
+            "公司目前的实际经营状况及是否具备履行能力",
+            "双方是否存在其他劳动争议（如加班费、社保等），这可能影响支付令的申请可行性"
+          ]
+        },
+        "status": "succeeded",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "analysis": "根据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬，劳动者在遭遇拖欠时有权向当地人民法院申请支付令。鉴于工作地点和劳动合同履行地均为广东省广州市，适用《广东省工资支付条例》。该条例规定，连续拖欠工资二个月以上或累计达三个月以上的，人力资源社会保障部门可实施重点监察并责令改正；若逾期不支付，还可责令加付赔偿金。用户目前拖欠三个月工资，符合上述地方性法规中关于行政干预和处罚的条件。然而，申请支付令通常要求债权债务关系明确且无其他纠纷，若公司对拖欠金额有异议或缺乏书面确认，可能需通过劳动仲裁解决。此外，若涉及合伙企业等特殊主体，责任承担方式另有规定。当前分析基于已检索到的全国及广东地方法规，未包含具体金额计算，因本轮未调用补偿试算工具且目标为追讨欠薪而非解除补偿。",
+        "articles": [
+          {
+            "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "city": "",
+            "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "law_name": "中华人民共和国劳动合同法",
+            "province": "",
+            "unit_kind": "article",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "region_level": "national",
+            "article_label": "第三十条",
+            "article_number": "三十"
+          },
+          {
+            "id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+            "city": "",
+            "text": "用人单位连续拖欠或者克扣劳动者工资二个月以上或者情节特别严重的，人力资源社会保障部门应当责令其改正并作出行政处理决定。用人单位在规定的期限内拒不执行行政处理决定的，人力资源社会保障部门可以依法申请人民法院强制执行。",
+            "pages": [],
+            "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+            "law_name": "广东省工资支付条例",
+            "province": "广东省",
+            "unit_kind": "article",
+            "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+            "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+            "source_type": "legal",
+            "provision_id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+            "region_level": "provincial",
+            "article_label": "第五十三条",
+            "article_number": "五十三"
+          },
+          {
+            "id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+            "city": "",
+            "text": "县级以上人民政府根据本行政区域内工资支付的实际情况，建立工资支付预警制度。\n人力资源社会保障部门可以对连续拖欠劳动者工资二个月以上或者累计拖欠达三个月以上的用人单位实施工资支付重点监察；情节严重的，可以向社会公布。\n纳入工资支付重点监察的用人单位，付清原拖欠的劳动者工资，且在六个月期限内未再发生新的拖欠的，人力资源社会保障部门应当解除其重点监察；已向社会公布的，应当在原公布范围内公示解除重点监察。",
+            "pages": [],
+            "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+            "law_name": "广东省工资支付条例",
+            "province": "广东省",
+            "unit_kind": "article",
+            "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+            "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+            "source_type": "legal",
+            "provision_id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+            "region_level": "provincial",
+            "article_label": "第四十一条",
+            "article_number": "四十一"
+          },
+          {
+            "id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+            "city": "",
+            "text": "用人单位有下列情形之一的，由人力资源社会保障部门分别责令限期支付劳动者的工资报酬、劳动者工资低于当地最低工资标准的差额、加班或者延长工作时间的工资。逾期不支付的，责令用人单位按照应付金额百分之五十以上一倍以下的标准计算，向劳动者加付赔偿金：（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按照规定支付劳动者加班或者延长工作时间工资的。",
+            "pages": [],
+            "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+            "law_name": "广东省工资支付条例",
+            "province": "广东省",
+            "unit_kind": "article",
+            "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+            "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+            "source_type": "legal",
+            "provision_id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+            "region_level": "provincial",
+            "article_label": "第五十六条",
+            "article_number": "五十六"
+          },
+          {
+            "id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+            "city": "",
+            "text": "用人单位有下列情形之一的，劳动者有权向人力资源社会保障部门举报投诉：\n（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按规定支付劳动者加班或者延长工作时间工资的；（四）其他侵害劳动者合法工资报酬权益的行为。",
+            "pages": [],
+            "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+            "law_name": "广东省工资支付条例",
+            "province": "广东省",
+            "unit_kind": "article",
+            "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+            "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+            "source_type": "legal",
+            "provision_id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+            "region_level": "provincial",
+            "article_label": "第四十七条",
+            "article_number": "四十七"
+          }
+        ],
+        "messages": [
+          {
+            "id": 3,
+            "role": "user",
+            "result": null,
+            "content": "更正：之前说错了，实际工作地点和劳动合同履行地都在广东省广州市，不是深圳；拖欠的是三个月工资。请据此更新分析。",
+            "created_at": "2026-12-07T13:45:46.931548+00:00"
+          },
+          {
+            "id": 4,
+            "role": "assistant",
+            "result": {
+              "facts": [
+                "工作地点：广东省广州市",
+                "劳动合同履行地：广州",
+                "工资拖欠情况：公司拖欠三个月工资"
+              ],
+              "issues": [
+                "拖欠工资事实的认定与证据充分性",
+                "追讨欠薪的法律途径选择（行政投诉、支付令或仲裁）"
+              ],
+              "analysis": "根据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬，劳动者在遭遇拖欠时有权向当地人民法院申请支付令。鉴于工作地点和劳动合同履行地均为广东省广州市，适用《广东省工资支付条例》。该条例规定，连续拖欠工资二个月以上或累计达三个月以上的，人力资源社会保障部门可实施重点监察并责令改正；若逾期不支付，还可责令加付赔偿金。用户目前拖欠三个月工资，符合上述地方性法规中关于行政干预和处罚的条件。然而，申请支付令通常要求债权债务关系明确且无其他纠纷，若公司对拖欠金额有异议或缺乏书面确认，可能需通过劳动仲裁解决。此外，若涉及合伙企业等特殊主体，责任承担方式另有规定。当前分析基于已检索到的全国及广东地方法规，未包含具体金额计算，因本轮未调用补偿试算工具且目标为追讨欠薪而非解除补偿。",
+              "articles": [
+                {
+                  "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                  "city": "",
+                  "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+                  "pages": [],
+                  "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+                  "law_name": "中华人民共和国劳动合同法",
+                  "province": "",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+                  "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+                  "source_type": "legal",
+                  "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                  "region_level": "national",
+                  "article_label": "第三十条",
+                  "article_number": "三十"
+                },
+                {
+                  "id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+                  "city": "",
+                  "text": "用人单位连续拖欠或者克扣劳动者工资二个月以上或者情节特别严重的，人力资源社会保障部门应当责令其改正并作出行政处理决定。用人单位在规定的期限内拒不执行行政处理决定的，人力资源社会保障部门可以依法申请人民法院强制执行。",
+                  "pages": [],
+                  "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+                  "law_name": "广东省工资支付条例",
+                  "province": "广东省",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+                  "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+                  "source_type": "legal",
+                  "provision_id": "ea68907c13cd096d619003150cca2fa6df53269820196d2760bec5d9da4bdc19",
+                  "region_level": "provincial",
+                  "article_label": "第五十三条",
+                  "article_number": "五十三"
+                },
+                {
+                  "id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+                  "city": "",
+                  "text": "县级以上人民政府根据本行政区域内工资支付的实际情况，建立工资支付预警制度。\n人力资源社会保障部门可以对连续拖欠劳动者工资二个月以上或者累计拖欠达三个月以上的用人单位实施工资支付重点监察；情节严重的，可以向社会公布。\n纳入工资支付重点监察的用人单位，付清原拖欠的劳动者工资，且在六个月期限内未再发生新的拖欠的，人力资源社会保障部门应当解除其重点监察；已向社会公布的，应当在原公布范围内公示解除重点监察。",
+                  "pages": [],
+                  "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+                  "law_name": "广东省工资支付条例",
+                  "province": "广东省",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+                  "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+                  "source_type": "legal",
+                  "provision_id": "950ade000d7339820baebd8b01682e301191ecdb21ca8f441fc2b2853330ca57",
+                  "region_level": "provincial",
+                  "article_label": "第四十一条",
+                  "article_number": "四十一"
+                },
+                {
+                  "id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+                  "city": "",
+                  "text": "用人单位有下列情形之一的，由人力资源社会保障部门分别责令限期支付劳动者的工资报酬、劳动者工资低于当地最低工资标准的差额、加班或者延长工作时间的工资。逾期不支付的，责令用人单位按照应付金额百分之五十以上一倍以下的标准计算，向劳动者加付赔偿金：（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按照规定支付劳动者加班或者延长工作时间工资的。",
+                  "pages": [],
+                  "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+                  "law_name": "广东省工资支付条例",
+                  "province": "广东省",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+                  "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+                  "source_type": "legal",
+                  "provision_id": "cf9d9bb912464f23b3fad997557b314bfdadf1b2ae3227208b6dc5fadcb72754",
+                  "region_level": "provincial",
+                  "article_label": "第五十六条",
+                  "article_number": "五十六"
+                },
+                {
+                  "id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+                  "city": "",
+                  "text": "用人单位有下列情形之一的，劳动者有权向人力资源社会保障部门举报投诉：\n（一）拖欠或者克扣劳动者工资的；（二）支付劳动者工资低于当地最低工资标准的；（三）拒不支付或者不按规定支付劳动者加班或者延长工作时间工资的；（四）其他侵害劳动者合法工资报酬权益的行为。",
+                  "pages": [],
+                  "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+                  "law_name": "广东省工资支付条例",
+                  "province": "广东省",
+                  "unit_kind": "article",
+                  "source_url": "https://flk.npc.gov.cn/detail?id=4028abcc6127779301612845bb5c04fa",
+                  "source_file": "flk-4028abcc6127779301612845bb5c04fa.md",
+                  "source_type": "legal",
+                  "provision_id": "5d2b08913ca9440adad17cb366f065aa97ca3e011c258404e43c9d74e879ad9c",
+                  "region_level": "provincial",
+                  "article_label": "第四十七条",
+                  "article_number": "四十七"
+                }
+              ],
+              "suggestions": [
+                "建议优先收集能直接证明欠薪金额的书面证据，以评估向法院申请支付令的成功率",
+                "若证据不足或公司配合度低，可向广州市当地人力资源社会保障部门进行举报投诉，启动行政监察程序"
+              ],
+              "tool_results": [
+                {
+                  "name": "lookup_law_article",
+                  "result": {
+                    "status": "ok",
+                    "article": {
+                      "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                      "city": "",
+                      "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+                      "pages": [],
+                      "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+                      "law_name": "中华人民共和国劳动合同法",
+                      "province": "",
+                      "unit_kind": "article",
+                      "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+                      "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+                      "source_type": "legal",
+                      "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+                      "region_level": "national",
+                      "article_label": "第三十条",
+                      "article_number": "三十"
+                    }
+                  },
+                  "tool_call_id": "call_95cc5071ba1f4fe7b6319045"
+                }
+              ],
+              "missing_information": [
+                "是否有书面证据（如欠条、对账单、银行流水）证明拖欠金额无争议",
+                "公司目前的实际经营状况及是否具备履行能力",
+                "双方是否存在其他劳动争议（如加班费、社保等），这可能影响支付令的申请可行性"
+              ]
+            },
+            "content": "根据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬，劳动者在遭遇拖欠时有权向当地人民法院申请支付令。鉴于工作地点和劳动合同履行地均为广东省广州市，适用《广东省工资支付条例》。该条例规定，连续拖欠工资二个月以上或累计达三个月以上的，人力资源社会保障部门可实施重点监察并责令改正；若逾期不支付，还可责令加付赔偿金。用户目前拖欠三个月工资，符合上述地方性法规中关于行政干预和处罚的条件。然而，申请支付令通常要求债权债务关系明确且无其他纠纷，若公司对拖欠金额有异议或缺乏书面确认，可能需通过劳动仲裁解决。此外，若涉及合伙企业等特殊主体，责任承担方式另有规定。当前分析基于已检索到的全国及广东地方法规，未包含具体金额计算，因本轮未调用补偿试算工具且目标为追讨欠薪而非解除补偿。",
+            "created_at": "2026-12-07T13:45:56.197546+00:00"
+          }
+        ],
+        "question": "如何追讨被拖欠的两个月工资，并查询劳动合同法第三十条",
+        "request_id": "phase3-live-correction-1",
+        "suggestions": [
+          "建议优先收集能直接证明欠薪金额的书面证据，以评估向法院申请支付令的成功率",
+          "若证据不足或公司配合度低，可向广州市当地人力资源社会保障部门进行举报投诉，启动行政监察程序"
+        ]
+      }
+    },
+    {
+      "event": "done",
+      "data": {
+        "status": "succeeded",
+        "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+        "turn_id": "34915ea2-cdd1-4960-97fe-76d42e3db8cd",
+        "request_id": "phase3-live-correction-1"
+      }
+    }
+  ]
+}

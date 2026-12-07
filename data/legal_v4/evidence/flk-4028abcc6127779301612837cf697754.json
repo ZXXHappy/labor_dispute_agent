@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612837cf697754",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612837cf697754",
+      "ossFile": {
+        "ossWordPath": "prod/20140925/8eadd0f5f1ab4fbaaf82adcc8c357d67.docx",
+        "ossWordOfdPath": "prod/20140925/8eadd0f5f1ab4fbaaf82adcc8c357d67.ofd",
+        "ossWordOfdSize": 136614,
+        "ossPdfPath": "prod/20140925/d191ec8b51e54176b8415818f6d22bf2.pdf",
+        "ossPdfOfdPath": "prod/20140925/d191ec8b51e54176b8415818f6d22bf2.ofd",
+        "ossPdfOfdSize": 6226889
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广东省人民代表大会常务委员会",
+      "gbrq": "2014-09-25",
+      "sxrq": null,
+      "title": "广东省企业集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9d16523c464f666da813c8453ef58941dc4121072e53e124cc1b6ff121397284"
+}

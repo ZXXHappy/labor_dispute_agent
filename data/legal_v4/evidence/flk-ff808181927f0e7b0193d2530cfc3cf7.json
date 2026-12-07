@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b0193d2530cfc3cf7",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b0193d2530cfc3cf7",
+      "ossFile": {
+        "ossWordPath": "prod/20241128/9cdc2cf0634244769cc49350ccf8b72d.docx",
+        "ossWordOfdPath": "prod/20241128/9cdc2cf0634244769cc49350ccf8b72d.ofd",
+        "ossWordOfdSize": 150091,
+        "ossPdfPath": "prod/20241128/a2240b7cc1974323ac19d59faa43b57a.pdf",
+        "ossPdfOfdPath": "prod/20241128/a2240b7cc1974323ac19d59faa43b57a.ofd",
+        "ossPdfOfdSize": 1620036
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b0193d2530cfc3cf7",
+          "title": "河北省企业民主管理条例",
+          "gbrq": "2024-11-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161281863d25918",
+          "title": "河北省企业民主管理条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0193f263312b7828",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0193f2631b81781d",
+          "title": "关于修改《河北省食盐加碘消除碘缺乏危害监督管理条例》等九部法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0193f263391e782c",
+          "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省食盐加碘消除碘缺乏危害监督管理条例〉等九部法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193f2633f737747",
+          "title": "关于《河北省人民代表大会常务委员会关于修改〈河北省食盐加碘消除碘缺乏危害监督管理条例〉等九部法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2024-11-28",
+      "sxrq": "2024-11-28",
+      "title": "河北省企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4af77fb02b164d0d354e246c726c64c8dbd02a04f5890834aaa1d0fd5e80baef"
+}

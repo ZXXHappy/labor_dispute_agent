@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817bf35433017c210072971559",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817bf35433017c210072971559",
+      "ossFile": {
+        "ossWordPath": "prod/20210825/9a0171a0d6e24a039c5e3f5c101bd8ea.doc",
+        "ossWordOfdPath": "prod/20210825/9a0171a0d6e24a039c5e3f5c101bd8ea.ofd",
+        "ossWordOfdSize": 64798,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7c2e4017c30c6d522525f",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7b934017c30c6a9bf5216",
+          "title": "哈尔滨市寒冷季节室外劳动决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c30c6ad42525a",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7b934017c30c6ae145217",
+          "title": "哈尔滨市寒冷季节室外劳动审查结果",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "哈尔滨市人民代表大会常务委员会",
+      "gbrq": "2021-08-25",
+      "sxrq": "2021-10-01",
+      "title": "哈尔滨市寒冷季节室外劳动保护规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c377ba7af7a5267a4afec656fb9c9bda2d50ab556e662d92ae20c1ce74cc798c"
+}

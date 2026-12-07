@@ -1,0 +1,38 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161283f851c7f01",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161283f851c7f01",
+      "ossFile": {
+        "ossWordPath": "prod/20080627/a35f0594e9a04771a3715597f5420142.docx",
+        "ossWordOfdPath": "prod/20080627/a35f0594e9a04771a3715597f5420142.ofd",
+        "ossWordOfdSize": 151517,
+        "ossPdfPath": "prod/20080627/66bcb42167464cdc8133e5950dd97549.pdf",
+        "ossPdfOfdPath": "prod/20080627/66bcb42167464cdc8133e5950dd97549.ofd",
+        "ossPdfOfdSize": 206554
+      },
+      "xgwj": [
+        {
+          "bbbs": "668fa4aafcf942f6b6639b7af0c25b7b",
+          "title": "深圳市人民代表大会常务委员会关于修改 《深圳市制定法规条例》等十三项法规的决定"
+        }
+      ],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "深圳市人民代表大会常务委员会",
+      "gbrq": "2008-06-27",
+      "sxrq": null,
+      "title": "深圳市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a58f518c4dba8495a65fa9302f6dae86ea640275118691710028e190b1b3904c"
+}

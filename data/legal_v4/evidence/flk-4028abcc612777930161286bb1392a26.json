@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161286bb1392a26",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161286bb1392a26",
+      "ossFile": {
+        "ossWordPath": "prod/20111129/8c34dbe694ff4f1ab7657a4ab1f66d02.docx",
+        "ossWordOfdPath": "prod/20111129/8c34dbe694ff4f1ab7657a4ab1f66d02.ofd",
+        "ossWordOfdSize": 140268,
+        "ossPdfPath": "prod/20111129/467e1a6db80b40a98c07e08e38022c19.pdf",
+        "ossPdfOfdPath": "prod/20111129/467e1a6db80b40a98c07e08e38022c19.ofd",
+        "ossPdfOfdSize": 2389004
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "重庆市人民代表大会常务委员会",
+      "gbrq": "2011-11-29",
+      "sxrq": null,
+      "title": "重庆市失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0a0f138452ff63378c962a241781cac100dc936dfeaa5159aa97297db6abafd1"
+}

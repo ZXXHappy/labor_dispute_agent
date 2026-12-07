@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818191d60d4101920ad7b1493c06",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818191d60d4101920ad7b1493c06",
+      "ossFile": {
+        "ossWordPath": "prod/20210728/bd6a913de44a4162a0e48988c6640bb1.docx",
+        "ossWordOfdPath": "prod/20210728/bd6a913de44a4162a0e48988c6640bb1.ofd",
+        "ossWordOfdSize": 140544,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818191d60d4101920ad7b1493c06",
+          "title": "江西省劳动保障监察条例",
+          "gbrq": "2021-07-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128704ae52e64",
+          "title": "江西省劳动保障监察条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b019497dad63b187a",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019497da7c29488e",
+          "title": "江西省人民代表大会常务委员会关于修改《江西省医疗纠纷预防与处理条例》等11件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019497dacaaa48ba",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019497dac54c48b8",
+          "title": "审查报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019497dabf2448b3",
+          "title": "审查结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": "2021-07-28",
+      "sxrq": "2021-07-28",
+      "title": "江西省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "838641fff584a595667b5fe2202a36bd7cada9c9d7aa5fbcc42871f84ac5153f"
+}

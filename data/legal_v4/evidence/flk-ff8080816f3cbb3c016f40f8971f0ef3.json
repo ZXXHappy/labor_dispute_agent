@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f40f8971f0ef3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8080816f3cbb3c016f40f8971f0ef3",
+      "ossFile": {
+        "ossWordPath": "prod/19990122/f2c6d237f91c473ea9393fa0e19d11fe.docx",
+        "ossWordOfdPath": "prod/19990122/f2c6d237f91c473ea9393fa0e19d11fe.ofd",
+        "ossWordOfdSize": 104942,
+        "ossPdfPath": "prod/19990122/bff8ac2336c94a07ba9fed72f675c22a.pdf",
+        "ossPdfOfdPath": "prod/19990122/bff8ac2336c94a07ba9fed72f675c22a.ofd",
+        "ossPdfOfdSize": 3213712
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "行政法规",
+      "zdjgName": "国务院",
+      "gbrq": "1999-01-22",
+      "sxrq": null,
+      "title": "失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "60be68fa71490afb064a06fa8bff06668158e76bdadd256ea234d01ddaae4070"
+}

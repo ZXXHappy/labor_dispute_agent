@@ -1,0 +1,102 @@
+{
+  "holiday": {
+    "url": "https://app.www.gov.cn/govdata/gov/202411/12/521605/article.html",
+    "checked_on": "2026-12-07",
+    "sha256": "131be90ed14f13512999b8de8c2fa4a0f567ec131d8f6ef0c15e829af4d598b9",
+    "bytes": 10763
+  },
+  "judicial2": {
+    "url": "https://www.court.gov.cn/zixun/xiangqing/472691.html",
+    "checked_on": "2026-12-07",
+    "sha256": "adebfb788510a17b75972367fd6ceee055215ab75151f3fdd1ab5ffc70ff87c4",
+    "bytes": 25509
+  },
+  "worktime": {
+    "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=629",
+    "checked_on": "2026-12-07",
+    "sha256": "6c6ab11413723cf86ef8c631943e526e8d5bed9f6e8f2b93c6ac8404e0978d8c",
+    "bytes": 21065
+  },
+  "wages": {
+    "url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/t20211228_431557.html",
+    "checked_on": "2026-12-07",
+    "sha256": "a28500b9f19e91ce913aa729c9b52b1b877b2601736f5477e28008563caa0c4c",
+    "bytes": 985
+  },
+  "medical": {
+    "url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/t20211228_431556.html",
+    "checked_on": "2026-12-07",
+    "sha256": "eedfdc31cbc8b67435c2968180230fe4c4b4eb1bd87837825694192494b01026",
+    "bytes": 987
+  },
+  "minimum": {
+    "url": "https://fgw.sh.gov.cn/ys-laogong-1.5.2.2-h5/20240125/aec0ebbdd6ac4528a636db6eb39aabfb.html",
+    "error": "Client error '403 Forbidden' for url 'https://fgw.sh.gov.cn/ys-laogong-1.5.2.2-h5/20240125/aec0ebbdd6ac4528a636db6eb39aabfb.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  "hours": {
+    "url": "https://www.gdwc.gov.cn/zjwcrsj/gkmlpt/content/2/2022/mpost_2022013.html",
+    "checked_on": "2026-12-07",
+    "sha256": "257a476a9f70fed2ff1868fc89d6e683bd2c9830e383a05b2a1125748bfaf17a",
+    "bytes": 27930
+  },
+  "conversion": {
+    "url": "https://app.www.gov.cn/govdata/gov/202501/02/523227/article.html",
+    "checked_on": "2026-12-07",
+    "sha256": "2fee145c1334fac2c9206dc2f489fe39f426b43e2a7e1f3d2457e77edd0b462d",
+    "bytes": 8907,
+    "filename": "evidence/conversion.html"
+  },
+  "guangdong": {
+    "url": "https://www.huadu.gov.cn/zwfw/jyly6/gzfl/content/post_10647240.html",
+    "error": "Client error '403 Forbidden' for url 'https://www.huadu.gov.cn/zwfw/jyly6/gzfl/content/post_10647240.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  "shenzhen": {
+    "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12605/post_12605139.html",
+    "error": "[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1016)"
+  },
+  "minimum2": {
+    "url": "https://www.kaiping.gov.cn/kpsrlzyhshbzj/xxfb/zscd/content/post_3577459.html",
+    "checked_on": "2026-12-07",
+    "sha256": "c20249e05a0c5ac45575ce9782f6b44306625e048e1566d5518bc56992e476c8",
+    "bytes": 28902,
+    "filename": "evidence/minimum2.html"
+  },
+  "wagespdf": {
+    "url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105606656151693.pdf",
+    "checked_on": "2026-12-07",
+    "sha256": "f9a3da3755d290cd62fa59bca3549e8c534348a94a247cbb99bcf3f9d5b3ce61",
+    "bytes": 108562,
+    "filename": "evidence/wagespdf.pdf"
+  },
+  "medicalpdf": {
+    "url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229611332535578.pdf",
+    "checked_on": "2026-12-07",
+    "sha256": "264e751ac28a095bfe33cac943a0b918d959744ee4c4e36393ee5f2d39dfbb3a",
+    "bytes": 71967,
+    "filename": "evidence/medicalpdf.pdf"
+  },
+  "minimumpdf": {
+    "url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf",
+    "checked_on": "2026-12-07",
+    "filename": "evidence/minimumpdf.pdf",
+    "sha256": "5a3f427ebfe31d089796e6ac5726e3f4d3610f9a03ec7ea5bb5ddba160972993"
+  },
+  "cleanup2026": {
+    "url": "https://hrss.al.gov.cn/info/1003/54572.htm",
+    "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)"
+  },
+  "minimumactive": {
+    "url": "https://rsj.sh.gov.cn/trlzyhshbzbgz_17256/20200617/t0035_1388357.html",
+    "error": "Client error '403 Forbidden' for url 'https://rsj.sh.gov.cn/trlzyhshbzbgz_17256/20200617/t0035_1388357.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  "implementation": {
+    "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+    "checked_on": "2026-12-07",
+    "sha256": "6495dcd825de20be76199d47474b28ffcfc48bdb154720d21f31140613f0fb87"
+  },
+  "annual": {
+    "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=208",
+    "checked_on": "2026-12-07",
+    "sha256": "bd474614e2c74788fc3859bb6fce3c2a5e50670feb6e0320b62594dbdc86758e"
+  }
+}

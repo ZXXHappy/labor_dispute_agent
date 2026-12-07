@@ -1,0 +1,55 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=1d874d94d8844ab3b9cddf41b496bf66",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "1d874d94d8844ab3b9cddf41b496bf66",
+      "ossFile": {
+        "ossWordPath": "prod/20260810/fb38e15069434c7c9c1e3046ba1078c9.docx",
+        "ossWordOfdPath": "prod/20260810/fb38e15069434c7c9c1e3046ba1078c9.ofd",
+        "ossWordOfdSize": 85115,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "c6ac836c3f984ae5990898d772044563",
+          "title": "中华人民共和国国务院令第844号",
+          "titleHighLight": null,
+          "busiType": "国务院令",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "7bcdf08d73134745a439362fd91a2f82",
+          "title": "其他",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": [
+        {
+          "bbbs": "ff8080816f3cbb3c016f40fc7b680ff2",
+          "title": "住房公积金管理条例"
+        }
+      ],
+      "flxz": "修改、废止的决定",
+      "zdjgName": "国务院",
+      "gbrq": "2026-08-10",
+      "sxrq": "2026-09-20",
+      "title": "国务院关于修改《住房公积金管理条例》的决定",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3b54a79fd0d675e464fd6dda89a3dffcb2a8243e03077d616246a71cc42a918a"
+}

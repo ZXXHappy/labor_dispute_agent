@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818225750b0182a0a3110d7ca3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818225750b0182a0a3110d7ca3",
+      "ossFile": {
+        "ossWordPath": "prod/20220729/70312203b0144d2dba02ab7fd1df515d.doc",
+        "ossWordOfdPath": "prod/20220729/70312203b0144d2dba02ab7fd1df515d.ofd",
+        "ossWordOfdSize": 222386,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818225750b0182a0a3110d7ca3",
+          "title": "宁夏回族自治区安全生产条例",
+          "gbrq": "2022-07-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128361d4d75fe",
+          "title": "宁夏回族自治区安全生产条例",
+          "gbrq": "2015-11-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818234ccb50182a9b1310c2e74",
+          "title": "公告（宁夏回族自治区安全生产条例）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181829197770182a9b0f29f0515",
+          "title": "说明（宁夏回族自治区安全生产条例）",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181826807490182a9b0cbe2167d",
+          "title": "修改情况的报告（宁夏回族自治区安全生产条例）",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181826807490182a9b0a54f1679",
+          "title": "审议结果的报告（宁夏回族自治区安全生产条例）",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁夏回族自治区人大常务委员会",
+      "gbrq": "2022-07-29",
+      "sxrq": "2022-10-01",
+      "title": "宁夏回族自治区安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "cf2e8340898e47ef4273e1d3620d554a7c731e3aa3255551eaf79d44f6dca37c"
+}

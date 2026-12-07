@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b01941090209147d3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b01941090209147d3",
+      "ossFile": {
+        "ossWordPath": "prod/20241203/064f9a3f005e4afab69dd17a84ae570b.docx",
+        "ossWordOfdPath": "prod/20241203/064f9a3f005e4afab69dd17a84ae570b.ofd",
+        "ossWordOfdSize": 135580,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b0194398703f73871",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01943986b2e53867",
+          "title": "批准决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a01943986dad039f4",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a01943986c6d239ef",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "长春市人民代表大会常务委员会",
+      "gbrq": "2024-12-03",
+      "sxrq": "2025-01-01",
+      "title": "长春市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a38507aa3b2d5023cc26e9ac5f43c521e6d1a122146453466215a52d985a9b89"
+}

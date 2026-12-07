@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d9f60183c9d4af8f719a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d9f60183c9d4af8f719a",
+      "ossFile": {
+        "ossWordPath": "prod/20210607/8a3fdf26fa0b4694973c59b8268d4c93.docx",
+        "ossWordOfdPath": "prod/20210607/8a3fdf26fa0b4694973c59b8268d4c93.ofd",
+        "ossWordOfdSize": 90042,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818364d9f60183c9d4af8f719a",
+          "title": "贵阳市非公有制经济组织工会规定",
+          "gbrq": "2021-06-07",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161288944d24028",
+          "title": "贵阳市非公有制经济组织工会规定",
+          "gbrq": "2013-03-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818808ed550188b380fbf044ac",
+          "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808eb220188b3805ac04474",
+          "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808eb220188b380bd55447a",
+          "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808eb220188b380d21d447c",
+          "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808eb220188b380e5ea447e",
+          "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵阳市人民代表大会常务委员会",
+      "gbrq": "2021-06-07",
+      "sxrq": "2021-06-07",
+      "title": "贵阳市非公有制经济组织工会规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "86eeccecb4dd17ce4caec2ffa43e084d2632127ca4365cc5297117cc4fb158d0"
+}

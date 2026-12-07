@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181987864eb01987e3a49802dee",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181987864eb01987e3a49802dee",
+      "ossFile": {
+        "ossWordPath": "prod/20250712/a569879a50a444ca9fdf701036137050.docx",
+        "ossWordOfdPath": "prod/20250712/a569879a50a444ca9fdf701036137050.ofd",
+        "ossWordOfdSize": 107010,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818198794ccd01993d6e3fb34698",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819879212301993d6e337a45af",
+          "title": "关于《安徽省新就业形态劳动者劳动权益保障规定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198794ccd01993d6e399c4695",
+          "title": "关于《安徽省新就业形态劳动者劳动权益保障规定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819879212301993d6e2c0c45a9",
+          "title": "关于《安徽省新就业形态劳动者劳动权益保障规定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819879212301993d6e45d445ba",
+          "title": "关于《安徽省新就业形态劳动者劳动权益保障规定（草案）》审查意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "安徽省人民代表大会常务委员会",
+      "gbrq": "2025-07-12",
+      "sxrq": "2025-09-01",
+      "title": "安徽省新就业形态劳动者劳动权益保障规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "baabb648caf25c86e994745b71366b91736ebb0926c5aa4650146251a307c056"
+}

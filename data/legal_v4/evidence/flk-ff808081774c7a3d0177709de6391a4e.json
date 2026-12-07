@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081774c7a3d0177709de6391a4e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808081774c7a3d0177709de6391a4e",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/8e212dc423714301a180b2eabdcf1a04.docx",
+        "ossWordOfdPath": "prod/19700101/8e212dc423714301a180b2eabdcf1a04.ofd",
+        "ossWordOfdSize": 66336,
+        "ossPdfPath": "prod/19700101/43e5530604da4d34b1613bd21a8bf1de.pdf",
+        "ossPdfOfdPath": "prod/19700101/43e5530604da4d34b1613bd21a8bf1de.ofd",
+        "ossPdfOfdSize": 541017
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "有关法律问题和重大问题的决定（部分）",
+      "zdjgName": "全国人民代表大会常务委员会",
+      "gbrq": "2016-12-25",
+      "sxrq": "2017-01-01",
+      "title": "全国人民代表大会常务委员会关于授权国务院在河北省邯郸市等十二个试点城市行政区域暂时调整适用《中华人民共和国社会保险法》有关规定的决定（失效）",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "307c7250b6bd327525ee168e9ef91a30232cdbc0c7bb7f099a82b23130dccd22"
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b019666e45f114f68",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b019666e45f114f68",
+      "ossFile": {
+        "ossWordPath": "prod/20250415/2393d04c5e7c44e09c957f9b539d9710.docx",
+        "ossWordOfdPath": "prod/20250415/2393d04c5e7c44e09c957f9b539d9710.ofd",
+        "ossWordOfdSize": 105223,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b019666e45f114f68",
+          "title": "吉林市住房公积金管理条例",
+          "gbrq": "2025-04-15",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161282c132a6f21",
+          "title": "吉林市住房公积金管理条例",
+          "gbrq": "2006-06-09",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818198794ccd019a05638af32a6b",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198792123019a0562db162b20",
+          "title": "吉林市人民代表大会常务委员会关于废止和修改《吉林市行政审批公开条例》等22部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198792123019a056340d32b2a",
+          "title": "吉林省人民代表大会常务委员会 关于批准《吉林市人民代表大会常务委员会关于废止和修改＜吉林市行政审批公开条例＞等22部地方性法规的决定》的决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198794ccd019a056329a42a5e",
+          "title": "吉林市人民代表大会常务委员会关于废止和修改《吉林市行政审批公开条例》等22部地方性法规的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198794ccd019a05635d8b2a62",
+          "title": "吉林市人大法制委员会关于《废止和修改吉林市行政审批公开条例等22部地方性法规》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林市人民代表大会常务委员会",
+      "gbrq": "2025-04-15",
+      "sxrq": "2025-04-15",
+      "title": "吉林市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "917b7e791567259d6a72a97af8f73f4e0b091a55baceea41fcb5029f3ee60e02"
+}

@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0931019347a4d6c67480",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0931019347a4d6c67480",
+      "ossFile": {
+        "ossWordPath": "prod/20240927/45af051739b446f8b6a3d8a81ec5e973.docx",
+        "ossWordOfdPath": "prod/20240927/45af051739b446f8b6a3d8a81ec5e973.ofd",
+        "ossWordOfdSize": 115045,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b019371bd94243777",
+          "title": "《陕西省工会劳动法律监督条例》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019371be182f3782",
+          "title": "《陕西省工会劳动法律监督条例》草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019371bda8f737fd",
+          "title": "《陕西省工会劳动法律监督条例》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019371be2ba43808",
+          "title": "《陕西省工会劳动法律监督条例》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019371bdbe2c377b",
+          "title": "《陕西省工会劳动法律监督条例》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2024-09-27",
+      "sxrq": "2025-01-01",
+      "title": "陕西省工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d8ae91916243980cb0fda5062b8ba53d72454bc6a21c7a9a5ae8c586cb2c3a63"
+}

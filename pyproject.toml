@@ -24,6 +24,10 @@ dependencies = [
   "sqlalchemy>=2,<3",
   "pymilvus==2.6.17",
   "aiosqlite>=0.22,<1",
+  "langchain-text-splitters>=1,<2",
+  "asyncmy>=0.2.10,<0.3",
+  "aiolimiter>=1.2,<2",
+  "tenacity>=9,<10",
 ]
 
 [project.optional-dependencies]
@@ -34,4 +38,4 @@ asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 pythonpath = ["."]
 testpaths = ["tests"]
-markers = ["milvus: requires the real configured Docker Milvus; language models may be mocked"]
+markers = ["milvus: requires the real configured Docker Milvus; language models may be mocked", "mysql: requires the isolated MySQL integration test database"]

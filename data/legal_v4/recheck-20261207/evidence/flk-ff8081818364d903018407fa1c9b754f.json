@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d903018407fa1c9b754f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d903018407fa1c9b754f",
+      "ossFile": {
+        "ossWordPath": "prod/20220928/f5bd58c9f76c415588a5af6ed9496aac.docx",
+        "ossWordOfdPath": "prod/20220928/f5bd58c9f76c415588a5af6ed9496aac.ofd",
+        "ossWordOfdSize": 164693,
+        "ossPdfPath": "prod/20220928/45d1c665ab0244b7b2ff84de4c955b72.pdf",
+        "ossPdfOfdPath": "prod/20220928/45d1c665ab0244b7b2ff84de4c955b72.ofd",
+        "ossPdfOfdSize": 1080222
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818184125721018413dded020199",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181841250d1018413ddce5d01da",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184125721018413ddc0c1018f",
+          "title": "修改意见的报告 ",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184125721018413ddb169018d",
+          "title": "审查结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2022-09-28",
+      "sxrq": "2023-01-01",
+      "title": "河北省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e32b890fcba27cb5bf84667d5bd2a54dd4368e7987d31900a62a599b5d90ad98"
+}

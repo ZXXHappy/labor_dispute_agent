@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127d48c8d1399",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127d48c8d1399",
+      "ossFile": {
+        "ossWordPath": "prod/19940706/762a38c09fe942fba3fe98c055006e89.docx",
+        "ossWordOfdPath": "prod/19940706/762a38c09fe942fba3fe98c055006e89.ofd",
+        "ossWordOfdSize": 135767,
+        "ossPdfPath": "prod/19940706/5ddd87eec842436c879ea620f424b77d.pdf",
+        "ossPdfOfdPath": "prod/19940706/5ddd87eec842436c879ea620f424b77d.ofd",
+        "ossPdfOfdSize": 388378
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "郑州市人民代表大会常务委员会",
+      "gbrq": "1994-07-06",
+      "sxrq": null,
+      "title": "郑州市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c89fd195d5e26e00d4c573cddeb6e7c0e8231f358075cda3d78833bd20b8ed0f"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127ddc4c21c8c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127ddc4c21c8c",
+      "ossFile": {
+        "ossWordPath": "prod/19810603/8806d94b6ccd44d9859ec6003704f167.docx",
+        "ossWordOfdPath": "prod/19810603/8806d94b6ccd44d9859ec6003704f167.ofd",
+        "ossWordOfdSize": 48079,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山东省人民代表大会常务委员会",
+      "gbrq": "1981-06-03",
+      "sxrq": null,
+      "title": "山东省人大常委会关于对符合享受特殊贡献待遇条件的干部、工人提高退休费的执行意见",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f2f00a0caaeec163a3c578f2488a2e4b73cd8dfef9eb64d36736c4faaa68d024"
+}

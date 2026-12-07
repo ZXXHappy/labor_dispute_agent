@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612845bb5c04fa",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612845bb5c04fa",
+      "ossFile": {
+        "ossWordPath": "prod/20160929/ef9879e61e8341f58889ece180b055ee.docx",
+        "ossWordOfdPath": "prod/20160929/ef9879e61e8341f58889ece180b055ee.ofd",
+        "ossWordOfdSize": 160602,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广东省人民代表大会常务委员会",
+      "gbrq": "2016-09-29",
+      "sxrq": "2016-09-29",
+      "title": "广东省工资支付条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "695ac501623405fecb43039a631e34d9584711f182e69d850d513a5fe479cc27"
+}

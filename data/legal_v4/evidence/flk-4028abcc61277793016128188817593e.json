@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128188817593e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128188817593e",
+      "ossFile": {
+        "ossWordPath": "prod/20111127/19682397ec334242b076eec035f1626e.docx",
+        "ossWordOfdPath": "prod/20111127/19682397ec334242b076eec035f1626e.ofd",
+        "ossWordOfdSize": 137827,
+        "ossPdfPath": "prod/20111127/97974edfec6b48d8b06c9bb7e449abdd.pdf",
+        "ossPdfOfdPath": "prod/20111127/97974edfec6b48d8b06c9bb7e449abdd.ofd",
+        "ossPdfOfdSize": 9704029
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2011-11-27",
+      "sxrq": null,
+      "title": "湖南省企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "43c36613eb3577ab8797abd03219ffc32118b78e2d8783fb0591a1e48f6d8f60"
+}

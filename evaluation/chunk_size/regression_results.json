@@ -1,0 +1,32 @@
+{
+  "full_suite": {
+    "command": ".venv/Scripts/python.exe -m pytest -q --basetemp=data/test-review-final-v1 -o cache_dir=data/pytest-cache-review",
+    "passed": 230,
+    "milvus_tests": 16,
+    "seconds": 96.58
+  },
+  "final_corpus_suite": {
+    "command": ".venv/Scripts/python.exe -m pytest tests/test_legal_corpus.py tests/test_document_parser.py tests/test_legal_storage.py -q --basetemp=data/test-review-final-corpus -o cache_dir=data/pytest-cache-review --junitxml=evaluation/chunk_size/final_corpus_tests.xml",
+    "passed": 51,
+    "seconds": 11.02,
+    "includes_additional_official_date_completion_test": true
+  },
+  "environment": "NO_PROXY=localhost,127.0.0.1,::1 for local integration tests",
+  "warnings": [
+    "langchain-community sunset warning for explicitly requested official SQLStore integration"
+  ],
+  "case_database_readonly_counts": {
+    "cases": 11,
+    "case_turns": 5,
+    "case_commits": 4,
+    "checkpoints": 205
+  },
+  "runtime_collection": "labor_law_v3_1024",
+  "remaining_collections": [
+    "labor_law_v3_1024",
+    "timeout_demo_5c0f726b32f44c099b75a9336fc8a9f9",
+    "timeout_demo_9d960a0398054ade9f26330de6b1781f"
+  ],
+  "formal_v4_absent": true,
+  "temporary_experiment_collections_absent": true
+}

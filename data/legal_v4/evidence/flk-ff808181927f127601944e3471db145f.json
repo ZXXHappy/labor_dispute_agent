@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f127601944e3471db145f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f127601944e3471db145f",
+      "ossFile": {
+        "ossWordPath": "prod/20241129/27a5a041c31445469b1d5e9610199b32.docx",
+        "ossWordOfdPath": "prod/20241129/27a5a041c31445469b1d5e9610199b32.ofd",
+        "ossWordOfdSize": 135708,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181944069720194de35d5e658a2",
+          "title": "河南省第十四届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181944069720194de35ff5958aa",
+          "title": "关于《河南省失业保险条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0194de3613722ab8",
+          "title": "关于《河南省失业保险条例（修订草案）》审议修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0194de36283b2abc",
+          "title": "关于《河南省失业保险条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181944069720194de363b8458b1",
+          "title": "关于《河南省失业保险条例（修订草案）》初审情况的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2024-11-29",
+      "sxrq": "2025-03-01",
+      "title": "河南省失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f5f3967b6207ebfc96e8a02958d7ddec5acbe38cf31b93e0478d3e8cb2bc123d"
+}

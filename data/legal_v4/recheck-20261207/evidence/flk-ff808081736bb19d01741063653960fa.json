@@ -1,0 +1,223 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081736bb19d01741063653960fa",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808081736bb19d01741063653960fa",
+      "ossFile": {
+        "ossWordPath": "prod/20200722/4489d7e8ada04da28b27325c37229dda.docx",
+        "ossWordOfdPath": "prod/20200722/4489d7e8ada04da28b27325c37229dda.ofd",
+        "ossWordOfdSize": 122979,
+        "ossPdfPath": "prod/20200722/142d031916904eabb55538ce391e62a7.pdf",
+        "ossPdfOfdPath": "prod/20200722/142d031916904eabb55538ce391e62a7.ofd",
+        "ossPdfOfdSize": 697981
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808081736bb19d01741063653960fa",
+          "title": "青海省劳动保障监察条例",
+          "gbrq": "2020-07-22",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128013a5142ad",
+          "title": "青海省劳动保障监察条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817d04b213017d384a2f2a464b",
+          "title": "青海省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384a465a4e94",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384ad2c34673",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384ae3704676",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384aec674ec0",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384aece54ec1",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384b047941f0",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384b033d467b",
+          "title": "青海省人民代表大会常务委员会关于修改《青海省预算管理条例》等五十四部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384aade3466a",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384aaeee4eaf",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384abfeb4eb2",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384ab8d941dc",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384ac0c141e0",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384acbfd41e3",
+          "title": "关于《青海省预算管理条例》等54部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384a9b984663",
+          "title": "青海省人大法制委员会关于对《〈青海省预算管理条例〉等五十四部地方性法规修正案（草案）》审议结果的报告（书面）",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384a4e8e41c6",
+          "title": "青海省人大财政经济委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中财经方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384a56224654",
+          "title": "青海省人大环境资源保护委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中环境资源保护方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384a603a4e97",
+          "title": "青海省人大监察和司法委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中监察和司法方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d124368017d384a6c3b41cb",
+          "title": "青海省人大教科文卫委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中教科文卫方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817cff4ccc017d384a73d04e9a",
+          "title": "青海省人大民族侨务外事委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中民族侨务外事方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384a7b55465a",
+          "title": "青海省人大农牧委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中农牧方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d04b213017d384a872a465f",
+          "title": "青海省人大社会建设委员会关于《青海省预算管理条例》等54部地方性法规修正案（草案）中社会委职责方面法规修正案（草案）的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "青海省人民代表大会常务委员会",
+      "gbrq": "2020-07-22",
+      "sxrq": "2020-07-22",
+      "title": "青海省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "102b002e1451b33782f707768a3aa23e56c97ab6aa698f9a75637c37cfc7e125"
+}

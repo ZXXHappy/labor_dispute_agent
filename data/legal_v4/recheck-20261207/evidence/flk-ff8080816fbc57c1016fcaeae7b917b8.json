@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816fbc57c1016fcaeae7b917b8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8080816fbc57c1016fcaeae7b917b8",
+      "ossFile": {
+        "ossWordPath": "prod/20191211/0b21da166d324904813ee065f2659e22.doc",
+        "ossWordOfdPath": "prod/20191211/0b21da166d324904813ee065f2659e22.ofd",
+        "ossWordOfdSize": 153112,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "天津市人民代表大会常务委员会",
+      "gbrq": "2019-12-11",
+      "sxrq": "2020-03-01",
+      "title": "天津市基本医疗保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f6e79a3aadb11f36173d046cce45d69790f66ec180dfaedce494356d7ac0981a"
+}

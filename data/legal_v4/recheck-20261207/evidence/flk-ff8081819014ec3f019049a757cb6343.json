@@ -1,0 +1,103 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819014ec3f019049a757cb6343",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819014ec3f019049a757cb6343",
+      "ossFile": {
+        "ossWordPath": "prod/20240529/b3624f9a1471410aa06615061c53edc4.docx",
+        "ossWordOfdPath": "prod/20240529/b3624f9a1471410aa06615061c53edc4.ofd",
+        "ossWordOfdSize": 220483,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819014ec3f019049a757cb6343",
+          "title": "海南经济特区安全生产条例",
+          "gbrq": "2024-05-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285b0d1b1a67",
+          "title": "海南经济特区安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818191db10440192746a01b44201",
+          "title": "海南省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192997281270b9c",
+          "title": "海南省人民代表大会常务委员会关于修改《海南经济特区安全生产条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db10440192746a113b420e",
+          "title": "关于《海南经济特区安全生产条例（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db104401927469f7c641fb",
+          "title": "海南省人大法制委员会关于《海南省人民代表大会常务委员会关于修改〈海南经济特区安全生产条例〉的决定（草案）》修改意见的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db104401927469f28041f6",
+          "title": "海南省人大法制委员会关于《海南经济特区安全生产条例（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db10440192746a06d84206",
+          "title": "海南省人大社会建设委员会关于《海南经济特区安全生产条例（修正草案）》的审议意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818191db10440192746a0c41420a",
+          "title": "关于《海南省人民代表大会常务委员会关于修改〈海南经济特区安全生产条例〉的决定》变通上位法的说明",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2024-05-29",
+      "sxrq": "2024-10-01",
+      "title": "海南经济特区安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c73884dbad8ba6a7a2e4c65345d260ceda36d1adfa2878fc3f68c907e3e8a612"
+}

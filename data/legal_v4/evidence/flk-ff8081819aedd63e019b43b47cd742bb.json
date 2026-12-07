@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819aedd63e019b43b47cd742bb",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819aedd63e019b43b47cd742bb",
+      "ossFile": {
+        "ossWordPath": "prod/20251127/502ae17899794ef9be6c75f52c9e9ffd.docx",
+        "ossWordOfdPath": "prod/20251127/502ae17899794ef9be6c75f52c9e9ffd.ofd",
+        "ossWordOfdSize": 176971,
+        "ossPdfPath": "prod/20251127/535ae3108ada42e9b28969ed2a1c25be.pdf",
+        "ossPdfOfdPath": "prod/20251127/535ae3108ada42e9b28969ed2a1c25be.ofd",
+        "ossPdfOfdSize": 320761
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "5bafc1e276da42c8850e62f7c1e50b64",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "45c7e61e5c21443bb3c3bb85133529d4",
+          "title": "关于《福建省高质量充分就业促进条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "76e359a54ab2458ca11df943f3433999",
+          "title": "关于《福建省高质量充分就业促进条例（草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "45e458d7ebb34ee29f4705d151bc2f5c",
+          "title": "关于《福建省高质量充分就业促进条例（草案修改稿）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "9f045db63ef8483ba8dfd8c7b1c9563b",
+          "title": "关于《福建省高质量充分就业促进条例（草案）》审议意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2025-11-27",
+      "sxrq": "2026-01-01",
+      "title": "福建省高质量充分就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "5e35e62c0c4b1a0bd2c738758b1ef19b00422b1c63d58717111aa267de9c9837"
+}

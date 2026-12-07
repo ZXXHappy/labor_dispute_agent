@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d9030183c9d277db766c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d9030183c9d277db766c",
+      "ossFile": {
+        "ossWordPath": "prod/20210607/7daf065fe94c418db10319a02890eb2e.docx",
+        "ossWordOfdPath": "prod/20210607/7daf065fe94c418db10319a02890eb2e.ofd",
+        "ossWordOfdSize": 118763,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818364d9030183c9d277db766c",
+          "title": "贵阳市劳动保障监察条例",
+          "gbrq": "2021-06-07",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161288aa9104163",
+          "title": "贵阳市劳动保障监察条例",
+          "gbrq": "2012-01-05",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818184cc7b200184d36675f902e2",
+          "title": "黔常备〔2021〕16号《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7b200184d365f8d202d3",
+          "title": "黔常备〔2021〕16号--《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》文本",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7b200184d366473902da",
+          "title": "黔常备〔2021〕16号--贵州省人民代表大会常务委员会关于批准《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的决议",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7b200184d36656d202de",
+          "title": "黔常备〔2021〕16号--关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7b200184d366662802df",
+          "title": "黔常备〔2021〕16号--贵州省人民代表大会法制委员会关于《贵阳市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵阳市人民代表大会常务委员会",
+      "gbrq": "2021-06-07",
+      "sxrq": "2021-06-07",
+      "title": "贵阳市劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0abe3553bd411c683485185c1fc038dba695e1e7946199c39a8c4ece91e9922a"
+}

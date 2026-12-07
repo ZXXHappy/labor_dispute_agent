@@ -1,0 +1,95 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818189b5c3300189d350909a4a16",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818189b5c3300189d350909a4a16",
+      "ossFile": {
+        "ossWordPath": "prod/20220527/6f276fb2cd014226bb6f8cf66d8ca798.docx",
+        "ossWordOfdPath": "prod/20220527/6f276fb2cd014226bb6f8cf66d8ca798.ofd",
+        "ossWordOfdSize": 162742,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818189b5c3300189d350909a4a16",
+          "title": "山西省实施《中华人民共和国工会法》办法",
+          "gbrq": "2022-05-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128762e193418",
+          "title": "山西省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-09-28",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818188d7445c018a160abdee317b",
+          "title": "山西省人民代表大会常务委员会公告（第一百一十三号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d74454018a160ad2633297",
+          "title": "山西省人民代表大会常务委员会公告（第一百一十三号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d7445c018a160a643b3174",
+          "title": "关于《山西省实施〈中华人民共和国工会法》办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d74454018a160a79c2328e",
+          "title": "关于《山西省实施〈中华人民共和国工会法》办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d7445c018a160a3247316d",
+          "title": "山西省人大法制委员会关于《山西省实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d7445c018a160a4d0b3170",
+          "title": "山西省人大法制委员会关于《山西省实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2022-05-27",
+      "sxrq": "2022-07-01",
+      "title": "山西省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "32529172294d63718e30f638c6697c9a8e35bb501ac49f12b9084701925ec0d5"
+}

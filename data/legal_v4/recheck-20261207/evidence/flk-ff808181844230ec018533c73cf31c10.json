@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181844230ec018533c73cf31c10",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181844230ec018533c73cf31c10",
+      "ossFile": {
+        "ossWordPath": "prod/20221125/7acab30fa82945499031f783aa1e51b5.docx",
+        "ossWordOfdPath": "prod/20221125/7acab30fa82945499031f783aa1e51b5.ofd",
+        "ossWordOfdSize": 211749,
+        "ossPdfPath": "prod/20221125/c73d5c5cf7fb4850b1867fda0e867ad9.pdf",
+        "ossPdfOfdPath": "prod/20221125/c73d5c5cf7fb4850b1867fda0e867ad9.ofd",
+        "ossPdfOfdSize": 1009237
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181844230ec018533c73cf31c10",
+          "title": "甘肃省安全生产条例",
+          "gbrq": "2022-11-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128687be72728",
+          "title": "甘肃省安全生产条例",
+          "gbrq": "2016-05-21",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818184cc786601854dc59237232f",
+          "title": "甘肃省安全生产条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7d4d01854dc56e462326",
+          "title": "甘肃省安全生产条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc786601854dc55c2b2326",
+          "title": "甘肃省安全生产条例修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc786601854dc54a1b2323",
+          "title": "甘肃省安全生产条例审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "甘肃省人民代表大会常务委员会",
+      "gbrq": "2022-11-25",
+      "sxrq": "2023-01-01",
+      "title": "甘肃省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3d50e07c10eb50b212dee737fa50d543a516c2bf1a9996cdf3a41d6c5d5cfaf6"
+}

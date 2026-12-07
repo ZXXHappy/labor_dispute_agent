@@ -11,6 +11,10 @@ type Article = {
   source_file: string
   source_type: string
   pages: number[]
+  provision_id?: string
+  source_url?: string
+  province?: string
+  city?: string
 }
 
 type LookupExecution = {
@@ -401,9 +405,15 @@ async function submit() {
   void observeJob(jobs.value[requestId])
 }
 
-function documentUrl(article: Article, page?: number) {
-  const url = `/api/documents/${encodeURIComponent(article.source_file)}`
-  return article.source_type === 'pdf' && page ? `${url}#page=${page}` : url
+function officialUrl(article: Article) {
+  return article.source_url?.startsWith('https://') || article.source_url?.startsWith('http://') ? article.source_url : undefined
+}
+
+function provisionUrl(article: Article) {
+  const params = new URLSearchParams()
+  if (article.province) params.set('province', article.province)
+  if (article.city) params.set('city', article.city)
+  return `/api/law-provisions/${encodeURIComponent(article.provision_id ?? '')}?${params}`
 }
 
 function formatTime(value: string) {
@@ -548,13 +558,12 @@ onBeforeUnmount(() => {
             <h3>{{ article.law_name }} {{ article.article_label || `第${article.article_number}条` }}</h3>
             <p class="article-text">{{ article.text }}</p>
             <div class="source">
-              来源：{{ article.source_file }} · {{ article.article_label || `第${article.article_number}条` }}
-              <template v-if="article.source_type === 'pdf'">
-                <a v-if="!article.pages.length" :href="documentUrl(article)" target="_blank" rel="noopener">查看 PDF 原文</a>
-                <a v-for="page in article.pages" :key="page" :href="documentUrl(article, page)" target="_blank" rel="noopener">PDF 第 {{ page }} 页</a>
+              <template v-if="article.source_type === 'legal' && article.provision_id">
+                {{ article.city || article.province || '全国' }} · {{ article.article_label }}
+                <a v-if="officialUrl(article)" :href="officialUrl(article)" target="_blank" rel="noopener noreferrer">官方来源</a>
+                <a :href="provisionUrl(article)" target="_blank" rel="noopener">完整有效原文</a>
               </template>
-              <a v-else-if="article.source_type === 'txt'" :href="documentUrl(article)" target="_blank" rel="noopener">查看 TXT 原文</a>
-              <a v-else-if="article.source_type === 'docx'" :href="documentUrl(article)">下载 DOCX 原文</a>
+              <span v-else>历史来源：{{ article.source_file }}。旧版来源已退役，历史记录保留，不能自动映射为新版法规。</span>
             </div>
           </article>
         </section>

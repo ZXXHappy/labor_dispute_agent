@@ -1,0 +1,82 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f09310193f7c7c3d853bd",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f09310193f7c7c3d853bd",
+      "ossFile": {
+        "ossWordPath": "prod/20241129/994c7ab6cd4244658ffe0fd0b3e40189.docx",
+        "ossWordOfdPath": "prod/20241129/994c7ab6cd4244658ffe0fd0b3e40189.ofd",
+        "ossWordOfdSize": 174648,
+        "ossPdfPath": "prod/20241129/bf906af939734ad99c7c6644a674939d.pdf",
+        "ossPdfOfdPath": "prod/20241129/bf906af939734ad99c7c6644a674939d.ofd",
+        "ossPdfOfdSize": 319896
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0194024fc1d40a84",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0194024fd7380a86",
+          "title": "关于《福建省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0194024feab10a8b",
+          "title": "关于《福建省人力资源市场条例（草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0194025014240a0b",
+          "title": "关于《福建省人力资源市场条例（草案修改二稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0194024ffeca0a08",
+          "title": "关于《福建省人力资源市场条例（草案修改稿）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0194025028750a95",
+          "title": "关于《福建省人力资源市场条例（草案）》审议意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2024-11-29",
+      "sxrq": "2025-03-01",
+      "title": "福建省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "aac0a7d51c2913ca01a5338c6ef9c70787577d365140c690a24af4324d61f8e2"
+}

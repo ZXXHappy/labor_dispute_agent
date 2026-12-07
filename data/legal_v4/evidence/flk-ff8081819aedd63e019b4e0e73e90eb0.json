@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819aedd63e019b4e0e73e90eb0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819aedd63e019b4e0e73e90eb0",
+      "ossFile": {
+        "ossWordPath": "prod/20251205/6bf4775b002c45439a64ce0d0b8fc2c9.docx",
+        "ossWordOfdPath": "prod/20251205/6bf4775b002c45439a64ce0d0b8fc2c9.ofd",
+        "ossWordOfdSize": 150855,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819aedd63e019b4e0e73e90eb0",
+          "title": "河南省就业促进条例",
+          "gbrq": "2025-12-05",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127d35835128b",
+          "title": "河南省就业促进条例",
+          "gbrq": "2009-03-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "c97c07a651744353a1f9ddfe5c08afd0",
+          "title": "河南省第十四届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "7b6a7a4302fb4cb297009d7f01d03fca",
+          "title": "河南省人民代表大会常务委员会关于修改《河南省人民代表大会常务委员会联系省人民代表大会代表办法》等十一部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "18a9f1f423bf44a8a1d25f1954e5a8cb",
+          "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "73612fc975974d179212c86b6dd9dd76",
+          "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省人民代表大会常务委员会联系省人民代表大会代表办法〉等十一部地方性法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2025-12-05",
+      "sxrq": "2025-12-05",
+      "title": "河南省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "75144daddadacfff6a583f200056e3b3161a0cd785211316f6361388d1d46170"
+}

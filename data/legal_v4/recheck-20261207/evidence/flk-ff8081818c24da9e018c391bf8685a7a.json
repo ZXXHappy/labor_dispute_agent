@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24da9e018c391bf8685a7a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24da9e018c391bf8685a7a",
+      "ossFile": {
+        "ossWordPath": "prod/20231130/0c66623ae1454277a46386c23518813a.docx",
+        "ossWordOfdPath": "prod/20231130/0c66623ae1454277a46386c23518813a.ofd",
+        "ossWordOfdSize": 142522,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce0ed018c8704cb3b19ad",
+          "title": "湖南省第十四届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018c8704a0a819c6",
+          "title": "关于《湖南省社会保险基金监管条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c87048e5b19a7",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省社会保险基金监管条例（草案）》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c8704797519a4",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省社会保险基金监管条例（草案）》审议结果的报告 ",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3cdbf6018c8704dcd21a86",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省社会保险基金监管条例（草案）》修改情况的再说明",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2023-11-30",
+      "sxrq": "2024-01-01",
+      "title": "湖南省社会保险基金监管条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "593e5e68f9cd47ea72fe2ba341d5b865a9c7e792abd0ed0cc77d5b450fb98e11"
+}

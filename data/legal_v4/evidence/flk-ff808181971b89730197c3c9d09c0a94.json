@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181971b89730197c3c9d09c0a94",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181971b89730197c3c9d09c0a94",
+      "ossFile": {
+        "ossWordPath": "prod/20250530/37befac8b16e41538dd207831f9cc4c4.docx",
+        "ossWordOfdPath": "prod/20250530/37befac8b16e41538dd207831f9cc4c4.ofd",
+        "ossWordOfdSize": 162672,
+        "ossPdfPath": "prod/20250530/ae7d806dd9384f269b8ab62447812795.PDF",
+        "ossPdfOfdPath": "prod/20250530/ae7d806dd9384f269b8ab62447812795.ofd",
+        "ossPdfOfdSize": 7018419
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181971b89730197c3c9d09c0a94",
+          "title": "江苏省实施《中华人民共和国工会法》办法",
+          "gbrq": "2025-05-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817a332fe2017a369d7e63026a",
+          "title": "江苏省实施《中华人民共和国工会法》办法",
+          "gbrq": "2021-05-27",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127cbfce00c47",
+          "title": "江苏省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-10-23",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818197af9ccc0197cfa4b7cc1345",
+          "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818197af9ccc0197cfa45d29133e",
+          "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181966737700197cfa4cb256aa2",
+          "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b40197cfa4e0fa6428",
+          "title": "江苏省人民代表大会常务委员会关于修改《江苏省农业机械管理条例》等十二件地方性法规的决定审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2025-05-30",
+      "sxrq": "2025-05-30",
+      "title": "江苏省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9ad91f0cdac4814eb081973a1d2e4a6b9ce821d64aca8ed06ee33d6fef11cbdd"
+}

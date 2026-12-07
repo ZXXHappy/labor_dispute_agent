@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181907351a50190b49fc6167983",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181907351a50190b49fc6167983",
+      "ossFile": {
+        "ossWordPath": "prod/20240603/604846ab8984457fa3f4bd4eabdb1f06.docx",
+        "ossWordOfdPath": "prod/20240603/604846ab8984457fa3f4bd4eabdb1f06.ofd",
+        "ossWordOfdSize": 175743,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181907351a50190b49fc6167983",
+          "title": "新疆维吾尔自治区实施《中华人民共和国就业促进法》办法",
+          "gbrq": "2024-06-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128261150688c",
+          "title": "新疆维吾尔自治区实施《中华人民共和国就业促进法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a424b0191d46126407c5b",
+          "title": "新疆维吾尔自治区第十四届人民代表大会常务委员会公告(第26号)",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a46390191d460c3427aa4",
+          "title": "关于《新疆维吾尔自治区实施〈中华人民共和国就业促进法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a46390191d46097e17aa3",
+          "title": "关于《新疆维吾尔自治区实施_中华人民共和国就业促进法_办法（修订草案修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf00191d4603c3a0404",
+          "title": "关于《新疆维吾尔自治区实施〈中华人民共和国就业促进法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "新疆维吾尔自治区人大常务委员会",
+      "gbrq": "2024-06-03",
+      "sxrq": "2024-10-01",
+      "title": "新疆维吾尔自治区实施《中华人民共和国就业促进法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4e3d19117fd1cead35f550d271f69dc97d73b98734a2102cbb3016787ee6f3a1"
+}

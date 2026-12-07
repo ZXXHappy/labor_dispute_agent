@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612800cc6a4233",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612800cc6a4233",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/c79e5fa7fb874fdb9617241c2799fa9e.doc",
+        "ossWordOfdPath": "prod/19700101/c79e5fa7fb874fdb9617241c2799fa9e.ofd",
+        "ossWordOfdSize": 125019,
+        "ossPdfPath": "prod/19700101/a222c03f07af4337b40b47c1b772e061.pdf",
+        "ossPdfOfdPath": "prod/19700101/a222c03f07af4337b40b47c1b772e061.ofd",
+        "ossPdfOfdSize": 1366939
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "青海省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "青海省企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "ffd43e5d182818f3998dddd820847a619b3c4c8c1e408d6451ce05d56ec17310"
+}

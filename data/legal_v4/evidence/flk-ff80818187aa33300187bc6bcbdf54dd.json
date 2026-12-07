@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818187aa33300187bc6bcbdf54dd",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818187aa33300187bc6bcbdf54dd",
+      "ossFile": {
+        "ossWordPath": "prod/20230403/dd38fe8c231e421989474fe0b297a252.docx",
+        "ossWordOfdPath": "prod/20230403/dd38fe8c231e421989474fe0b297a252.ofd",
+        "ossWordOfdSize": 173995,
+        "ossPdfPath": "prod/20230403/1239231a9bf74c73b0824e61a51b06a3.pdf",
+        "ossPdfOfdPath": "prod/20230403/1239231a9bf74c73b0824e61a51b06a3.ofd",
+        "ossPdfOfdSize": 329340
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818187aa33300187bc6bcbdf54dd",
+          "title": "福建省实施《中华人民共和国工会法》办法",
+          "gbrq": "2023-04-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285ab1841a0e",
+          "title": "福建省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-12-18",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818187217f6e0187eadb6a41449b",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "DOCX",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818187aa32f90187eadc730609f2",
+          "title": "关于《福建省实施〈中华人民共和国工会法〉办法（修订草案）》的说明 ",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "DOCX",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818187aa32f90187eadd026b09f5",
+          "title": "关于《福建省实施〈中华人民共和国工会法〉办法（修订草案）》修改情况的报告 ",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "DOCX",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818187aa32f90187eade0cd009fc",
+          "title": "关于《福建省实施〈中华人民共和国工会法〉办法（修订草案修改稿）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "DOCX",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2023-04-03",
+      "sxrq": "2023-07-01",
+      "title": "福建省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3ee5bdc5756a97014d1a2e72599e1a0a56ce17ca62e261e94510949d00c0217a"
+}

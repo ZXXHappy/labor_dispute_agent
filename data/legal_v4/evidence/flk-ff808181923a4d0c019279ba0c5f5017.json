@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181923a4d0c019279ba0c5f5017",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181923a4d0c019279ba0c5f5017",
+      "ossFile": {
+        "ossWordPath": "prod/20240927/0dfd9956495641cea909dff0020fc4dc.docx",
+        "ossWordOfdPath": "prod/20240927/0dfd9956495641cea909dff0020fc4dc.ofd",
+        "ossWordOfdSize": 210462,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181923a4d0c019279ba0c5f5017",
+          "title": "天津市安全生产条例",
+          "gbrq": "2024-09-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128399b8e790f",
+          "title": "天津市安全生产条例",
+          "gbrq": "2016-11-18",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b0192c1bb2fba297d",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192c1bb43c82980",
+          "title": "关于《天津市安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192c1bb57ad2985",
+          "title": "关于《天津市安全生产条例（修订草案）》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192c1bb6ab929ac",
+          "title": "关于《天津市安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "天津市人民代表大会常务委员会",
+      "gbrq": "2024-09-27",
+      "sxrq": "2024-11-01",
+      "title": "天津市安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6b80f10663d838422fcfed33e6e1bf67c0ff9d3f85b43e9f51269482242509a7"
+}

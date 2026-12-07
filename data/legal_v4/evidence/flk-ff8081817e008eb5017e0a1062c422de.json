@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817e008eb5017e0a1062c422de",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817e008eb5017e0a1062c422de",
+      "ossFile": {
+        "ossWordPath": "prod/20211203/e9c27b1c77294ed4ba1a8a65edc3f4e9.docx",
+        "ossWordOfdPath": "prod/20211203/e9c27b1c77294ed4ba1a8a65edc3f4e9.ofd",
+        "ossWordOfdSize": 225343,
+        "ossPdfPath": "prod/20211203/daa69207e795417e8510c64bf9941513.pdf",
+        "ossPdfOfdPath": "prod/20211203/daa69207e795417e8510c64bf9941513.ofd",
+        "ossPdfOfdSize": 8365006
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817e008eb5017e0a1062c422de",
+          "title": "山东省安全生产条例",
+          "gbrq": "2021-12-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161283612bb75f5",
+          "title": "山东省安全生产条例",
+          "gbrq": "2017-01-18",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817dea9c18017e2e5572d20f9e",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817d99a39f017e2e558c734210",
+          "title": "关于《山东省安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817dea9c18017e2e5598bb0fa7",
+          "title": "关于《山东省安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山东省人民代表大会常务委员会",
+      "gbrq": "2021-12-03",
+      "sxrq": "2022-03-01",
+      "title": "山东省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6e9a1422f0e3b013af3b2a02a9519251e1e9ef5a6332dcccc6c0b542c71cd7d1"
+}

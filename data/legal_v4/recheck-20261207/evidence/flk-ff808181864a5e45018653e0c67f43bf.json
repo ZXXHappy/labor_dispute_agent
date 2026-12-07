@@ -1,0 +1,58 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181864a5e45018653e0c67f43bf",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181864a5e45018653e0c67f43bf",
+      "ossFile": {
+        "ossWordPath": "prod/20230112/ce4fcf27dc4c4e5d90a5a7ecd5bef637.doc",
+        "ossWordOfdPath": "prod/20230112/ce4fcf27dc4c4e5d90a5a7ecd5bef637.ofd",
+        "ossWordOfdSize": 171025,
+        "ossPdfPath": "prod/20230112/997aea46147b4416970db774e91f3347.PDF",
+        "ossPdfOfdPath": "prod/20230112/997aea46147b4416970db774e91f3347.ofd",
+        "ossPdfOfdSize": 7222253
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181865ee33601866cecc91c012d",
+          "title": "江苏省集体协商条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181865eebab01866cecdc43013d",
+          "title": "江苏省集体协商条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181865ee33601866ceceb890132",
+          "title": "江苏省集体协商条例审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2023-01-12",
+      "sxrq": "2023-05-01",
+      "title": "江苏省集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e243cfdddb116ba0ba22fba2b5d64500257e2ea9f2d7032c282a029cbdb7ad9b"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "collection": "chunk_exp_6de982f2f166_300",
+    "absent_after_cleanup": true
+  },
+  {
+    "collection": "chunk_exp_6de982f2f166_500",
+    "absent_after_cleanup": true
+  },
+  {
+    "collection": "chunk_exp_6de982f2f166_1000",
+    "absent_after_cleanup": true
+  }
+]

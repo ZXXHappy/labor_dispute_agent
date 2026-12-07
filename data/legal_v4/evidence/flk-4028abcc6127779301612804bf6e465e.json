@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612804bf6e465e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612804bf6e465e",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/9237779e21bf442c9c295848e44c2c84.docx",
+        "ossWordOfdPath": "prod/19700101/9237779e21bf442c9c295848e44c2c84.ofd",
+        "ossWordOfdSize": 141897,
+        "ossPdfPath": "prod/19700101/efbb230be6494e05abcb6851b51a2a51.pdf",
+        "ossPdfOfdPath": "prod/19700101/efbb230be6494e05abcb6851b51a2a51.ofd",
+        "ossPdfOfdSize": 2293613
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "江西省企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "80960d82d9d984db4e8d63879164763e9d51732f1b91c1cc4427f82e79385170"
+}

@@ -1,0 +1,82 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817e5817ac017e6ff705157c09",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817e5817ac017e6ff705157c09",
+      "ossFile": {
+        "ossWordPath": "prod/20211222/8d1841f1b4b54779ade1d4b1fda32ba9.docx",
+        "ossWordOfdPath": "prod/20211222/8d1841f1b4b54779ade1d4b1fda32ba9.ofd",
+        "ossWordOfdSize": 164145,
+        "ossPdfPath": "prod/20211222/a0984983537348678b632a7f7b8ea6da.pdf",
+        "ossPdfOfdPath": "prod/20211222/a0984983537348678b632a7f7b8ea6da.ofd",
+        "ossPdfOfdSize": 240331
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081818a21e6c3018c13baae990335",
+          "title": "公告60",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018c13ba54940328",
+          "title": "关于安徽省人力资源市场条例（草案修改稿）修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018c13ba6a690329",
+          "title": "关于《安徽省人力资源市场条例（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e8b2018c13ba7f41037a",
+          "title": "关于《安徽省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018c13ba2186031e",
+          "title": "关于《安徽省人力资源市场条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e8b2018c13ba3a700373",
+          "title": "关于《安徽省人力资源市场条例（草案）》审查意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "安徽省人民代表大会常务委员会",
+      "gbrq": "2021-12-22",
+      "sxrq": "2022-03-01",
+      "title": "安徽省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e9e825e03d077f855b40f487c345220dee53d05c1beb18b4057747a434b44a06"
+}

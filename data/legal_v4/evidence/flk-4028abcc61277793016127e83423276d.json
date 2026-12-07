@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e83423276d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e83423276d",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/4fb061a29d564325af76fb2c293c72a9.docx",
+        "ossWordOfdPath": "prod/19700101/4fb061a29d564325af76fb2c293c72a9.ofd",
+        "ossWordOfdSize": 135919,
+        "ossPdfPath": "prod/19700101/a547899f3fe942c4bf85ef7581ee618d.pdf",
+        "ossPdfOfdPath": "prod/19700101/a547899f3fe942c4bf85ef7581ee618d.ofd",
+        "ossPdfOfdSize": 2541073
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "云南省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "云南省职工劳动权益保障条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3562ab431ba054afe634a69dc493ba87aab4da5b9ceeaa2da0d5e3beb96b172d"
+}

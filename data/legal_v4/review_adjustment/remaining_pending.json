@@ -1,0 +1,643 @@
+[
+  {
+    "law_id": "flk-ff8080816f135f46016f212ea20a17f8",
+    "title": "中华人民共和国职业病防治法",
+    "reasons": [
+      "unresolved_related_amendment"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081817a66b816017a7956b7db0ad4",
+    "title": "中华人民共和国安全生产法",
+    "reasons": [
+      "unresolved_related_amendment"
+    ]
+  },
+  {
+    "law_id": "gov-1978-anzhi",
+    "title": "关于安置老弱病残干部的暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed",
+      "unresolved_partial_effect"
+    ]
+  },
+  {
+    "law_id": "gov-1978-tuixiu",
+    "title": "国务院关于工人退休、退职的暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed",
+      "unresolved_partial_effect"
+    ]
+  },
+  {
+    "law_id": "gov-1981-tanqin",
+    "title": "国务院关于职工探亲待遇的规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431605",
+    "title": "技工学校工作规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431518",
+    "title": "国有企业工资总额同经济效益挂钩规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431515",
+    "title": "职业技能鉴定规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431549",
+    "title": "职业资格证书规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431551",
+    "title": "专业技术资格评定试行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431555",
+    "title": "企业经济性裁减人员规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431554",
+    "title": "劳动监察员管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431560",
+    "title": "未成年工特殊保护规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431564",
+    "title": "职业资格证书制度暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431565",
+    "title": "国家机关、事业单位贯彻《国务院关于职工工作时间的规定》的实施办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431568",
+    "title": "违反《劳动法》有关劳动合同规定的赔偿办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431569",
+    "title": "社会保险审计暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431655",
+    "title": "外国人在中国就业管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431572",
+    "title": "劳动行政处罚听证程序规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431573",
+    "title": "劳动就业服务企业产权界定规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431574",
+    "title": "技工学校教育督导评估暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431575",
+    "title": "社会保险费征缴监督检查办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431576",
+    "title": "中华技能大奖和全国技术能手评选表彰管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-520462",
+    "title": "失业保险金申领发放办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431805",
+    "title": "人才市场管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431803",
+    "title": "外商投资职业介绍机构设立管理暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431584",
+    "title": "社会保险稽核办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431806",
+    "title": "外商投资人才中介机构管理暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431585",
+    "title": "因工死亡职工供养亲属范围规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431588",
+    "title": "集体合同规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431646",
+    "title": "企业年金基金管理机构资格认定暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431590",
+    "title": "关于实施《劳动保障监察条例》若干规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431591",
+    "title": "事业单位公开招聘人员暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431651",
+    "title": "中外合作职业技能培训办学管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431757",
+    "title": "就业服务与就业管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431593",
+    "title": "关于《中外合资人才中介机构管理暂行规定》的补充规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431594",
+    "title": "机关事业单位工作人员带薪年休假实施办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431597",
+    "title": "社会保险业务档案管理规定（试行）",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431606",
+    "title": "工伤认定办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431608",
+    "title": "部分行业企业工伤保险费缴纳办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431607",
+    "title": "非法用工单位伤亡人员一次性赔偿办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431643",
+    "title": "企业年金基金管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431614",
+    "title": "实施《中华人民共和国社会保险法》若干规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431609",
+    "title": "社会保险个人权益记录管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431766",
+    "title": "社会保险基金先行支付暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431615",
+    "title": "在中国境内就业的外国人参加社会保险暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431626",
+    "title": "企业劳动争议协商调解规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431634",
+    "title": "劳务派遣行政许可实施办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431639",
+    "title": "劳务派遣暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431647",
+    "title": "专业技术人员继续教育规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431765",
+    "title": "工伤保险辅助器具配置管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431652",
+    "title": "重大劳动保障违法行为社会公布办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431653",
+    "title": "专业技术人员资格考试违纪违规行为处理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431661",
+    "title": "劳动人事争议仲裁办案规则",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431665",
+    "title": "劳动人事争议仲裁组织规则",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431750",
+    "title": "事业单位公开招聘违纪违规行为处理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431752",
+    "title": "企业年金办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431768",
+    "title": "职称评审管理暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431769",
+    "title": "香港澳门台湾居民在内地（大陆）参加社会保险暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431807",
+    "title": "网络招聘服务管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-431810",
+    "title": "拖欠农民工工资失信联合惩戒对象名单管理暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-436454",
+    "title": "社会保险基金行政监督办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-494177",
+    "title": "社会保险基金监督举报工作管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-502242",
+    "title": "人力资源服务机构管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-542492",
+    "title": "劳动能力鉴定管理办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-576849",
+    "title": "超龄劳动者基本权益保障暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "flk-4028abcc61277793016127f26a4b323c",
+    "title": "长春经济技术开发区劳动管理规定",
+    "reasons": [
+      "unknown_local_scope"
+    ]
+  },
+  {
+    "law_id": "flk-2c90e5b96214c5010163910cb5113c93",
+    "title": "宁夏回族自治区劳动合同条例",
+    "reasons": [
+      "official_identity_mismatch"
+    ]
+  },
+  {
+    "law_id": "flk-4028abcc612777930161283f851c7f01",
+    "title": "深圳市实施《中华人民共和国工会法》办法",
+    "reasons": [
+      "unresolved_related_amendment"
+    ]
+  },
+  {
+    "law_id": "flk-4028abcc61277793016128717f7f2f93",
+    "title": "山西省职工劳动权益保障条例",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff80808177e75f880178621986b30712",
+    "title": "武汉住房公积金管理条例",
+    "reasons": [
+      "unknown_local_scope"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081818c24da9e018c803caafa4829",
+    "title": "广西壮族自治区劳动人事争议调解仲裁条例",
+    "reasons": [
+      "official_identity_mismatch"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081819014ec3f019049a757cb6343",
+    "title": "海南经济特区安全生产条例",
+    "reasons": [
+      "unknown_local_scope"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-1991-46",
+    "title": "城镇集体所有制企业工资同经济效益挂钩办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-1990-4",
+    "title": "企事业单位评聘专业技术职务若干问题暂行规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-1994-50",
+    "title": "机关、事业单位工人技术等级岗位考核暂行办法",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-1995-309",
+    "title": "关于贯彻执行《中华人民共和国劳动法》若干问题的意见",
+    "reasons": [
+      "official_effect_unconfirmed",
+      "unresolved_partial_effect"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-2003-12",
+    "title": "关于非全日制用工若干问题的意见",
+    "reasons": [
+      "official_effect_unconfirmed",
+      "unresolved_partial_effect"
+    ]
+  },
+  {
+    "law_id": "mohrss-norm-2021-56",
+    "title": "关于维护新就业形态劳动者劳动保障权益的指导意见",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "moe-norm-2021-4",
+    "title": "职业学校学生实习管理规定",
+    "reasons": [
+      "official_effect_unconfirmed"
+    ]
+  },
+  {
+    "law_id": "flk-ff808081774c7a3d0177716a15d11e36",
+    "title": "全国人民代表大会常务委员会关于授权国务院对职工退休退职办法进行部分修改和补充的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff808081777d07c501777f42ee4c01ed",
+    "title": "全国人民代表大会常务委员会关于废止有关劳动教养法律规定的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff808081774c7a3d0177709de6391a4e",
+    "title": "全国人民代表大会常务委员会关于授权国务院在河北省邯郸市等十二个试点城市行政区域暂时调整适用《中华人民共和国社会保险法》有关规定的决定（失效）",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff808181799df6140179b08345562ab8",
+    "title": "最高人民法院关于修改《最高人民法院关于在民事审判工作中适用〈中华人民共和国工会法〉若干问题的解释》等二十七件民事类司法解释的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff80818179f5da5e0179f9f63fe40c01",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国安全生产法》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081817b6471a2017b658442350075",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国人口与计划生育法》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081817dea9c18017dec5e28530214",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国工会法》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff8081818d6a4639018f1a7759c47964",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国农业技术推广法》、《中华人民共和国未成年人保护法》、《中华人民共和国生物安全法》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-ff80818191db10440191eb2614320909",
+    "title": "全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-f77b02f59d8e4b2e8299e4bf37f8862f",
+    "title": "国务院关于修改《全国年节及纪念日放假办法》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  },
+  {
+    "law_id": "flk-1d874d94d8844ab3b9cddf41b496bf66",
+    "title": "国务院关于修改《住房公积金管理条例》的决定",
+    "reasons": [
+      "official_not_current"
+    ]
+  }
+]

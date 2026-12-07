@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181844232f7018541f6ac170ee1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181844232f7018541f6ac170ee1",
+      "ossFile": {
+        "ossWordPath": "prod/20221123/30b2fe27f9e24a0eb69f62d7b3e7bdbd.docx",
+        "ossWordOfdPath": "prod/20221123/30b2fe27f9e24a0eb69f62d7b3e7bdbd.ofd",
+        "ossWordOfdSize": 208889,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181844232f7018541f6ac170ee1",
+          "title": "内蒙古自治区安全生产条例",
+          "gbrq": "2022-11-23",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161287f5b51397e",
+          "title": "内蒙古自治区安全生产条例",
+          "gbrq": "2017-05-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127e9c61d292c",
+          "title": "内蒙古自治区安全生产条例",
+          "gbrq": "2005-05-27",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818189611d560189728f72f403cf",
+          "title": "内蒙古自治区第十三届人民代表大会常务委员会公告第一○一号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e8b2018afd2a0b5d2c4d",
+          "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区安全生产条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d7445c0189728f8a3f171d",
+          "title": "关于《内蒙古自治区安全生产条例 （修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818188d744540189728fa01a1790",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区安全生产条例（修正草案）》 审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2022-11-23",
+      "sxrq": "2023-01-01",
+      "title": "内蒙古自治区安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6d1f368ada9e71bd60689144a8221325739399c104e578a9e31ad603437fc83c"
+}

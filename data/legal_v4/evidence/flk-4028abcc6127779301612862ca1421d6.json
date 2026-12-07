@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612862ca1421d6",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612862ca1421d6",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/bd4d1f7224274169a178bc0998c30629.docx",
+        "ossWordOfdPath": "prod/19700101/bd4d1f7224274169a178bc0998c30629.ofd",
+        "ossWordOfdSize": 159992,
+        "ossPdfPath": "prod/19700101/e66d23a50e4a4511938a5c84d4833961.pdf",
+        "ossPdfOfdPath": "prod/19700101/e66d23a50e4a4511938a5c84d4833961.ofd",
+        "ossPdfOfdSize": 1350364
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "辽宁省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "bf8af3a2dfd6d1366233a5710cc56a31e611551d1073f7fc0d927b3a4992869e"
+}

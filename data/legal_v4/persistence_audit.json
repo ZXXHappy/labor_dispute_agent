@@ -1,0 +1,36 @@
+{
+  "generation": "f834b0bf102aa193686c4bb67d2c5352af05e5a9df1dbaf2b604b33bd6625335",
+  "pilot": false,
+  "parents": 19233,
+  "chunks": 19237,
+  "mysql_table_bytes": {
+    "DATA_LENGTH": 32178176,
+    "INDEX_LENGTH": 9535488
+  },
+  "indexes": {
+    "sparse": {
+      "metric_type": "BM25",
+      "index_type": "SPARSE_INVERTED_INDEX",
+      "field_name": "sparse",
+      "index_name": "sparse",
+      "total_rows": 19237,
+      "indexed_rows": 19237,
+      "pending_index_rows": 0,
+      "state": "Finished"
+    },
+    "dense": {
+      "metric_type": "COSINE",
+      "index_type": "FLAT",
+      "field_name": "dense",
+      "index_name": "dense",
+      "total_rows": 19237,
+      "indexed_rows": 19237,
+      "pending_index_rows": 0,
+      "state": "Finished"
+    }
+  },
+  "collection_stats": {
+    "row_count": 19237
+  },
+  "all_records_equal": true
+}

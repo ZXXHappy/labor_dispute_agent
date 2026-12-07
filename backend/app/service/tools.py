@@ -9,21 +9,28 @@ from pydantic import ValidationError
 from ..model.severance import SeveranceArguments, SeveranceInputs
 from .knowledge import KnowledgeBase
 from .mcp_client import MCPServiceError, ShebaoMCPClient
+from .regions import case_region
 
 
 def create_tools(knowledge: KnowledgeBase, mcp_client: ShebaoMCPClient) -> list:
     @tool
-    async def lookup_law_article(law_name: str, article_number: str, source_file: str | None = None) -> dict:
+    async def lookup_law_article(law_name: str, article_number: str, source_file: str | None = None,
+                                 facts: Annotated[dict | None, InjectedState("facts_by_key")] = None) -> dict:
         """精确查询入库法规完整条文。提供法规名、条号，可指定来源文件。无结果返回 not_found，多来源返回 ambiguous，请用户选择来源。"""
-        sources = await knowledge.aarticle_sources(law_name, article_number, source_file)
+        scope = {}
+        if hasattr(knowledge, "city_provinces"):
+            region = case_region(facts or {}, knowledge.city_provinces)
+            scope = {key: region[key] for key in ("province", "city")}
+        sources = await knowledge.aarticle_sources(law_name, article_number, source_file, **scope)
         if not sources:
             return {"status": "not_found", "law_name": law_name, "article_number": article_number}
         if len(sources) > 1:
             return {"status": "ambiguous", "candidates": sources}
-        article = await knowledge.aget_article(**sources[0])
+        article = sources[0] if sources[0].get("source_type") == "legal" else await knowledge.aget_article(**sources[0])
         if not article:
             return {"status": "not_found", "law_name": law_name, "article_number": article_number}
-        article = {**article, "id": f"{article['source_file']}::{article['article_label']}"}
+        if article.get("source_type") != "legal":
+            article = {**article, "id": f"{article['source_file']}::{article['article_label']}"}
         return {"status": "ok", "article": article}
 
     @tool

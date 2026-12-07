@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081777d07c501777f42ee4c01ed",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808081777d07c501777f42ee4c01ed",
+      "ossFile": {
+        "ossWordPath": "prod/20131228/e8a3573b6bdc44e5ae2bc021ddfe7d42.docx",
+        "ossWordOfdPath": "prod/20131228/e8a3573b6bdc44e5ae2bc021ddfe7d42.ofd",
+        "ossWordOfdSize": 31131,
+        "ossPdfPath": "prod/20131228/714aa3ad349f495fb593b4ae2f457543.pdf",
+        "ossPdfOfdPath": "prod/20131228/714aa3ad349f495fb593b4ae2f457543.ofd",
+        "ossPdfOfdSize": 383609
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "有关法律问题和重大问题的决定（部分）",
+      "zdjgName": "全国人民代表大会常务委员会",
+      "gbrq": "2013-12-28",
+      "sxrq": "2013-12-28",
+      "title": "全国人民代表大会常务委员会关于废止有关劳动教养法律规定的决定",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a9706979294946ecf863258c4a915aa035dad3d801876197ee0d115bbeddcb6d"
+}

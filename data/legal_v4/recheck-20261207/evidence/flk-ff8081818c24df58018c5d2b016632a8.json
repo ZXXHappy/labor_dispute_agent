@@ -1,0 +1,93 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24df58018c5d2b016632a8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24df58018c5d2b016632a8",
+      "ossFile": {
+        "ossWordPath": "prod/20231201/abb4b9f053d74d08a53b2c46fdbbe688.docx",
+        "ossWordOfdPath": "prod/20231201/abb4b9f053d74d08a53b2c46fdbbe688.ofd",
+        "ossWordOfdSize": 171456,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818c24df58018c5d2b016632a8",
+          "title": "湖北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2023-12-01",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff808181844230ec0185528bca584f8c",
+          "title": "湖北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2022-11-25",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161285d63991c99",
+          "title": "湖北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2003-09-27",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce0ed018c9ea305cb25b6",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018c9ea2de2d0271",
+          "title": "关于《湖北省实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c9ea2cbea25b0",
+          "title": "湖北省人民代表大会法制委员会关于《湖北省实施〈中华人民共和国工会法〉办法（修订草案二审稿）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c9ea2b74525af",
+          "title": "湖北省人民代表大会法制委员会关于《湖北省实施中华人民共和国工会法办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018c9ea3182225a0",
+          "title": "议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2023-12-01",
+      "sxrq": "2024-03-01",
+      "title": "湖北省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "af9faac92ed4cd9fe018f3b878c9081064b2ac389eb13a6b780b29ad3e72a343"
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817e9b2546017efc520e274d7a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817e9b2546017efc520e274d7a",
+      "ossFile": {
+        "ossWordPath": "prod/20220120/120bcc3eaee449909905dc2e62b8cd2a.doc",
+        "ossWordOfdPath": "prod/20220120/120bcc3eaee449909905dc2e62b8cd2a.ofd",
+        "ossWordOfdSize": 110082,
+        "ossPdfPath": "prod/20220120/f67cd9baf770450fa35c43b1d54e8ac8.PDF",
+        "ossPdfOfdPath": "prod/20220120/f67cd9baf770450fa35c43b1d54e8ac8.ofd",
+        "ossPdfOfdSize": 2606221
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817e9b2546017efc520e274d7a",
+          "title": "徐州市工会劳动法律监督条例",
+          "gbrq": "2022-01-20",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127dbe69e1ab2",
+          "title": "徐州市工会劳动法律监督条例",
+          "gbrq": "2008-08-04",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817f48d8de017f63657c100c85",
+          "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f48d6f4017f63656a3d0c58",
+          "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f48f067017f6365861f0c7c",
+          "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定批准通知",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f48d8de017f63658cb10c8c",
+          "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f48d8de017f636581c30c88",
+          "title": "徐州市人民代表大会常务委员会关于修改《徐州市村集体经济组织财务管理条例》等六件地方性法规的决定审议意见报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "徐州市人民代表大会常务委员会",
+      "gbrq": "2022-01-20",
+      "sxrq": "2022-03-01",
+      "title": "徐州市工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f9957143c42709e378b66e55e7cacc34a236a6ff3efa54c828fb84ccd3c6467c"
+}

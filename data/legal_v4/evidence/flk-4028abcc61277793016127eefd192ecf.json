@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127eefd192ecf",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127eefd192ecf",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/95e69c49a4714bd386b8da9901f22dfd.docx",
+        "ossWordOfdPath": "prod/19700101/95e69c49a4714bd386b8da9901f22dfd.ofd",
+        "ossWordOfdSize": 126362,
+        "ossPdfPath": "prod/19700101/43f75ec5b38b4692a5e93c157cbfb051.pdf",
+        "ossPdfOfdPath": "prod/19700101/43f75ec5b38b4692a5e93c157cbfb051.ofd",
+        "ossPdfOfdSize": 2651211
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "江西省职工代表大会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9f9ef233da973d83f43cf469cc46cf98bf968ddfc008ed18823aff203165bba0"
+}

@@ -4,13 +4,12 @@ import asyncio
 import json
 
 import pytest
+from tests.test_stream import streaming as streaming
+from tests.test_turns import turns as turns
 from langchain_core.messages import AIMessageChunk
 
-from backend.app.exceptions import ModelOutputError
-from backend.app.model.workflow import LegalAnalysisDraft
 from backend.app.service.turn_events import AnalysisJSONPreview
-from tests.test_stream import frames, streaming
-from tests.test_turns import turns
+from tests.test_stream import frames
 
 
 @pytest.mark.parametrize("ascii_only", [False, True])
@@ -162,7 +161,7 @@ async def test_live_preview_precedes_commit_disconnect_dedups_and_one_final_assi
         assert all(event["data"][key] == turn[key] for key in ("case_id", "turn_id", "request_id"))
         assert (await service.get_turn(turn["turn_id"]))["status"] == "running"
         assert (await service.get_case(turn["case_id"])).result is None
-        durable = await service.workers.run(service.repository.events, turn["turn_id"], 0)
+        durable = await service.repository.events(turn["turn_id"], 0)
         assert not any(item["event"] in {"text_delta", "result"} for item in durable)
         await observer.aclose()
         again = await service.start_turn("我工作三年", request_id="live-text")
@@ -198,7 +197,7 @@ async def test_partial_text_failure_never_enters_committed_history(streaming, in
         assert current.facts == old.facts and current.result == old.result
         assert len(current.messages) == 3 and sum(message.role == "assistant" for message in current.messages) == 1
         assert all("先核对理由" not in message.content for message in current.messages)
-        events = await service.workers.run(service.repository.events, turn["turn_id"], 0)
+        events = await service.repository.events(turn["turn_id"], 0)
         assert events[-2]["event"] == "error" and events[-1]["event"] == "done"
         assert not service._previews
     finally:

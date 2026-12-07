@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819014ec3f0190258783963d9c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819014ec3f0190258783963d9c",
+      "ossFile": {
+        "ossWordPath": "prod/20240529/d012bc0eec4d4478b3826d43b67a01a6.docx",
+        "ossWordOfdPath": "prod/20240529/d012bc0eec4d4478b3826d43b67a01a6.ofd",
+        "ossWordOfdSize": 226546,
+        "ossPdfPath": "prod/20240529/4e4168340e1341ebad523fa0b8573cea.pdf",
+        "ossPdfOfdPath": "prod/20240529/4e4168340e1341ebad523fa0b8573cea.ofd",
+        "ossPdfOfdSize": 387591
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819014ec3f0190258783963d9c",
+          "title": "福建省安全生产条例",
+          "gbrq": "2024-05-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128019163430f",
+          "title": "福建省安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818f197cf0019049c57f3a0aa1",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b019049c5915601cc",
+          "title": "关于《福建省安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639019049c5b99e01cd",
+          "title": "关于《福建省安全生产条例（修订草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf0019049c5d09e0aa6",
+          "title": "关于《福建省安全生产条例（修订草案修改稿）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b019049c5a55601ce",
+          "title": "关于《福建省安全生产条例（修订草案）》审议意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2024-05-29",
+      "sxrq": "2024-09-01",
+      "title": "福建省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "b70204a9d72462879c020d9e67733705f1c511eede4a2d37d3b03b005ba7c8fa"
+}

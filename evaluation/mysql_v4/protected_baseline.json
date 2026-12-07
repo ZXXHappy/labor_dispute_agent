@@ -1,0 +1,12 @@
+{
+  "case_counts": {
+    "cases": 11,
+    "case_turns": 5,
+    "case_commits": 4,
+    "checkpoints": 205
+  },
+  "case_database_sha256": "9462c282230ae033260c162755ceb590ed4ade804231ddbb7f520e3c893e4cec",
+  "v3_entities": 276,
+  "v3_text_sha256": "2dfea104ae54804b4c82ef452b1d49200aba98df18de12c0c901d73b3523f386",
+  "runtime_collection": "labor_law_v3_1024"
+}

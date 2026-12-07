@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0931019467958af20449",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0931019467958af20449",
+      "ossFile": {
+        "ossWordPath": "prod/20241219/dd54ccad44b64339b7b2ade260c3db09.docx",
+        "ossWordOfdPath": "prod/20241219/dd54ccad44b64339b7b2ade260c3db09.ofd",
+        "ossWordOfdSize": 147236,
+        "ossPdfPath": "prod/20241219/af04060783a045f2b291ed5f4fd05331.pdf",
+        "ossPdfOfdPath": "prod/20241219/af04060783a045f2b291ed5f4fd05331.ofd",
+        "ossPdfOfdSize": 310694
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181944069720194783203002f71",
+          "title": "《黑龙江省工会条例》公告40号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01947831fdfd7a2b",
+          "title": "《黑龙江省工会条例》说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819440697201947831f8592f6a",
+          "title": "《黑龙江省工会条例》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819440697201947831f30f2f65",
+          "title": "《黑龙江省工会条例》审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黑龙江省人民代表大会常务委员会",
+      "gbrq": "2024-12-19",
+      "sxrq": "2025-02-01",
+      "title": "黑龙江省工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "06e2dae3734407d3d1666991d3c0531e2d982bf1418753a22377cd943609d69f"
+}

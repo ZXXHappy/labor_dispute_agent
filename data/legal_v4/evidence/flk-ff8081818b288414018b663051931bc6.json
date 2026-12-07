@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818b288414018b663051931bc6",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818b288414018b663051931bc6",
+      "ossFile": {
+        "ossWordPath": "prod/20231003/e02e63e1b14c4c93b2fd9d58645d15a8.docx",
+        "ossWordOfdPath": "prod/20231003/e02e63e1b14c4c93b2fd9d58645d15a8.ofd",
+        "ossWordOfdSize": 179480,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818b288414018b663051931bc6",
+          "title": "新疆维吾尔自治区安全生产条例",
+          "gbrq": "2023-10-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "2c90e5b96c128b4c016d71da512c2de8",
+          "title": "新疆维吾尔自治区安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818a21e8b2018b675fb0bf1ab9",
+          "title": "新疆维吾尔自治区第十四届人民代表大会常务委员会公告（第12号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21dc13018b675f716b198a",
+          "title": "关于《新疆维吾尔自治区安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e8b2018b675f86131ab5",
+          "title": "关于《新疆维吾尔自治区安全生产条例（修订草案修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21dc13018b675f9b41198e",
+          "title": "关于《新疆维吾尔自治区安全生产条例(修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "新疆维吾尔自治区人大常务委员会",
+      "gbrq": "2023-10-03",
+      "sxrq": "2023-12-01",
+      "title": "新疆维吾尔自治区安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a37b215198e4fcefb6d572754f117694e38c4a828f29d1f173e35e1af58f995e"
+}

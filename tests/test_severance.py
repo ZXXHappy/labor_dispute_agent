@@ -73,7 +73,7 @@ async def test_tool_schema_hides_all_state_and_old_calculator_is_not_registered(
 @pytest.mark.parametrize("field", ["monthlySalary", "workMonths", "remainderDays", "type", "avgWage", "taxFreeLimit", "minimumWage", "standardContext"])
 async def test_missing_parameters_do_not_infer_standards_or_call_remote(tmp_path, field, analyzer_factory):
     remote = RemoteStub()
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
     analyzer.model = SeveranceModel(INPUTS | {field: None, "city": "北京"})
     result = (await analyzer.run("请按我选择的方案试算，但还有参数未提供"))
     assert result["tool_results"][0]["result"]["status"] == "needs_input"
@@ -90,7 +90,7 @@ async def test_missing_parameters_do_not_infer_standards_or_call_remote(tmp_path
 ])
 async def test_unconfirmed_rules_are_blocked_without_amount_or_remote_call(tmp_path, changes, analyzer_factory):
     remote = RemoteStub()
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
     analyzer.model = SeveranceModel(INPUTS | changes)
     result = (await analyzer.run("请试算这一特殊情形的补偿金额"))
     assert result["tool_results"][0]["result"]["status"] == "unsupported"
@@ -103,7 +103,7 @@ async def test_unconfirmed_rules_are_blocked_without_amount_or_remote_call(tmp_p
 @pytest.mark.parametrize("scenario", ["N+1", "N+2"])
 async def test_notice_salary_must_be_provided_separately(tmp_path, scenario, analyzer_factory):
     remote = RemoteStub()
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
     analyzer.model = SeveranceModel(INPUTS | {"type": scenario})
     result = (await analyzer.run("请按所选额外月份方案试算"))
     assert any("上一个月" in field for field in result["missing_information"])
@@ -124,7 +124,7 @@ async def test_selected_scenarios_use_remote_results_and_explicit_notice_salary(
             return {"data": result["structuredContent"], "content": [result["content"][0]["text"]]}
 
     remote = Replay()
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
     analyzer.model = SeveranceModel(INPUTS | changes)
     result = (await analyzer.run("请按明确选择的试算方案调用远程计算工具"))
     data = result["tool_results"][0]["result"]["data"]
@@ -139,7 +139,7 @@ async def test_selected_scenarios_use_remote_results_and_explicit_notice_salary(
 
 async def test_required_calculation_without_tool_call_cannot_fall_back_to_model(tmp_path, analyzer_factory):
     remote = RemoteStub()
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), remote)
     model = SeveranceModel(INPUTS)
     model.selected_calls = []
     analyzer.model = model
@@ -162,7 +162,7 @@ async def test_model_cannot_add_unreturned_hypothetical_amounts(tmp_path, unsupp
                                               suggestions=[unsupported_text], missing_information=[unsupported_text])
             return Runnable()
 
-    analyzer = await analyzer_factory(Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), RemoteStub())
+    analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge(), RemoteStub())
     analyzer.model = IncorrectExplanation(INPUTS | {"workMonths": 29})
     result = (await analyzer.run("请按最新工龄试算，不要推演其他数值"))
     assert "应发22500" in result["analysis"]
@@ -173,10 +173,11 @@ async def test_model_cannot_add_unreturned_hypothetical_amounts(tmp_path, unsupp
 
 
 async def test_historical_remote_explanation_is_guarded_without_rewriting_checkpoint(tmp_path, analyzer_factory, blocking_io):
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
     analyzer = await analyzer_factory(settings, EmptyKnowledge(), RemoteStub())
     analyzer.model = SeveranceModel(INPUTS | {"workMonths": 29})
-    database = Database(settings.case_db_path)
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     service = CaseService(CaseRepository(database), analyzer, workers=blocking_io)
     turn = (await service.turn("请试算N，工龄两年五个月整"))
     case_id = turn["case_id"]
@@ -191,17 +192,18 @@ async def test_historical_remote_explanation_is_guarded_without_rewriting_checkp
     assert "应发22500" in detail.messages[-1].content
     assert (await analyzer.get_conversation(case_id))["result"]["analysis"] == bad_result["analysis"]
     await analyzer.checkpointer.conn.close()
-    database.engine.dispose()
+    (await database.engine.dispose())
 
 
 async def test_multiturn_corrections_payload_tool_message_error_and_restart(tmp_path, analyzer_factory, blocking_io, http_client_factory):
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
     remote = RemoteStub()
     analyzer = await analyzer_factory(settings, EmptyKnowledge(), remote)
     model = SeveranceModel(INPUTS | {"monthlySalary": None})
     model.updates = {"税务公告免税额度": "360000", "最低月工资": "2500", "适用补偿社平月工资": "10000"}
     analyzer.model = model
-    database = Database(settings.case_db_path)
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     service = CaseService(CaseRepository(database), analyzer, workers=blocking_io)
     app.dependency_overrides[get_case_service] = lambda: service
     app.dependency_overrides[get_analyzer] = lambda: analyzer
@@ -233,13 +235,14 @@ async def test_multiturn_corrections_payload_tool_message_error_and_restart(tmp_
         # The successful earlier result remains separately readable.
         assert (await client.get(f"/api/cases/{case_id}")).json()["messages"][5]["result"] == corrected["result"]
         await analyzer.checkpointer.conn.close()
-        database.engine.dispose()
+        (await database.engine.dispose())
         restarted = await analyzer_factory(settings, EmptyKnowledge(), remote)
-        restored_db = Database(settings.case_db_path)
+        restored_db = Database(settings.checkpoint_db_path)
+        await restored_db.initialize()
         restored = (await CaseService(CaseRepository(restored_db), restarted, workers=blocking_io).get_case(case_id))
         assert restored.messages[5].result["tool_results"][0]["result"]["data"]["grossSeverance"] == 22500
         assert restored.result["tool_results"][0]["result"]["status"] == "service_error"
         await restarted.checkpointer.conn.close()
-        restored_db.engine.dispose()
+        (await restored_db.engine.dispose())
     finally:
         app.dependency_overrides.clear()

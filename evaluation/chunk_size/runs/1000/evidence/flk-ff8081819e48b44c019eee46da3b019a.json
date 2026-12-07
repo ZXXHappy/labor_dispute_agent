@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819e48b44c019eee46da3b019a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819e48b44c019eee46da3b019a",
+      "ossFile": {
+        "ossWordPath": "prod/20260527/412712062c66403b81113cf7d34ee189.docx",
+        "ossWordOfdPath": "prod/20260527/412712062c66403b81113cf7d34ee189.ofd",
+        "ossWordOfdSize": 175672,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819e48b44c019eee46da3b019a",
+          "title": "江苏省工资支付条例",
+          "gbrq": "2026-05-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817cbae136017ccb205d9250bf",
+          "title": "江苏省工资支付条例",
+          "gbrq": "2021-09-29",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161283df7897d75",
+          "title": "江苏省工资支付条例",
+          "gbrq": "2010-09-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "07f2d8ad0e19466cbea01c86c25b0320",
+          "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "752d55ecfdaa4ebfb0da4c907dcbf2db",
+          "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "1254226e304749c3b7c2429901f4baab",
+          "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "9d31e8dbdfa141b498a49dcec14426ec",
+          "title": "江苏省人民代表大会常务委员会关于修改《昆山深化两岸产业合作试验区条例》等九件地方性法规的决定审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2026-05-27",
+      "sxrq": "2026-05-27",
+      "title": "江苏省工资支付条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "85c21d319aad430dc66e4d0a29ee8816ce2f9b25b645f04a96f63f8c74711f84"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f41260ca619e7",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8080816f3cbb3c016f41260ca619e7",
+      "ossFile": {
+        "ossWordPath": "prod/19950325/c016ce9c3eb5490aa1cc48c8d933a3d4.docx",
+        "ossWordOfdPath": "prod/19950325/c016ce9c3eb5490aa1cc48c8d933a3d4.ofd",
+        "ossWordOfdSize": 47723,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "行政法规",
+      "zdjgName": "国务院",
+      "gbrq": "1995-03-25",
+      "sxrq": null,
+      "title": "国务院关于职工工作时间的规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "2ddddd7b769771be4d7083f9dd240cd4fc61a5c7af76369dad818260fc719467"
+}

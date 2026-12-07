@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161287a3e8536fc",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161287a3e8536fc",
+      "ossFile": {
+        "ossWordPath": "prod/20120331/1ccc5ad9897444b4905dac557b3d86be.docx",
+        "ossWordOfdPath": "prod/20120331/1ccc5ad9897444b4905dac557b3d86be.ofd",
+        "ossWordOfdSize": 119179,
+        "ossPdfPath": "prod/20120331/b25de00ebb5445dfb909bd873391d403.pdf",
+        "ossPdfOfdPath": "prod/20120331/b25de00ebb5445dfb909bd873391d403.ofd",
+        "ossPdfOfdSize": 97054
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2012-03-31",
+      "sxrq": null,
+      "title": "福建省城镇企业职工基本养老保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d820e4bba8ba36fd54fa07129e64534b154588cd17fa39178a42605d7c430596"
+}

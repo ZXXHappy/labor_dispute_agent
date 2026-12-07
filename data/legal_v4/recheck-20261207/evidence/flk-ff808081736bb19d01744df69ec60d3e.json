@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081736bb19d01744df69ec60d3e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808081736bb19d01744df69ec60d3e",
+      "ossFile": {
+        "ossWordPath": "prod/20200805/5679eaaafb3d4a7fa7a48d1ea03dc59a.docx",
+        "ossWordOfdPath": "prod/20200805/5679eaaafb3d4a7fa7a48d1ea03dc59a.ofd",
+        "ossWordOfdSize": 79318,
+        "ossPdfPath": "prod/20200805/30af8429a0dd4f61bf018eceb8b1084e.pdf",
+        "ossPdfOfdPath": "prod/20200805/30af8429a0dd4f61bf018eceb8b1084e.ofd",
+        "ossPdfOfdSize": 535367
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": "2020-08-05",
+      "sxrq": "2020-12-01",
+      "title": "辽宁省企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a92a946ace9665c8d751c49ad24c7cdff5327eb1f2b5229b084ed962aacb6b17"
+}

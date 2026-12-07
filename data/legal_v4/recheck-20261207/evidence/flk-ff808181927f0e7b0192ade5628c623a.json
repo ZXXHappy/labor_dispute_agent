@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b0192ade5628c623a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b0192ade5628c623a",
+      "ossFile": {
+        "ossWordPath": "prod/20240930/cd9bde316d3a4f728b8e746816f68070.docx",
+        "ossWordOfdPath": "prod/20240930/cd9bde316d3a4f728b8e746816f68070.ofd",
+        "ossWordOfdSize": 163552,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b0192ade5628c623a",
+          "title": "吉林省人力资源市场条例",
+          "gbrq": "2024-09-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081818996dd3d0189a0b8e1bf0119",
+          "title": "吉林省人力资源市场条例",
+          "gbrq": "2023-05-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b0192dae6b3c74072",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192dae694f7414c",
+          "title": "修改决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192dae6a716406c",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192dae6a1954069",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2024-09-30",
+      "sxrq": "2024-09-30",
+      "title": "吉林省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e233909f66058da079bdfbf2f284ccbc10e27bf88c5809e81f6a5e41ea89390a"
+}

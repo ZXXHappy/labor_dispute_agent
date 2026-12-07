@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181971b83ab01978cb844a3495e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181971b83ab01978cb844a3495e",
+      "ossFile": {
+        "ossWordPath": "prod/20250529/acfaf81a840b4be782471d84378e9b7f.docx",
+        "ossWordOfdPath": "prod/20250529/acfaf81a840b4be782471d84378e9b7f.ofd",
+        "ossWordOfdSize": 164000,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181971552b40197a5e7b94a437f",
+          "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第五十四号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b40197a5e78e794377",
+          "title": "关于《内蒙古自治区保障农民工工资支付条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b40197a5e7784b4374",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区保障农民工工资支付条例（草案修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b40197a5e75f254371",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区保障农民工工资支付条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2025-05-29",
+      "sxrq": "2025-07-01",
+      "title": "内蒙古自治区保障农民工工资支付条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "ebfcda25f5d54baf1aa6fcda53d3c05641b163d5a5295cb96f20e6e0469f1033"
+}

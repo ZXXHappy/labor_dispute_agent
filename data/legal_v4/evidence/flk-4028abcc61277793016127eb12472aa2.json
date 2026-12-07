@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127eb12472aa2",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127eb12472aa2",
+      "ossFile": {
+        "ossWordPath": "prod/20051125/aec785b5e5414dc7a0b250158753a6bd.docx",
+        "ossWordOfdPath": "prod/20051125/aec785b5e5414dc7a0b250158753a6bd.ofd",
+        "ossWordOfdSize": 137889,
+        "ossPdfPath": "prod/20051125/b360803bf83647aba33bc88b29a115d7.pdf",
+        "ossPdfOfdPath": "prod/20051125/b360803bf83647aba33bc88b29a115d7.ofd",
+        "ossPdfOfdSize": 180914
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "济南市人民代表大会常务委员会",
+      "gbrq": "2005-11-25",
+      "sxrq": null,
+      "title": "济南市工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "756d9111f9b4b37388977924d9a69b31369a1b06f155f10699238758f18436cc"
+}

@@ -1,0 +1,107 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819ff541ea01a040cf1be0516e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819ff541ea01a040cf1be0516e",
+      "ossFile": {
+        "ossWordPath": "prod/20260730/98793c77738b4151bb2546152dc09995.docx",
+        "ossWordOfdPath": "prod/20260730/98793c77738b4151bb2546152dc09995.ofd",
+        "ossWordOfdSize": 262099,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819ff541ea01a040cf1be0516e",
+          "title": "湖北省安全生产条例",
+          "gbrq": "2026-07-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff808181844230ec0185529b00515114",
+          "title": "湖北省安全生产条例",
+          "gbrq": "2022-11-25",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161288e5ca144b3",
+          "title": "湖北省安全生产条例",
+          "gbrq": "2017-05-24",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016128682dfe26df",
+          "title": "湖北省安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "3d67d7013af84cafb4fb26a0e4a74123",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "909da3c5d4da4792a7fdb8c26c264df5",
+          "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及生态环境法典省本级地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "b28d4f56ed02438b8c301a16a6321f15",
+          "title": "关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "413ca0d05d314bf595e95f1a1a203b26",
+          "title": "湖北省人民代表大会法制委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "d2bca66a60994e5f9e140822f9051e22",
+          "title": "湖北省人民政府提请审议《关于集中修改、废止部分省本级地方性法规的决定（草案）》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a1572bdeba85456199678f2d3500ced6",
+          "title": "湖北省人民代表大会城乡建设与环境资源保护委员会关于《关于集中修改、废止部分省本级地方性法规的决定（草案）》的审议意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2026-07-30",
+      "sxrq": "2026-08-15",
+      "title": "湖北省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "04a50b0c1cefde52e192631ba955b679f23b143a56af72bc5054c221c6ec371a"
+}

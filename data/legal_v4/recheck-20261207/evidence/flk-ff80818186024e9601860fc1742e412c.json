@@ -1,0 +1,103 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818186024e9601860fc1742e412c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818186024e9601860fc1742e412c",
+      "ossFile": {
+        "ossWordPath": "prod/20221209/5c32c09b61e34d35893254e350f4710f.docx",
+        "ossWordOfdPath": "prod/20221209/5c32c09b61e34d35893254e350f4710f.ofd",
+        "ossWordOfdSize": 221681,
+        "ossPdfPath": "prod/20221209/674c0c51fc7b48e0a487f89910422a5f.pdf",
+        "ossPdfOfdPath": "prod/20221209/674c0c51fc7b48e0a487f89910422a5f.ofd",
+        "ossPdfOfdSize": 7689607
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818186024e9601860fc1742e412c",
+          "title": "山西省安全生产条例",
+          "gbrq": "2022-12-09",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612868eb962792",
+          "title": "山西省安全生产条例",
+          "gbrq": "2016-12-08",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce0ed018d2533d09b6e69",
+          "title": "山西省人民代表大会常务委员会公告（第129号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018d2533d37c4c5b",
+          "title": "山西省人民代表大会常务委员会公告（第129号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018d2533e4284c64",
+          "title": "山西省安全生产条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018d2533d89b700f",
+          "title": "山西省人大法制委员会关于《山西省安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018d2533dddb4c60",
+          "title": "山西省人大法制委员会关于《山西省安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018d2533f4397019",
+          "title": "山西省人大社会建设委员会关于《山西省安全生产条例（修订草案）》的审议意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018d2533f984701d",
+          "title": "山西省人大社会建设委员会关于《山西省安全生产条例（修订草案）》的审议意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2022-12-09",
+      "sxrq": "2023-03-01",
+      "title": "山西省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d6f1602d79cbe4fb625b3388eaa49b6466f98add312513d6e53a110e1df3a0fb"
+}

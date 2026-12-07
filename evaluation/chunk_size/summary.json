@@ -1,0 +1,296 @@
+{
+  "groups": {
+    "300": {
+      "children": 934,
+      "parents": 878,
+      "new_embedding_texts": 934,
+      "original_lengths": {
+        "count": 934,
+        "min": 12,
+        "max": 299,
+        "mean": 117.35,
+        "p50": 100,
+        "p90": 232,
+        "p95": 268,
+        "p99": 288
+      },
+      "retrieval_lengths": {
+        "count": 934,
+        "min": 33,
+        "max": 337,
+        "mean": 150.61,
+        "p50": 133,
+        "p90": 265,
+        "p95": 299,
+        "p99": 326
+      },
+      "persistence_audit": {
+        "generation": "8982f729e06ddf8a2d9e633a4ec71d8162f7a409d2d3527add155727891e8c97",
+        "pilot": false,
+        "parents": 878,
+        "chunks": 934,
+        "sqlite_bytes": 2531328,
+        "indexes": {
+          "dense": {
+            "metric_type": "COSINE",
+            "index_type": "FLAT",
+            "field_name": "dense",
+            "index_name": "dense",
+            "total_rows": 934,
+            "indexed_rows": 934,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          },
+          "sparse": {
+            "metric_type": "BM25",
+            "index_type": "SPARSE_INVERTED_INDEX",
+            "field_name": "sparse",
+            "index_name": "sparse",
+            "total_rows": 934,
+            "indexed_rows": 934,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          }
+        },
+        "collection_stats": {
+          "row_count": 934
+        },
+        "all_records_equal": true
+      },
+      "all": {
+        "questions": 44,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.8920454545454546
+      },
+      "long_over_300": {
+        "questions": 14,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.875
+      },
+      "long_over_1000": {
+        "questions": 5,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.75
+      },
+      "original_12": {
+        "questions": 12,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.875
+      },
+      "latency_ms": {
+        "count": 44,
+        "min": 357.17,
+        "max": 679.7,
+        "mean": 402.76,
+        "p50": 392.53,
+        "p90": 427.37,
+        "p95": 435.67,
+        "p99": 679.7
+      },
+      "parent_recovery_and_dedup_correct": true
+    },
+    "500": {
+      "children": 894,
+      "parents": 878,
+      "new_embedding_texts": 53,
+      "original_lengths": {
+        "count": 894,
+        "min": 12,
+        "max": 500,
+        "mean": 122.6,
+        "p50": 96,
+        "p90": 232,
+        "p95": 304,
+        "p99": 478
+      },
+      "retrieval_lengths": {
+        "count": 894,
+        "min": 33,
+        "max": 537,
+        "mean": 155.86,
+        "p50": 131,
+        "p90": 265,
+        "p95": 334,
+        "p99": 514
+      },
+      "persistence_audit": {
+        "generation": "2d4c26732c33ec623b8f249a13d0c0321ada1b2406f4a03b6d90f880e3316f74",
+        "pilot": false,
+        "parents": 878,
+        "chunks": 894,
+        "sqlite_bytes": 2531328,
+        "indexes": {
+          "dense": {
+            "metric_type": "COSINE",
+            "index_type": "FLAT",
+            "field_name": "dense",
+            "index_name": "dense",
+            "total_rows": 894,
+            "indexed_rows": 894,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          },
+          "sparse": {
+            "metric_type": "BM25",
+            "index_type": "SPARSE_INVERTED_INDEX",
+            "field_name": "sparse",
+            "index_name": "sparse",
+            "total_rows": 894,
+            "indexed_rows": 894,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          }
+        },
+        "collection_stats": {
+          "row_count": 894
+        },
+        "all_records_equal": true
+      },
+      "all": {
+        "questions": 44,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.9431818181818182
+      },
+      "long_over_300": {
+        "questions": 14,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "long_over_1000": {
+        "questions": 5,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "original_12": {
+        "questions": 12,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.875
+      },
+      "latency_ms": {
+        "count": 44,
+        "min": 347.71,
+        "max": 850.36,
+        "mean": 399.76,
+        "p50": 383.18,
+        "p90": 435.1,
+        "p95": 440.4,
+        "p99": 850.36
+      },
+      "parent_recovery_and_dedup_correct": true
+    },
+    "1000": {
+      "children": 881,
+      "parents": 878,
+      "new_embedding_texts": 13,
+      "original_lengths": {
+        "count": 881,
+        "min": 12,
+        "max": 991,
+        "mean": 124.41,
+        "p50": 95,
+        "p90": 225,
+        "p95": 284,
+        "p99": 581
+      },
+      "retrieval_lengths": {
+        "count": 881,
+        "min": 33,
+        "max": 1030,
+        "mean": 157.65,
+        "p50": 129,
+        "p90": 261,
+        "p95": 322,
+        "p99": 614
+      },
+      "persistence_audit": {
+        "generation": "ab23bd8841ad8feb6d86e36fd925996cb7eea5ced4c1bbbf4f4d73820867c957",
+        "pilot": false,
+        "parents": 878,
+        "chunks": 881,
+        "sqlite_bytes": 2531328,
+        "indexes": {
+          "sparse": {
+            "metric_type": "BM25",
+            "index_type": "SPARSE_INVERTED_INDEX",
+            "field_name": "sparse",
+            "index_name": "sparse",
+            "total_rows": 881,
+            "indexed_rows": 881,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          },
+          "dense": {
+            "metric_type": "COSINE",
+            "index_type": "FLAT",
+            "field_name": "dense",
+            "index_name": "dense",
+            "total_rows": 881,
+            "indexed_rows": 881,
+            "pending_index_rows": 0,
+            "state": "Finished"
+          }
+        },
+        "collection_stats": {
+          "row_count": 881
+        },
+        "all_records_equal": true
+      },
+      "all": {
+        "questions": 44,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.9431818181818182
+      },
+      "long_over_300": {
+        "questions": 14,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "long_over_1000": {
+        "questions": 5,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "original_12": {
+        "questions": 12,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.875
+      },
+      "latency_ms": {
+        "count": 44,
+        "min": 341.98,
+        "max": 465.83,
+        "mean": 392.5,
+        "p50": 393.02,
+        "p90": 440.93,
+        "p95": 442.88,
+        "p99": 465.83
+      },
+      "parent_recovery_and_dedup_correct": true
+    }
+  },
+  "embedding_actual_incremental_usage": {
+    "300": {
+      "actual_api_tokens": 86375,
+      "requests": 94,
+      "cumulative_api_seconds": 29.549
+    },
+    "500": {
+      "actual_api_tokens": 13184,
+      "requests": 9,
+      "cumulative_api_seconds": 2.484
+    },
+    "1000": {
+      "actual_api_tokens": 6139,
+      "requests": 5,
+      "cumulative_api_seconds": 0.951
+    },
+    "queries": {
+      "actual_api_tokens": 1135,
+      "requests": 44,
+      "cumulative_api_seconds": 6.32
+    }
+  },
+  "seconds": 83.53,
+  "actual_rerank_calls": 132,
+  "standalone_group_tokens": "未逐文本计量；批次 Token 不按字数冒充分摊。实际新增用量受共享缓存及组顺序影响。"
+}

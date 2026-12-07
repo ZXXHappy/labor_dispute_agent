@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5b96a292396016b457b5cc91dc6",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5b96a292396016b457b5cc91dc6",
+      "ossFile": {
+        "ossWordPath": "prod/20190521/e8452383392c4e1b8176a4c13351d03c.docx",
+        "ossWordOfdPath": "prod/20190521/e8452383392c4e1b8176a4c13351d03c.ofd",
+        "ossWordOfdSize": 178750,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "2c90e5b96a292396016b457b5cc91dc6",
+          "title": "广东省工伤保险条例",
+          "gbrq": "2019-05-21",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612850da3a109a",
+          "title": "广东省工伤保险条例",
+          "gbrq": "2011-09-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广东省人民代表大会常务委员会",
+      "gbrq": "2019-05-21",
+      "sxrq": "2019-07-01",
+      "title": "广东省工伤保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c213a91e40f0cb7994f2455f1696263e07e16380a31c8f5affa2f4890d09c305"
+}

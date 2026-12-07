@@ -1,0 +1,42 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127fac6903ba1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127fac6903ba1",
+      "ossFile": {
+        "ossWordPath": "prod/20131108/b167f7381ee042cdad264065a4220dbb.docx",
+        "ossWordOfdPath": "prod/20131108/b167f7381ee042cdad264065a4220dbb.ofd",
+        "ossWordOfdSize": 163996,
+        "ossPdfPath": "prod/20131108/f1f5cdcfd4e944a197c81713200cbb72.pdf",
+        "ossPdfOfdPath": "prod/20131108/f1f5cdcfd4e944a197c81713200cbb72.ofd",
+        "ossPdfOfdSize": 921319
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081818a21dc13018b567ae8fb1001",
+          "title": "沈阳市人民代表大会常务委员会关于废止《沈阳市职业卫生监督管理条例》的决定",
+          "titleHighLight": null,
+          "busiType": "废止决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "沈阳市人民代表大会常务委员会",
+      "gbrq": "2013-11-08",
+      "sxrq": null,
+      "title": "沈阳市职业卫生监督管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e826949f3b5ff47285798ed2ca7be9bf0db25a239080923b6573d8f8f93cb637"
+}

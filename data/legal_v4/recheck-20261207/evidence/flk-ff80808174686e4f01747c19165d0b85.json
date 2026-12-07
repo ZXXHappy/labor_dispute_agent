@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808174686e4f01747c19165d0b85",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808174686e4f01747c19165d0b85",
+      "ossFile": {
+        "ossWordPath": "prod/20200825/ecfde0466d774f7c95b1f4349cb90f63.doc",
+        "ossWordOfdPath": "prod/20200825/ecfde0466d774f7c95b1f4349cb90f63.ofd",
+        "ossWordOfdSize": 127346,
+        "ossPdfPath": "prod/20200825/ec7e6440b30e4319a13d4d19345780ed.pdf",
+        "ossPdfOfdPath": "prod/20200825/ec7e6440b30e4319a13d4d19345780ed.ofd",
+        "ossPdfOfdSize": 565431
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80808174686e4f01747c19165d0b85",
+          "title": "本溪市住房公积金管理条例",
+          "gbrq": "2020-08-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127f763d337e4",
+          "title": "本溪市住房公积金管理条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "本溪市人民代表大会常务委员会",
+      "gbrq": "2020-08-25",
+      "sxrq": "2020-08-25",
+      "title": "本溪市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "374c3f82893bde23c0ed95a15649695594dacc2d78029e0bd258983f9c03cfdf"
+}

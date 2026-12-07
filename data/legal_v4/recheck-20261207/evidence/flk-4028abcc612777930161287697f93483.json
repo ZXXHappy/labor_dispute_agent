@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161287697f93483",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161287697f93483",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/a4b4c55d074c42b89e708e50f8d46869.docx",
+        "ossWordOfdPath": "prod/19700101/a4b4c55d074c42b89e708e50f8d46869.ofd",
+        "ossWordOfdSize": 119767,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "河北省劳动和社会保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3ea4d1b62766369345d48f7dd0cbddf02081455cb205bed1e1dfe94f8ffa536e"
+}

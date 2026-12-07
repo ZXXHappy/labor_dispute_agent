@@ -25,6 +25,7 @@ from .turn_events import AnalysisJSONPreview, analysis_preview
 from .knowledge import KnowledgeBase
 from .mcp_client import ShebaoMCPClient
 from .tools import create_tools
+from .regions import LOCATION_KEYS, case_region
 
 
 class ConversationState(TypedDict, total=False):
@@ -292,6 +293,8 @@ class Analyzer:
             "工资平均期间或用途未明确时使用工资口径待确认键，不使用含义不明的平均工资或月平均工资键。"
             "fact_updates 必须是字符串到字符串的对象，值不要使用数组、对象或布尔值。"
             "fact_updates 使用与当前目标相关的简短中文业务键；入职日期、签约情况、试用期约定、工资支付情况、工时制度、加班记录、调岗降薪经过均可记录。"
+            "地域仅从用户明确陈述的实际工作地点或劳动合同履行地提取，统一使用工作地点、工作城市、工作省份或劳动合同履行地键；"
+            "不得将公司注册地、户籍、IP或工资标准适用地区自动当作工作地点。地点冲突时原样保留疑点，不擅自选定。"
             "涉及经济补偿时使用工作年限、补偿类型、解除前十二个月平均工资、当地最低月工资、当地上年度职工月平均工资、"
             "税务免税额度、上月实际工资、工作城市、工资标准适用说明；不要把计算快照的英文参数名用作事实键。"
             "工资和当地标准的金额规范为以元为单位的纯数字字符串。"
@@ -336,7 +339,7 @@ class Analyzer:
             for key, label in {
                 "type": "补偿类型", "monthlySalary": "解除前十二个月平均工资", "minimumWage": "当地最低月工资",
                 "avgWage": "当地上年度职工月平均工资", "taxFreeLimit": "税务免税额度",
-                "noticeSalary": "上月实际工资", "city": "工作城市", "standardContext": "工资标准适用说明",
+                "noticeSalary": "上月实际工资", "city": "工资标准城市", "standardContext": "工资标准适用说明",
             }.items():
                 value = getattr(inputs, key)
                 if value is not None:
@@ -361,8 +364,11 @@ class Analyzer:
         }
 
     async def _retrieve(self, state: ConversationState) -> dict:
-        # RAG uses retrieval chunks; full articles are loaded only for verified citations.
-        return {"retrieved": await self.knowledge.asearch(state["search_query"], limit=6)}
+        scope = {}
+        if hasattr(self.knowledge, "city_provinces"):
+            region = case_region(state["facts_by_key"], self.knowledge.city_provinces)
+            scope = {key: region[key] for key in ("province", "city")}
+        return {"retrieved": await self.knowledge.asearch(state["search_query"], limit=6, **scope)}
 
     async def _choose_tools(self, state: ConversationState) -> dict:
         prompt = HumanMessage(content=(
@@ -413,6 +419,9 @@ class Analyzer:
 
     async def _analyze(self, state: ConversationState) -> dict:
         blocks = state["retrieved"]
+        region = case_region(state["facts_by_key"], self.knowledge.city_provinces) if hasattr(self.knowledge, "city_provinces") else None
+        regional_question = (["请确认实际工作地点和劳动合同履行地；当前地域存在疑点，仅使用全国法规。"]
+                             if region and region["needs_clarification"] and LOCATION_KEYS & state["facts_by_key"].keys() else [])
         allowed = {item["id"]: item for item in blocks}
         facts = [f"{key}：{value}" for key, value in state["facts_by_key"].items()]
         prior_suggestions = [
@@ -428,6 +437,8 @@ class Analyzer:
             "按给定 Schema 输出 JSON。不得引用给定法条以外的条文，不得把未知事实当已知。"
             "依据不足时给出有依据的阶段性分析，明确说明哪些判断条件尚缺；没有检索依据时不得编造法条。"
             "工具 not_found 仅表示知识库未找到，不得推断法规根本不存在；ambiguous 时请用户选择来源。"
+            "地方性法规仅在实际工作地点或劳动合同履行地已明确且地域匹配时适用；地域未知或冲突时仅使用全国法规，"
+            "并在需要确定地方规则时追问实际工作地点及合同履行地，不以公司注册地、户籍或其他城市规则替代。"
             "所有补偿试算金额、月份、税额、过程和依据必须来自本轮 calculate_severance_pay 的成功结果，禁止自行计算或把历史本地结果当成本轮结果。"
             "若本轮远程试算成功，analysis、issues、suggestions、missing_information只给不带任何数字、金额、公式的定性说明；"
             "不复述金额或工龄，不推演其他假设，数字由代码从工具结果直接展示。法条编号用citation_ids表达。"
@@ -442,6 +453,7 @@ class Analyzer:
                 {
                     "当前咨询目标": state["question"],
                     "facts": facts,
+                    "地域检索范围": region,
                     "历史追问": prior_suggestions,
                     "retrieved_blocks": blocks,
                     "tool_results": state.get("tool_results", []),
@@ -475,7 +487,12 @@ class Analyzer:
         citations = []
         for citation in dict.fromkeys(ids):
             block = allowed[citation]
-            article = await self.knowledge.aget_article(block["law_name"], block["article_number"], block["source_file"])
+            if block.get("source_type") == "legal":
+                region = case_region(state["facts_by_key"], self.knowledge.city_provinces)
+                article = await self.knowledge.aget_article(provision_id=block["provision_id"],
+                                province=region["province"], city=region["city"])
+            else:
+                article = await self.knowledge.aget_article(block["law_name"], block["article_number"], block["source_file"])
             if article:
                 article["id"] = citation
                 citations.append(article)
@@ -489,9 +506,10 @@ class Analyzer:
                     *[field for tool in state.get("tool_results", [])
                       if tool["result"].get("status") == "needs_input" for field in tool["result"]["missing_fields"]],
                     *draft.missing_information,
+                    *regional_question,
                 ]),
                 "suggestions": _unique_text(
-                    draft.suggestions,
+                    [*regional_question, *draft.suggestions],
                     limit=2,
                     excluded={unicodedata.normalize("NFKC", "".join(item.split())).rstrip("?？。") for item in prior_suggestions},
                 ),

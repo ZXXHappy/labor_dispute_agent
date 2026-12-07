@@ -1,0 +1,630 @@
+{"law_id": "flk-2c909fdd678bf17901678bf5dd5c01c7", "title": "中华人民共和国职业教育法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf632a90307", "title": "中华人民共和国妇女权益保障法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf6508b03b1", "title": "中华人民共和国残疾人保障法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf6e3c00505", "title": "中华人民共和国劳动法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf6f8a3050f", "title": "中华人民共和国工会法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf713d305b9", "title": "中华人民共和国社会保险法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf7187305f5", "title": "中华人民共和国建筑法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf746430681", "title": "中华人民共和国未成年人保护法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf76e990735", "title": "中华人民共和国安全生产法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf7a4d807c1", "title": "中华人民共和国老年人权益保障法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf8017a08b1", "title": "中华人民共和国人口与计划生育法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c909fdd678bf17901678bf88c0e0aff", "title": "中华人民共和国职业病防治法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f135f46016f1d16e370133e", "title": "中华人民共和国妇女权益保障法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f135f46016f212ea20a17f8", "title": "中华人民共和国职业病防治法", "disposition": "pending", "reasons": ["unresolved_related_amendment"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f135f46016f212ea20a17f8"}
+{"law_id": "flk-ff80808175265dd401753fb9c458127b", "title": "中华人民共和国未成年人保护法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817a66b816017a7956b7db0ad4", "title": "中华人民共和国安全生产法", "disposition": "pending", "reasons": ["unresolved_related_amendment"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817a66b816017a7956b7db0ad4"}
+{"law_id": "flk-5d298a33dc474da595bf956cec680163", "title": "中华人民共和国医疗保障法", "disposition": "excluded", "reasons": ["upstream_future"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff808081777d0c940177cdb0394c4fac", "title": "中华人民共和国劳动保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3e9784016f41f740360220", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "gov-1978-anzhi", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "gov-1978-anzhi", "title": "关于安置老弱病残干部的暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed", "unresolved_partial_effect"], "official_error": null, "evidence_url": null}
+{"law_id": "gov-1978-tuixiu", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "gov-1978-tuixiu", "title": "国务院关于工人退休、退职的暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed", "unresolved_partial_effect"], "official_error": null, "evidence_url": null}
+{"law_id": "gov-1981-tanqin", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "gov-1981-tanqin", "title": "国务院关于职工探亲待遇的规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3cbb3c016f40ef434b0c3e", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f411a44f7173d", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f4153bc772240", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3e9784016f4201bf5d028c", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3e9784016f424fe00c04e5", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40fd4631102f", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40f8971f0ef3", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f4120931218db", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3e9784016f42453ffa043a", "title": "使用有毒物品作业场所劳动保护条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3cbb3c016f40a1b7230583", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40ea51880ae9", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f41114fec14e9", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3e98bd016f41eb2b4a01cc", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3e98bd016f41f5b268023f", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40d306b705f3", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f410f1ed51451", "disposition": "isolated_unit", "source_index": 16, "locator": "annex:16", "reason": "unverified_attachment", "text_sha256": "b9ab26408be4a4710efa0896e88e34c40883fa67b622ee7311f6ae5029121643"}
+{"law_id": "flk-ff8080816f3cbb3c016f410f1ed51451", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unstructured_attachment_not_included"]}
+{"law_id": "flk-ff8080816f3cbb3c016f4129dbe61a9b", "title": "国务院关于预防煤矿生产安全事故的特别规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3cbb3c016f411bba911795", "title": "煤矿安全监察条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3cbb3c016f4087cdcc03d9", "disposition": "isolated_unit", "source_index": 32, "locator": "article:32", "reason": "embedded_article_heading", "text_sha256": "3dcffab9dc47197f262d2a276dcd3f6dbabab6a762491db900b3ba7a7e05f1d1"}
+{"law_id": "flk-ff8080816f3cbb3c016f4087cdcc03d9", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f4125dd7719de", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40ee9ee50c0f", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f412e35e31b74", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f414082e71ee1", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816f3cbb3c016f40fc7b680ff2", "title": "住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816f3cbb3c016f40f97d360f29", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 8, "locator": "annex:8", "reason": "unverified_attachment", "text_sha256": "317da6a340f363fbee4aa97ee7e5a89ebaba7010efb177790c100867b78ef721"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 9, "locator": "paragraph:9", "reason": "unverified_attachment_continuation", "text_sha256": "fa222b299aaa227453dc0b7b5e3570e917cd021ed77db81248d85c893d0d5234"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 10, "locator": "paragraph:10", "reason": "unverified_attachment_continuation", "text_sha256": "6562a7e81c702e604cdfc3702ce183973a68ec8986a49991784b19215e512a7d"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 11, "locator": "paragraph:11", "reason": "unverified_attachment_continuation", "text_sha256": "be32cb533786acc0ebec4e5087dca5f83a2d673eed5915051e1cb137b09c0fa6"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 12, "locator": "paragraph:12", "reason": "unverified_attachment_continuation", "text_sha256": "398ff49f37aa8c0a125002f9be71c117d44439b8738e8526aced6fed28b17cc5"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 13, "locator": "paragraph:13", "reason": "unverified_attachment_continuation", "text_sha256": "f55fba20abed74a4c5efe38d52e3a85f973c50850a171677901223ec977982ef"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "isolated_unit", "source_index": 14, "locator": "paragraph:14", "reason": "unverified_attachment_continuation", "text_sha256": "3e54e160a3986b60ace24ccb83a103261d836055ce9da7c20daccc8df9baa0fc"}
+{"law_id": "flk-402881e46000e279016001a56615086f", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unstructured_attachment_not_included"]}
+{"law_id": "flk-402881e45ffff9500160009008fd08cd", "title": "最高人民法院关于劳动仲裁委员会逾期不作出仲裁裁决或者作出不予受理通知的劳动争议案件，人民法院应否受理的批复", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e45ffbbe41015ffca091ce10f9", "title": "最高人民法院关于审理劳动争议案件适用法律若干问题的解释", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e45ffb5c4c015ffb6aa3850159", "title": "最高人民法院关于在民事审判工作中适用《中华人民共和国工会法》若干问题的解释", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e46000e2790160013834320071", "title": "最高人民法院关于解除劳动合同的劳动争议仲裁申请期限应当如何起算问题的批复", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e45ffbbe41015ffca7c50e11a0", "title": "最高人民法院关于审理劳动争议案件适用法律若干问题的解释（二）", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e45ffbbe41015ffca575fb1177", "title": "最高人民法院关于审理劳动争议案件适用法律若干问题的解释（三）", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-402881e45ffbbe41015ffca32c48113d", "title": "最高人民法院关于审理劳动争议案件适用法律若干问题的解释（四）", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80808177e75f88017800739d621b12", "locator": "article:32", "reason": "repealed_paragraph_removed", "removed_text": "用人单位与其招用的已经依法享受养老保险待遇或者领取退休金的人员发生用工争议而提起诉讼的，人民法院应当按劳务关系处理。", "evidence": "https://www.court.gov.cn/zixun/xiangqing/472691.html"}
+{"law_id": "mohrss-431605", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431605", "title": "技工学校工作规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-xj-1990-2", "title": "女职工禁忌劳动范围的规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431518", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431518", "title": "国有企业工资总额同经济效益挂钩规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431515", "disposition": "isolated_unit", "source_index": 4, "locator": "article:4", "reason": "duplicate_article_number", "text_sha256": "5ea4cdfb31d5093cf22be0271f26175dbd2c8f26ae67d1977a88d87e9484bd92"}
+{"law_id": "mohrss-431515", "disposition": "isolated_unit", "source_index": 5, "locator": "article:5", "reason": "duplicate_article_number", "text_sha256": "60b69a975d2c69775419e0a6a8f1033fcbf429530be0b7f6a6cd7b4d85bc4114"}
+{"law_id": "mohrss-431515", "disposition": "isolated_unit", "source_index": 6, "locator": "article:4", "reason": "duplicate_article_number", "text_sha256": "d76269da720ef67c0ce78f325361b477058924d07bf920fba001f3d8e9ec3f4d"}
+{"law_id": "mohrss-431515", "disposition": "isolated_unit", "source_index": 7, "locator": "article:5", "reason": "duplicate_article_number", "text_sha256": "6a00a55a7891b988d83a57c15fafc9dddb95aed7fc425e72d3318668ecf15228"}
+{"law_id": "mohrss-431515", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431515", "title": "职业技能鉴定规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431549", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431549", "title": "职业资格证书规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431551", "disposition": "isolated_unit", "source_index": 23, "locator": "annex:23", "reason": "unverified_attachment", "text_sha256": "dc9fecc4779f1beeb4d9b6fa87296068926edda8c948d09b0f32f33562c5b427"}
+{"law_id": "mohrss-431551", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated", "unstructured_attachment_not_included"]}
+{"law_id": "mohrss-431551", "title": "专业技术资格评定试行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431555", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431555", "title": "企业经济性裁减人员规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431554", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431554", "title": "劳动监察员管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-sd-481", "title": "违反和解除劳动合同的经济补偿办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431560", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431560", "title": "未成年工特殊保护规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431564", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431564", "title": "职业资格证书制度暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431565", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431565", "title": "国家机关、事业单位贯彻《国务院关于职工工作时间的规定》的实施办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431568", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431568", "title": "违反《劳动法》有关劳动合同规定的赔偿办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431569", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431569", "title": "社会保险审计暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431655", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431655", "title": "外国人在中国就业管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431572", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431572", "title": "劳动行政处罚听证程序规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431573", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431573", "title": "劳动就业服务企业产权界定规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431574", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431574", "title": "技工学校教育督导评估暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431575", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431575", "title": "社会保险费征缴监督检查办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431576", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431576", "title": "中华技能大奖和全国技术能手评选表彰管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-520462", "disposition": "isolated_unit", "source_index": 14, "locator": "article:14", "reason": "duplicate_article_number", "text_sha256": "204023097b0c5e211dbbcfcd6aad081a2609f44b4d0485919af79d515897aeb9"}
+{"law_id": "mohrss-520462", "disposition": "isolated_unit", "source_index": 15, "locator": "article:15", "reason": "duplicate_article_number", "text_sha256": "014333a20ed5286f3b962364fcccafe49f1a95caa9eb85eef4ecf593db63c282"}
+{"law_id": "mohrss-520462", "disposition": "isolated_unit", "source_index": 30, "locator": "annex:30", "reason": "unverified_attachment", "text_sha256": "c381517a4fff60118a858fd29ef496471c625f338e741421b256bcb391667fbf"}
+{"law_id": "mohrss-520462", "disposition": "isolated_unit", "source_index": 32, "locator": "article:14", "reason": "duplicate_article_number", "text_sha256": "10cc68689ed835839804f2fb4627ff089423d18654fc6202a061df3b435012d0"}
+{"law_id": "mohrss-520462", "disposition": "isolated_unit", "source_index": 33, "locator": "article:15", "reason": "duplicate_article_number", "text_sha256": "fb9a08ac407e86e832cdbb7788305cdcb5f3c742d6216317ce336b87a93fffc5"}
+{"law_id": "mohrss-520462", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated", "unstructured_attachment_not_included"]}
+{"law_id": "mohrss-520462", "title": "失业保险金申领发放办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431577", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431805", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431805", "title": "人才市场管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431803", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431803", "title": "外商投资职业介绍机构设立管理暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431584", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431584", "title": "社会保险稽核办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431806", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431806", "title": "外商投资人才中介机构管理暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431585", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431585", "title": "因工死亡职工供养亲属范围规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431587", "locator": "annex:1", "reason": "annex_effect_pending", "evidence": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf"}
+{"law_id": "mohrss-431587", "locator": "annex:2", "reason": "annex_effect_pending", "evidence": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf"}
+{"law_id": "mohrss-431587", "locator": "annex:3", "reason": "annex_effect_pending", "evidence": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf"}
+{"law_id": "mohrss-431588", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431588", "title": "集体合同规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431646", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431646", "title": "企业年金基金管理机构资格认定暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431590", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431590", "title": "关于实施《劳动保障监察条例》若干规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431591", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431591", "title": "事业单位公开招聘人员暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431651", "disposition": "isolated_unit", "source_index": 13, "locator": "article:13", "reason": "embedded_article_heading", "text_sha256": "41982052c5aee26384caa3c56bc76d0b9f50fb9fdc1004213b591161826b202e"}
+{"law_id": "mohrss-431651", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431651", "title": "中外合作职业技能培训办学管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431757", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431757", "title": "就业服务与就业管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431593", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431593", "title": "关于《中外合资人才中介机构管理暂行规定》的补充规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431594", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431594", "title": "机关事业单位工作人员带薪年休假实施办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431596", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431597", "disposition": "isolated_unit", "source_index": 16, "locator": "annex:16", "reason": "unverified_attachment", "text_sha256": "a51d4daa778fef419ce1066a2d2e6191d360500a84aeec2259420e850aa0c20b"}
+{"law_id": "mohrss-431597", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated", "unstructured_attachment_not_included"]}
+{"law_id": "mohrss-431597", "title": "社会保险业务档案管理规定（试行）", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431606", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431606", "title": "工伤认定办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431608", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431608", "title": "部分行业企业工伤保险费缴纳办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431607", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431607", "title": "非法用工单位伤亡人员一次性赔偿办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431643", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431643", "title": "企业年金基金管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431614", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431614", "title": "实施《中华人民共和国社会保险法》若干规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431609", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431609", "title": "社会保险个人权益记录管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431766", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431766", "title": "社会保险基金先行支付暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431615", "disposition": "isolated_unit", "source_index": 12, "locator": "annex:12", "reason": "unverified_attachment", "text_sha256": "57949c942de1b4947f8e5b2e5038aa91b69513f352c5ddc37f208ee4e1b17426"}
+{"law_id": "mohrss-431615", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated", "unstructured_attachment_not_included"]}
+{"law_id": "mohrss-431615", "title": "在中国境内就业的外国人参加社会保险暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431626", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431626", "title": "企业劳动争议协商调解规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431634", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431634", "title": "劳务派遣行政许可实施办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-gov-2603507", "title": "社会保险费申报缴纳管理规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431639", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431639", "title": "劳务派遣暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-gov-5711336", "title": "工伤职工劳动能力鉴定管理办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431647", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431647", "title": "专业技术人员继续教育规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431765", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431765", "title": "工伤保险辅助器具配置管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431652", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431652", "title": "重大劳动保障违法行为社会公布办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431653", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431653", "title": "专业技术人员资格考试违纪违规行为处理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431661", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431661", "title": "劳动人事争议仲裁办案规则", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431665", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431665", "title": "劳动人事争议仲裁组织规则", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431750", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431750", "title": "事业单位公开招聘违纪违规行为处理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431752", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431752", "title": "企业年金办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431768", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431768", "title": "职称评审管理暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431769", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431769", "title": "香港澳门台湾居民在内地（大陆）参加社会保险暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431807", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431807", "title": "网络招聘服务管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-431810", "disposition": "isolated_unit", "source_index": 6, "locator": "article:6", "reason": "embedded_article_heading", "text_sha256": "b16f82f96db5247dc700a1d626c6be4412d864cef30c1a7c3615257de329aa18"}
+{"law_id": "mohrss-431810", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-431810", "title": "拖欠农民工工资失信联合惩戒对象名单管理暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-436454", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-436454", "title": "社会保险基金行政监督办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-494177", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-494177", "title": "社会保险基金监督举报工作管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-502242", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-502242", "title": "人力资源服务机构管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-542492", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-542492", "title": "劳动能力鉴定管理办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-576849", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-576849", "title": "超龄劳动者基本权益保障暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ddc4c21c8c", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f48ae434a7", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280744724912", "title": "辽宁省职工因工伤亡事故处理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612862db3821e6", "title": "河北省外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d48c8d1399", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e56ce32479", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f26a4b323c", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f26a4b323c", "title": "长春经济技术开发区劳动管理规定", "disposition": "pending", "reasons": ["unknown_local_scope"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127f26a4b323c"}
+{"law_id": "flk-4028abcc61277793016127c7f6b908d4", "title": "陕西省外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128121f8f52ac", "title": "福建省职业病防治条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612804298045c5", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127fd14943e18", "title": "辽宁省帮助教育安置刑满释放解除劳动教养人员工作条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161284855ca0764", "title": "山东省外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ed231c2ce3", "title": "浙江省职工教育条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5b96c128b4c016d5c4f4a0d299d", "title": "乌鲁木齐市外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288cf7e2435d", "title": "吉林市外商投资企业和私营企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d0b8dc106b", "title": "内蒙古自治区外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161284b29b70a00", "title": "青岛市企业职工教育条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161287f07693952", "title": "长沙市劳动监察条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161286280f8218d", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612865470d2429", "title": "西藏自治区劳动安全卫生条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128477f8e0696", "title": "内蒙古自治区城镇职工基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d86a0e1763", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127db0bc819eb", "title": "云南省劳动监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127dc5d9c1b26", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e876de27b7", "title": "内蒙古自治区私营企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281594985656", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127dbc5581a95", "title": "青岛市住房公积金管理实施办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612823b5c565d9", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128008c2241e6", "title": "河北省集体合同条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281943455a16", "title": "贵阳市劳动力市场管理规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612805207446c9", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127cbc17e0c11", "title": "内蒙古自治区企业集体合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ed38fa2cf9", "title": "上海市城镇职工社会保险费征缴若干规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f406eb3412", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5b96c128b4c016d70d7a80a2d3f", "disposition": "warning", "warnings": ["unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127f8fb3c39a2", "title": "湖北省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128252cf96785", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128641e392311", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e39f7922a9", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127d9bce318a3", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127f167d03131", "title": "内蒙古自治区住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128671c1a25de", "title": "本溪市城镇企业职工养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612814d36b5570", "title": "哈尔滨市工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612854f0261461", "title": "浙江省住房公积金条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612802378e43ce", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127ec28ac2bdf", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127c5caea0698", "title": "河南省失业保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127dc02871acc", "title": "黑龙江省私营企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280d0abf4d84", "title": "宁波市劳动争议处理办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612823f043661a", "title": "四川省劳动和社会保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c708ff07df", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161283878de77f2", "title": "江苏省职业病防治条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285f71571ea0", "title": "北京市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612859ab3f190d", "title": "河北省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161284ffa500fc6", "title": "内蒙古自治区实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285e32021d67", "title": "浙江省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fa0f8b3ad0", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127e4977a239f", "title": "吉林省实施《中华人民共和国工会法》若干规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612864822e2373", "title": "甘肃省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128762e193418", "title": "山西省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127cbfce00c47", "title": "江苏省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161284d063b0bc9", "title": "云南省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e40a542314", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127efe8152fb8", "title": "内蒙古自治区职工民主管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288695e93e27", "title": "呼和浩特市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127eff7e22fc9", "title": "黑龙江省实施《中华人民共和国工会法》条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285ab1841a0e", "title": "福建省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285c7f741bc0", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161283e6f177ded", "title": "宁夏回族自治区实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5b96c128b4c016d712751092d4a", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128631cca2229", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612853b3a21349", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f721113798", "title": "浙江省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fd99e83e9f", "title": "青海省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285d63991c99", "title": "湖北省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283f39da7eb4", "title": "山东省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f7ace83831", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5ba6a291d8f016d7125e7fd61db", "title": "新疆维吾尔自治区集体合同条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d12e0c10d4", "title": "安徽省劳动合同条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d7e17916d8", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161283704467687", "title": "江苏省职工教育条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283bef747b60", "title": "陕西省劳动力市场条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612837c843774c", "title": "江苏省劳动保护条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283b34a17aa3", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate"]}
+{"law_id": "flk-4028abcc612777930161283b34a17aa3", "title": "安徽省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e80a632742", "title": "昆明市企业工资支付条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612860f5072017", "title": "福建省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161287400ec31f1", "title": "长春市劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128895a724039", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127df1e481df4", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612837fa997774", "title": "江苏省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128513f9010fe", "title": "广东省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612802ad46444c", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127d0c2ab1073", "title": "贵州省工会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e5a65f24b5", "title": "河南省工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f46947347f", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161283e73347df1", "title": "河南省劳动力市场条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f6ba543721", "title": "福建省企业女职工劳动保护条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127cdb2500dbb", "title": "江苏省集体合同条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280fb00b501e", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280959854b3b", "title": "鞍山市住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e83423276d", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-2c90e5b96214c5010163910cb5113c93", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5b96214c5010163910cb5113c93", "title": "宁夏回族自治区劳动合同条例", "disposition": "pending", "reasons": ["official_identity_mismatch"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5b96214c5010163910cb5113c93"}
+{"law_id": "flk-4028abcc61277793016128037d53452f", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612800318e4178", "title": "浙江省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f396423395", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5ba65c68cf70167aaad7de22016", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161283856da77ce", "title": "广西壮族自治区实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fa5dbf3b26", "title": "鞍山市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5b96c128b4c016d716b25652da1", "title": "新疆维吾尔自治区职工代表大会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127efb55a2f83", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612802089a4397", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f763d337e4", "title": "本溪市住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127eb12472aa2", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f32cd43317", "title": "珠海市社会养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fec6cf3ff9", "title": "上海市促进就业若干规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f7606837df", "title": "抚顺市社会保险费征缴管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161286eef4a2d1f", "title": "辽宁省实施《中华人民共和国工会法》规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128266c2968f5", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127d714d71608", "title": "云南省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e2ae6e21a1", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161282c132a6f21", "title": "吉林市住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612842abb00225", "title": "黑龙江省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161282125be62da", "title": "四川省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127eefd192ecf", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127dac31419a5", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e029451f17", "title": "内蒙古自治区公司职工董事职工监事条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ca2cb00add", "title": "合肥市职工民主管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281385e75417", "disposition": "warning", "warnings": ["unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127fb6b593c55", "title": "抚顺市职工劳动权益保障条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280d7b384ded", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127ec94422c4d", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127fcced93dc5", "title": "海南省实施《中华人民共和国工会法》若干规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e1173f1ff9", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127c80e8208ee", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161285e9b3a1dd0", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280693b0484d", "title": "福州市劳动争议处理若干规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d241f411ab", "disposition": "isolated_unit", "source_index": 13, "locator": "article:13", "reason": "embedded_article_heading", "text_sha256": "51c7c40a75bd5febe644eb8fee84d046f75dd0a4ca62ceb47bbdb71e68a86302"}
+{"law_id": "flk-4028abcc61277793016127d241f411ab", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation"]}
+{"law_id": "flk-4028abcc61277793016127d241f411ab", "title": "河南省工伤保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fb8fd13c7c", "title": "河北省企业职工工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c6055206d2", "title": "江苏省企业民主管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127cea6470e93", "disposition": "isolated_unit", "source_index": 25, "locator": "article:25", "reason": "embedded_article_heading", "text_sha256": "8179b26a0cfb712f8e43b354b3c94628059f51370d0f47867d23845965f4b00a"}
+{"law_id": "flk-4028abcc61277793016127cea6470e93", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation"]}
+{"law_id": "flk-4028abcc61277793016127cea6470e93", "title": "吉林省劳动合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612817192657b0", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127c8163d08f6", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612808aa624aa8", "title": "湖北省企业民主管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128155b025615", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161285c144f1b60", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128013a5142ad", "title": "青海省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283f851c7f01", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161283f851c7f01", "title": "深圳市实施《中华人民共和国工会法》办法", "disposition": "pending", "reasons": ["unresolved_related_amendment"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161283f851c7f01"}
+{"law_id": "flk-4028abcc61277793016127dbe69e1ab2", "title": "徐州市工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281dab745ef4", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612802180543aa", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161281b22f85c3a", "title": "哈尔滨市职业介绍和劳动用工条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ea748429f3", "title": "郑州市企业职工基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ce9c300e8a", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128156477561f", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127f4d5ff34f8", "title": "鞍山市企业工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e2f50721f1", "title": "黑龙江省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612812686352f9", "title": "江西省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d35835128b", "title": "河南省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127cbcc8b0c19", "title": "云南省职业病防治条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280056e541a6", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161284001357f7d", "disposition": "isolated_unit", "source_index": 13, "locator": "article:13", "reason": "embedded_article_heading", "text_sha256": "7c0d4ba0835b2d8591a34517a2628e20b12e8ca96e56f2ac7faebc76aa3c6eed"}
+{"law_id": "flk-4028abcc612777930161284001357f7d", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161282049af61dc", "disposition": "isolated_unit", "source_index": 19, "locator": "article:19", "reason": "embedded_article_heading", "text_sha256": "2d3df8b45453dd125e2f6d4bfbb710cf0346cda5cbaf6c1be462bcc0802ac5c0"}
+{"law_id": "flk-4028abcc612777930161282049af61dc", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation", "unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127cccbad0d19", "title": "吉林省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281e59ce5fa9", "title": "湖南省实施《中华人民共和国就业促进法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612801f1614380", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161284250d901d1", "title": "深圳市员工工资支付条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127cc68530cb8", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e10a581feb", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280048394194", "title": "海南省实施《中华人民共和国就业促进法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128093f6b4b28", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612802055a4393", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280479ad4618", "title": "武汉住房公积金管理条例", "disposition": "excluded", "reasons": ["unknown_local_scope", "upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280cd5e04d53", "title": "西藏自治区实施《中华人民共和国就业促进法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127eab8362a39", "title": "广东省高等学校学生实习与毕业生就业见习条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c6d81807aa", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280eec834f47", "title": "重庆市就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612836433c761d", "title": "陕西省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f45ee83476", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f0f9ab30be", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161281009b9506a", "title": "甘肃省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612846fc8c0618", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127d04caa1018", "title": "合肥市劳动用工条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c415c804fa", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161287697f93483", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612840a4e10026", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161283e422b7dbe", "title": "河南省安置教育刑满释放和解除劳动教养人员的暂行规定", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283d0a177c81", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-ff8080816ea719d7016eac3085bc24e8", "title": "西藏自治区实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612866c70f258d", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612869bc02284f", "title": "宁波市职工教育条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283d6d9c7ce9", "disposition": "warning", "warnings": ["unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161285bed7b1b3d", "title": "上海市工会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161286c599e2ac3", "disposition": "isolated_unit", "source_index": 29, "locator": "article:29", "reason": "embedded_article_heading", "text_sha256": "945fdf393b419ab90ac6ecd86cfbcf49c53b7486ecb311c0c8f1013a6f7470d3"}
+{"law_id": "flk-4028abcc612777930161286c599e2ac3", "disposition": "isolated_unit", "source_index": 44, "locator": "article:45", "reason": "embedded_article_heading", "text_sha256": "d360bd89fce6497716c28ccc521f586e70f1e72c55f8d2d568a2ed669b215b18"}
+{"law_id": "flk-4028abcc612777930161286c599e2ac3", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-ff8080816eea6bee016ef8bdf54a2f89", "title": "天津市住房公积金管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eea6bee016ef8b7309a2f46", "title": "天津市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283df7897d75", "title": "江苏省工资支付条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612810f452515d", "title": "湖北省企业工会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161287d31183872", "title": "石家庄市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161284b3e8d0a12", "title": "济南市城镇企业职工基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612859e7641948", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e21c332106", "title": "西安市企业民主管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e7b65b26e6", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612847e98006fa", "title": "吉林省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128704ae52e64", "title": "江西省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285b6b8e1ac0", "disposition": "isolated_unit", "source_index": 23, "locator": "article:23", "reason": "embedded_article_heading", "text_sha256": "2e10a90afec5ed3e8f420c2c5bed95320b82033007e2e4dabe10e82fccf54514"}
+{"law_id": "flk-4028abcc612777930161285b6b8e1ac0", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation"]}
+{"law_id": "flk-4028abcc612777930161285b6b8e1ac0", "title": "江西省集体合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128650c5f23f3", "title": "沈阳市社会保险费征缴条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612866482c2517", "disposition": "isolated_unit", "source_index": 15, "locator": "article:15", "reason": "embedded_article_heading", "text_sha256": "b6be946f56f9b4a7b1831f105c37dcd49eb1d9d31a331f3a4f0b02ac52bfbdf9"}
+{"law_id": "flk-4028abcc6127779301612866482c2517", "disposition": "isolated_unit", "source_index": 22, "locator": "article:23", "reason": "embedded_article_heading", "text_sha256": "711077c0a3c43c674e5283bea6bc63949f22c29c0041e81ec57e67d4195b818f"}
+{"law_id": "flk-4028abcc6127779301612866482c2517", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation"]}
+{"law_id": "flk-4028abcc6127779301612866482c2517", "title": "江西省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280625b847d2", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612857000d164f", "title": "珠海市企业工资支付条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127deee671dc0", "disposition": "warning", "warnings": ["unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127f7b3cc383a", "title": "上海市职工代表大会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285432ba13ba", "title": "重庆市职工权益保障条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612807faa949e0", "title": "海南省劳动保障监察若干规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128121bc952a7", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161286458f12349", "title": "海南省城镇从业人员基本医疗保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128646c44235b", "title": "海南省城镇从业人员失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161286a08b5289a", "title": "海南省城镇从业人员生育保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612850da3a109a", "title": "广东省工伤保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281da42a5eeb", "title": "新疆维吾尔自治区企业工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ea300b29a5", "title": "青岛市劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fbf4b83ce8", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127ebf13f2ba2", "title": "内蒙古自治区就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d6862b157e", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128641793230d", "title": "辽宁省城镇企业职工养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128188817593e", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161286bb1392a26", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612876d2a934be", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f523be354b", "title": "乌鲁木齐市企业职工工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128261150688c", "title": "新疆维吾尔自治区实施《中华人民共和国就业促进法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281c163c5d33", "title": "哈尔滨市劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161280871a14a6c", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612804f0f04699", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128012ba2429b", "title": "本溪市就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288aa9104163", "title": "贵阳市劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c982c30a62", "title": "江苏省工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5bb692e81550169c35f7f3f6d9a", "title": "江苏省社会保险费征缴条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128885a9d3f96", "title": "山东省劳动和社会保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128715f932f73", "title": "太原市城镇企业职工失业保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128794a30369a", "title": "大同市企业集体合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127dd403c1c06", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612847d51f06e5", "title": "云南省企业职工基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612850f71c10b6", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128644c83233f", "title": "湖南省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161287a3e8536fc", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161287be2f537da", "title": "福建省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612822c18264bc", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127e7e1f62716", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128474651065c", "title": "淮南市社会保险费征缴管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128474b990661", "title": "陕西省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161289231d548d1", "title": "内蒙古自治区企业工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f3b71c33b7", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127d80d381704", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127f0a97c306a", "title": "甘肃省职工代表大会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612843410702b8", "title": "郑州市失业保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127e291b12181", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e73b3b2665", "title": "广东省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283c39577ba8", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127c7c2830899", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161288944d24028", "title": "贵阳市非公有制经济组织工会规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161281ccd255dff", "title": "唐山市职工工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128031d5144c4", "title": "辽宁省职工劳动权益保障条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288a039940ca", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5b96a292396016b266913bf1b86", "title": "鞍山市企业民主管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612804bf6e465e", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161281b62e65c83", "title": "河北省农民工权益保障条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127c33d220418", "title": "贵州省人力资源市场条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127fac6903ba1", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612851f20c11ab", "title": "广东省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ec05092bb6", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161285daf3d1ce9", "title": "湖北省集体合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ec4e222c05", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128250e786765", "title": "新疆维吾尔自治区职工劳动权益保障条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612800cc6a4233", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612837cf697754", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161287018142e34", "title": "重庆市劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128662d8224fc", "title": "辽宁省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612862ca1421d6", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161280aa1814be0", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127eee2f52eb3", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612841dd9a015f", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280510c446b9", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612826eae36991", "title": "湖南省人力资源市场条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612847d0b106e1", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016128717f7f2f93", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128717f7f2f93", "title": "山西省职工劳动权益保障条例", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128717f7f2f93"}
+{"law_id": "flk-4028abcc61277793016127d525ca1429", "title": "广西壮族自治区企业工资集体协商条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285bdb791b29", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc61277793016127c8d43609ab", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161281863d25918", "title": "河北省企业民主管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127ff47034084", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc6127779301612806044747b2", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc6127779301612843c34b033f", "title": "武汉市劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161286ef8592d28", "title": "湖北省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612885e8b03d9e", "title": "四川省《中华人民共和国工会法》实施办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127eb90c72b37", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127e3f2eb22f8", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-2c90e5b96a292396016ac47941790d6a", "title": "浙江省劳动人事争议调解仲裁条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128587b7e17cf", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161284d23070be5", "title": "广州市劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612858d9731839", "title": "广州市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612856f3361640", "title": "广州市按比例安排残疾人就业办法", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128413b9d00c0", "title": "广州市社会医疗保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161283929d078a1", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-ff8080816eea6bee016ef980130e3a2d", "title": "天津市就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eea6bee016ef985858b3a62", "title": "天津经济技术开发区劳动管理规定", "disposition": "excluded", "reasons": ["unknown_municipality_scope", "upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288a196040db", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016127dc9fc81b69", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161280e5ba54ec2", "title": "宁波市职业技能培训条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161285c03b31b4f", "title": "海南省城镇从业人员基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc6127779301612845ef770522", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "flk-4028abcc612777930161284046037fc6", "title": "黑龙江省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eea6bee016ef815d0ed2e05", "title": "天津市失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127f796d4381d", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128552fd01498", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128455f0504ad", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc61277793016128119cbe5217", "title": "北京市劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016127d1185310c1", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161281bb2db5cdd", "title": "河北省企业集体协商条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc61277793016128232a126534", "disposition": "warning", "warnings": ["unconfirmed_effective"]}
+{"law_id": "flk-4028abcc612777930161288ee19d452d", "disposition": "isolated_unit", "source_index": 25, "locator": "article:25", "reason": "embedded_article_heading", "text_sha256": "8179b26a0cfb712f8e43b354b3c94628059f51370d0f47867d23845965f4b00a"}
+{"law_id": "flk-4028abcc612777930161288ee19d452d", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation"]}
+{"law_id": "flk-4028abcc612777930161288ee19d452d", "title": "吉林省劳动合同条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161288ee5404531", "title": "海南省劳动保障监察若干规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-4028abcc612777930161282b23356e1a", "title": "浙江省工伤保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816ea719d7016eb0e323545339", "title": "湖北省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ebfca16f15a2a", "title": "黑龙江省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ec07ff15e0034", "title": "黑龙江省劳动力市场管理条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5bb65c68cfd01679730f2961d80", "title": "宁夏回族自治区实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ebfe57ab26150", "title": "天津市失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ec0ea3471172e", "title": "郑州市企业职工基本养老保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ec0efba4c1851", "title": "郑州市失业保险条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816eb1afb8016ebb30ddc57d1e", "title": "贵州省人力资源市场条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-2c90e5bb6a291f86016bdb2b50c22ffa", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate"]}
+{"law_id": "flk-2c90e5bb6a291f86016bdb2b50c22ffa", "title": "广州市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081819b697220019b733a5d9e0782", "title": "深圳市员工工资支付条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816fbc57c10171065ee3eb7740", "title": "辽宁省实施《中华人民共和国工会法》规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8080816facb59c016fb289164c0bb9", "title": "湖北省就业促进条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081818364d9030183f4b256b65276", "title": "江西省企业工会工作条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80808174a08a160174bf469e871153", "title": "江苏省集体合同条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff808081752b7d430176b1418d2c3bdb", "title": "云南省劳动监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80808176d5cbce0176d66dc1e80192", "title": "辽宁省实施《中华人民共和国工会法》规定", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80808177e75f880178621986b30712", "title": "武汉住房公积金管理条例", "disposition": "pending", "reasons": ["unknown_local_scope"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808177e75f880178621986b30712"}
+{"law_id": "flk-ff8081817f420ac8017f53fb38164394", "title": "内蒙古自治区工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817bbfc866017bc02340270461", "title": "湖南省人力资源市场条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817b9fa115017bbda6e1a87d60", "title": "湖南省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80818179faa812017a175ed6c710fd", "title": "广西壮族自治区劳动人事争议调解仲裁条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817a332fe2017a369d7e63026a", "title": "江苏省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817a6bd42f017a7578f1a50846", "title": "四川省《中华人民共和国工会法》实施办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817ca77b71017cbaa565ce1e7d", "title": "呼和浩特市实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817cbae136017ccb205d9250bf", "title": "江苏省工资支付条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817cbae2b2017ccb22c4fc5aa3", "title": "河北省外商投资企业工会条例", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817cbadfae017ccb19eff15082", "title": "河北省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081818364d9f60183c6418c216b6e", "title": "贵州省工会条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081817fd9862501800329c5e07dac", "title": "海南省城镇从业人员生育保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80818181d821ec0181f6a9c49d5e46", "title": "湖南省劳动保障监察条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff80818181668bed0181709be70746c0", "title": "广东省失业保险条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081818364da14018369a7cffb1c68", "disposition": "isolated_unit", "source_index": 23, "locator": "article:23", "reason": "embedded_article_heading", "text_sha256": "2e10a90afec5ed3e8f420c2c5bed95320b82033007e2e4dabe10e82fccf54514"}
+{"law_id": "flk-ff8081818364da14018369a7cffb1c68", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation"]}
+{"law_id": "flk-ff80818182ee3ce70182f2d1b98a0ef2", "title": "深圳市员工工资支付条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff808181844230ec0185528bca584f8c", "title": "湖北省实施《中华人民共和国工会法》办法", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081818996dd3d0189a0b8e1bf0119", "title": "吉林省人力资源市场条例", "disposition": "excluded", "reasons": ["upstream_historical"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff8081818c24da9e018c803caafa4829", "title": "广西壮族自治区劳动人事争议调解仲裁条例", "disposition": "pending", "reasons": ["official_identity_mismatch"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24da9e018c803caafa4829"}
+{"law_id": "flk-ff8081819014ec3f019049a757cb6343", "title": "海南经济特区安全生产条例", "disposition": "pending", "reasons": ["unknown_local_scope"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819014ec3f019049a757cb6343"}
+{"law_id": "flk-ff808181927f0e7b01941f6140e26fce", "disposition": "isolated_unit", "source_index": 25, "locator": "article:25", "reason": "embedded_article_heading", "text_sha256": "8179b26a0cfb712f8e43b354b3c94628059f51370d0f47867d23845965f4b00a"}
+{"law_id": "flk-ff808181927f0e7b01941f6140e26fce", "disposition": "warning", "warnings": ["article_number_gap_or_duplicate", "incomplete_text_unit_isolation"]}
+{"law_id": "flk-ff8081819fad3f6e019fda3a1e1f4534", "title": "西藏自治区工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_future"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff808181a0bc9b0a01a1427009d651d9", "title": "河南省工会劳动法律监督条例", "disposition": "excluded", "reasons": ["upstream_future"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-1991-46", "disposition": "isolated_unit", "source_index": 68, "locator": "annex:68", "reason": "unverified_attachment", "text_sha256": "bfa49584f7b626b8e4e363a314bd2ac45104d9c5c99b7879573bd3068e420794"}
+{"law_id": "mohrss-norm-1991-46", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unconfirmed_effective", "unconfirmed_promulgated", "unstructured_attachment_not_included"]}
+{"law_id": "mohrss-norm-1991-46", "title": "城镇集体所有制企业工资同经济效益挂钩办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-1990-4", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-1990-4", "title": "企事业单位评聘专业技术职务若干问题暂行规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-1994-50", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-1994-50", "title": "机关、事业单位工人技术等级岗位考核暂行办法", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-1995-309", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-1995-309", "title": "关于贯彻执行《中华人民共和国劳动法》若干问题的意见", "disposition": "pending", "reasons": ["official_effect_unconfirmed", "unresolved_partial_effect"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-2003-12", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-2003-12", "title": "关于非全日制用工若干问题的意见", "disposition": "pending", "reasons": ["official_effect_unconfirmed", "unresolved_partial_effect"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-2005-12", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-2008-3", "title": "关于职工全年月平均工作时间和工资折算问题的通知", "disposition": "excluded", "reasons": ["upstream_repealed"], "official_error": null, "evidence_url": null}
+{"law_id": "mohrss-norm-2021-56", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "mohrss-norm-2021-56", "title": "关于维护新就业形态劳动者劳动保障权益的指导意见", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "moe-norm-2021-4", "disposition": "warning", "warnings": ["unconfirmed_effective", "unconfirmed_promulgated"]}
+{"law_id": "moe-norm-2021-4", "title": "职业学校学生实习管理规定", "disposition": "pending", "reasons": ["official_effect_unconfirmed"], "official_error": null, "evidence_url": null}
+{"law_id": "flk-ff808081774c7a3d0177716a15d11e36", "disposition": "warning", "warnings": ["unconfirmed_promulgated"]}
+{"law_id": "flk-ff808081774c7a3d0177716a15d11e36", "title": "全国人民代表大会常务委员会关于授权国务院对职工退休退职办法进行部分修改和补充的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081774c7a3d0177716a15d11e36"}
+{"law_id": "flk-ff808081777d07c501777f42ee4c01ed", "title": "全国人民代表大会常务委员会关于废止有关劳动教养法律规定的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081777d07c501777f42ee4c01ed"}
+{"law_id": "flk-ff808081774c7a3d0177709de6391a4e", "disposition": "isolated_unit", "source_index": 6, "locator": "paragraph:6", "reason": "unverified_table_or_abnormal_unit", "text_sha256": "24ee5fa64ffd8a7b0a3f78c36c4c780f9be0db32b0beea9e5c0bec0612ad7d5a"}
+{"law_id": "flk-ff808081774c7a3d0177709de6391a4e", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unstructured_attachment_not_included"]}
+{"law_id": "flk-ff808081774c7a3d0177709de6391a4e", "title": "全国人民代表大会常务委员会关于授权国务院在河北省邯郸市等十二个试点城市行政区域暂时调整适用《中华人民共和国社会保险法》有关规定的决定（失效）", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081774c7a3d0177709de6391a4e"}
+{"law_id": "flk-ff808181799df6140179b08345562ab8", "title": "最高人民法院关于修改《最高人民法院关于在民事审判工作中适用〈中华人民共和国工会法〉若干问题的解释》等二十七件民事类司法解释的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181799df6140179b08345562ab8"}
+{"law_id": "flk-ff80818179f5da5e0179f9f63fe40c01", "title": "全国人民代表大会常务委员会关于修改《中华人民共和国安全生产法》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818179f5da5e0179f9f63fe40c01"}
+{"law_id": "flk-ff8081817b6471a2017b658442350075", "title": "全国人民代表大会常务委员会关于修改《中华人民共和国人口与计划生育法》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817b6471a2017b658442350075"}
+{"law_id": "flk-ff8081817dea9c18017dec5e28530214", "title": "全国人民代表大会常务委员会关于修改《中华人民共和国工会法》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817dea9c18017dec5e28530214"}
+{"law_id": "flk-ff8081818d6a4639018f1a7759c47964", "title": "全国人民代表大会常务委员会关于修改《中华人民共和国农业技术推广法》、《中华人民共和国未成年人保护法》、《中华人民共和国生物安全法》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818d6a4639018f1a7759c47964"}
+{"law_id": "flk-ff80818191db10440191eb2614320909", "disposition": "isolated_unit", "source_index": 9, "locator": "annex:9", "reason": "unverified_attachment", "text_sha256": "7c92839aaf9c01b509466478224c4d3c844b67d874274ffdad2e5fb580184b10"}
+{"law_id": "flk-ff80818191db10440191eb2614320909", "disposition": "warning", "warnings": ["incomplete_text_unit_isolation", "unstructured_attachment_not_included"]}
+{"law_id": "flk-ff80818191db10440191eb2614320909", "title": "全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818191db10440191eb2614320909"}
+{"law_id": "flk-f77b02f59d8e4b2e8299e4bf37f8862f", "title": "国务院关于修改《全国年节及纪念日放假办法》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=f77b02f59d8e4b2e8299e4bf37f8862f"}
+{"law_id": "flk-1d874d94d8844ab3b9cddf41b496bf66", "title": "国务院关于修改《住房公积金管理条例》的决定", "disposition": "pending", "reasons": ["official_not_current"], "official_error": null, "evidence_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=1d874d94d8844ab3b9cddf41b496bf66"}

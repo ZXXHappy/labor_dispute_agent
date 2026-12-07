@@ -138,12 +138,13 @@ class ScriptedModel:
 
 @pytest.fixture
 async def case_system(tmp_path, analyzer_factory, blocking_io):
-    settings = Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3")
     knowledge = FakeKnowledge()
     analyzer = await analyzer_factory(settings, knowledge)
     model = ScriptedModel()
     analyzer.model = model
-    repository = CaseRepository(Database(settings.case_db_path))
+    repository = CaseRepository(Database(settings.checkpoint_db_path))
+    await repository.database.initialize()
     return settings, CaseService(repository, analyzer, workers=blocking_io), analyzer, model, knowledge
 
 
@@ -245,11 +246,12 @@ async def test_legacy_dict_checkpoint_is_readable_and_continuable(tmp_path, anal
     }, {"configurable": {"thread_id": case_id}})
     connection.close()
 
-    settings = Settings(api_key="test-key", case_db_path=path)
+    settings = Settings(api_key="test-key", checkpoint_db_path=path)
     analyzer = await analyzer_factory(settings, FakeKnowledge())
     analyzer.model = ScriptedModel()
     repository = CaseRepository(Database(path))
-    repository.save_turn(case_id, "我工作三年", True)
+    await repository.database.initialize()
+    (await repository.save_turn(case_id, "我工作三年", True))
     service = CaseService(repository, analyzer, workers=blocking_io)
     before = (await service.get_case(case_id))
     assert before.messages[1].result == old_result
@@ -308,7 +310,7 @@ async def test_no_retrieval_limits_citations_and_deduplicates_suggestions(tmp_pa
         def search(self, _query, limit):
             return []
 
-    analyzer = await analyzer_factory(Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge())
+    analyzer = await analyzer_factory(Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge())
 
     async def structured(schema, _prompt):
         if schema is TurnUnderstanding:

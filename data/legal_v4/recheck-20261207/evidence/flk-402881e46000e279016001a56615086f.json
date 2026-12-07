@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=402881e46000e279016001a56615086f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "402881e46000e279016001a56615086f",
+      "ossFile": {
+        "ossWordPath": "prod/19881019/bc3128e59f46418e9bd1dbccd17bc1d7.docx",
+        "ossWordOfdPath": "prod/19881019/bc3128e59f46418e9bd1dbccd17bc1d7.ofd",
+        "ossWordOfdSize": 37704,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "司法解释",
+      "zdjgName": "最高人民法院",
+      "gbrq": "1988-10-19",
+      "sxrq": "1988-10-19",
+      "title": "最高人民法院关于审理劳动争议案件诉讼当事人问题的批复",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "22f0be274bc9402c77769115ca659b1cdf44165c0a5c05fb7e11bc0caaa150ff"
+}

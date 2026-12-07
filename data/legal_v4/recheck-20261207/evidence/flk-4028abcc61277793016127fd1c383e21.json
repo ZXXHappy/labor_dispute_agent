@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127fd1c383e21",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127fd1c383e21",
+      "ossFile": {
+        "ossWordPath": "prod/20090224/8596c871f1df4d01bdf2dc47dd9d89da.doc",
+        "ossWordOfdPath": "prod/20090224/8596c871f1df4d01bdf2dc47dd9d89da.ofd",
+        "ossWordOfdSize": 128023,
+        "ossPdfPath": "prod/20090224/95656942665941e29e8da273ac244e49.pdf",
+        "ossPdfOfdPath": "prod/20090224/95656942665941e29e8da273ac244e49.ofd",
+        "ossPdfOfdSize": 305316
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2009-02-24",
+      "sxrq": "2010-01-01",
+      "title": "山西省劳动合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "520b5c1437c1c473beba51d55f54c95a4b6146b273beca177e523223b7537d72"
+}

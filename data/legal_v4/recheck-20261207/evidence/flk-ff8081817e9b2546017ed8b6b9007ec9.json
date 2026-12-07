@@ -1,0 +1,101 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817e9b2546017ed8b6b9007ec9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817e9b2546017ed8b6b9007ec9",
+      "ossFile": {
+        "ossWordPath": "prod/20220101/c5da0952a9214cb49773af180ffa3f2d.docx",
+        "ossWordOfdPath": "prod/20220101/c5da0952a9214cb49773af180ffa3f2d.ofd",
+        "ossWordOfdSize": 125729,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817e9b2546017ed8b6b9007ec9",
+          "title": "郑州市企业职工基本养老保险条例",
+          "gbrq": "2022-01-01",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816eb1afb8016ec0ea3471172e",
+          "title": "郑州市企业职工基本养老保险条例",
+          "gbrq": "2019-01-22",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127ea748429f3",
+          "title": "郑州市企业职工基本养老保险条例",
+          "gbrq": "2008-10-25",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817edd5786017eed3df37b1e85",
+          "title": "郑州市人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817ed766ea017eed3e061f2291",
+          "title": "郑州市人民代表大会常务委员会关于修改部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817edd5786017eed3da6d11e79",
+          "title": "河南省人民代表大会常务委员会关于批准《郑州市人民代表大会常务委员会关于修改部分地方性法规的决定》的决议",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817edd5786017eed3dd6451e80",
+          "title": "关于《郑州市人民代表大会常务委员会关于修改和废止部分地方性法规的决定》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817edd5786017eed3db3801e7d",
+          "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "6a3d932ebc544594b9b5f12ba08f250d",
+          "title": "关于郑州、平顶山、安阳、鹤壁、新乡、焦作、漯河、驻马店八个设区的市地方性法规审查情况的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "郑州市人民代表大会常务委员会",
+      "gbrq": "2022-01-01",
+      "sxrq": "2022-01-01",
+      "title": "郑州市企业职工基本养老保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6721356a2d492aa9edad323d5b99d401e35562a7412ce26de2edfc06959cbbe2"
+}

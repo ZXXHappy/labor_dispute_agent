@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127efb55a2f83",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127efb55a2f83",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/89c29c8b9cd84d27bc88c5b0b1aa68f6.docx",
+        "ossWordOfdPath": "prod/19700101/89c29c8b9cd84d27bc88c5b0b1aa68f6.ofd",
+        "ossWordOfdSize": 91009,
+        "ossPdfPath": "prod/19700101/244846f0c99e4f31b9bf6cc1331cd21c.pdf",
+        "ossPdfOfdPath": "prod/19700101/244846f0c99e4f31b9bf6cc1331cd21c.ofd",
+        "ossPdfOfdSize": 8898139
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "上海市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "上海市住房公积金管理若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "cbdb1530bcf298611031dd624e91e2ac34bb5e0084b1809613572bb6822e644c"
+}

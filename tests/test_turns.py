@@ -3,7 +3,6 @@
 import asyncio
 from contextlib import suppress
 import sqlite3
-import threading
 
 import pytest
 from sqlalchemy import event, func, select
@@ -21,8 +20,9 @@ from tests.test_workflow import FakeKnowledge
 
 @pytest.fixture
 async def turns(tmp_path, analyzer_factory, blocking_io, http_client_factory):
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
-    database = Database(settings.case_db_path)
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     knowledge = FakeKnowledge()
     analyzer = await analyzer_factory(settings, knowledge)
     analyzer.model = GatedModel()
@@ -41,7 +41,7 @@ async def turns(tmp_path, analyzer_factory, blocking_io, http_client_factory):
         yield settings, service, client, calls, knowledge
     finally:
         app.dependency_overrides.clear()
-        await blocking_io.run(database.engine.dispose)
+        await database.engine.dispose()
 
 
 @pytest.mark.parametrize("new_case", [False, True])
@@ -88,9 +88,9 @@ async def test_concurrent_duplicate_and_success_replay_execute_graph_once(turns,
         raw = await service.analyzer.get_conversation(result["case_id"])
         detail = (await client.get("/api/cases/" + result["case_id"])).json()
         assert len(raw["messages"]) == len(detail["messages"]) == before_count + 2
-        with service.repository.database.session() as session:
-            assert session.scalar(select(func.count()).select_from(TurnRecord).where(TurnRecord.request_id == "same-request")) == 1
-            assert session.scalar(select(func.count()).select_from(CaseRecord)) == 1
+        async with service.repository.database.session() as session:
+            assert (await session.scalar(select(func.count()).select_from(TurnRecord).where(TurnRecord.request_id == "same-request"))) == 1
+            assert (await session.scalar(select(func.count()).select_from(CaseRecord))) == 1
     finally:
         release.set()
         first.cancel()
@@ -150,8 +150,8 @@ async def test_generation_failure_keeps_committed_facts_analysis_and_checkpoint(
         count = len(calls)
         retry = await client.post("/api/case-turns", json=body)
         assert retry.status_code == 200 and retry.json()["status"] == "failed" and len(calls) == count
-        with service.repository.database.session() as session:
-            assert session.get(CaseCommitRecord, case_id).checkpoint_id == old_checkpoint
+        async with service.repository.database.session() as session:
+            assert (await session.get(CaseCommitRecord, case_id)).checkpoint_id == old_checkpoint
         model.with_structured_output = original
         recovered = await client.post("/api/case-turns", json=body | {"request_id": "new-attempt"})
         assert recovered.status_code == 200 and recovered.json()["facts"]["工作年限"] == "两年半"
@@ -196,7 +196,7 @@ async def test_request_reservation_is_atomic_across_repository_connections(turns
     _, service, _, calls, _ = turns
     other = CaseRepository(service.repository.database)
     results = await asyncio.gather(*(
-        service.workers.run(repo.reserve_turn, "race", "同一请求", None)
+        repo.reserve_turn("race", "同一请求", None)
         for repo in (service.repository, other, service.repository, other)
     ))
     assert sum(created for _, created in results) == 1
@@ -204,7 +204,7 @@ async def test_request_reservation_is_atomic_across_repository_connections(turns
     assert len({record["case_id"] for record, _ in results}) == 1
     assert await service.list_cases() == [] and calls == []  # Dedup precedes case creation.
     with pytest.raises(RequestConflictError):
-        await service.workers.run(other.reserve_turn, "race", "另一个请求", None)
+        await other.reserve_turn("race", "另一个请求", None)
 
 
 async def test_turn_result_and_dedup_survive_restart(turns, analyzer_factory):
@@ -218,7 +218,7 @@ async def test_turn_result_and_dedup_survive_restart(turns, analyzer_factory):
 
     analyzer.run_turn = forbidden
     restored = CaseService(service.repository, analyzer, service.workers)
-    await service.workers.run(restored.repository.recover_incomplete_turns)
+    await restored.repository.recover_incomplete_turns()
     app.dependency_overrides[get_case_service] = lambda: restored
     assert (await client.post("/api/case-turns", json=body)).json() == first
     status = (await client.get("/api/turns/" + first["turn_id"])).json()
@@ -246,8 +246,8 @@ async def test_pending_turn_cancel_and_startup_recovery_are_durable(turns):
         reserved = asyncio.Event()
         original = service.repository.reserve_turn
 
-        def tracked(*args):
-            result = original(*args)
+        async def tracked(*args):
+            result = await original(*args)
             if args[0] == "queued":
                 loop.call_soon_threadsafe(reserved.set)
             return result
@@ -267,10 +267,10 @@ async def test_pending_turn_cancel_and_startup_recovery_are_durable(turns):
         assert cancelled["status"] == "failed" and cancelled["error_code"] == "cancelled"
         release.set()
         await holder
-        pending, _ = await service.workers.run(original, "abandoned", "未执行", None)
-        running, _ = await service.workers.run(original, "interrupted", "中断", None)
-        await service.workers.run(service.repository.progress, running["turn_id"], "retrieve")
-        await service.workers.run(service.repository.recover_incomplete_turns)
+        pending, _ = await original("abandoned", "未执行", None)
+        running, _ = await original("interrupted", "中断", None)
+        await service.repository.progress(running["turn_id"], "retrieve")
+        await service.repository.recover_incomplete_turns()
         for record in (pending, running):
             restored = await service.get_turn(record["turn_id"])
             assert restored["status"] == "failed" and restored["error_code"] == "interrupted"
@@ -308,7 +308,7 @@ async def test_incremental_tables_preserve_legacy_checkpoints_and_adopt_complete
                                 created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
             INSERT INTO cases VALUES ('legacy', 'legacy', '2024-01-01', '2024-01-01');
         """)
-    settings = Settings(api_key="test", case_db_path=path)
+    settings = Settings(api_key="test", checkpoint_db_path=path)
     analyzer = await analyzer_factory(settings, FakeKnowledge())
     analyzer.model = ScriptedModel()
     await analyzer.run_turn("legacy", "我被辞退了，工作三年，能拿多少钱？")
@@ -321,7 +321,8 @@ async def test_incremental_tables_preserve_legacy_checkpoints_and_adopt_complete
         tables = ("cases", "checkpoints", "writes")
         before = {table: connection.execute(f'SELECT * FROM "{table}" ORDER BY rowid').fetchall() for table in tables}
         schemas = connection.execute("SELECT name,sql FROM sqlite_master WHERE type='table' ORDER BY name").fetchall()
-    database = await blocking_io.run(Database, path)
+    database = Database(path)
+    await database.initialize()
     try:
         with sqlite3.connect(path) as connection:
             for table in tables:
@@ -338,14 +339,14 @@ async def test_incremental_tables_preserve_legacy_checkpoints_and_adopt_complete
         after = await service.get_case("legacy")
         assert after.facts == visible.facts and after.result == visible.result
     finally:
-        await blocking_io.run(database.engine.dispose)
+        await database.engine.dispose()
 
 
 async def test_publication_transaction_failure_rolls_back_success_and_pointer(turns):
     _, service, client, _, _ = turns
     first = await service.turn("我被辞退了，工作三年，能拿多少钱？")
     old_checkpoint = (await service.get_turn(first["turn_id"]))["checkpoint_id"]
-    factory = service.repository.database.session_factory
+    factory = service.repository.database.session_factory.class_.sync_session_class
 
     def fail_commit(session):
         if any(isinstance(item, CaseCommitRecord) and item.turn_id != first["turn_id"] for item in session.dirty):
@@ -362,8 +363,8 @@ async def test_publication_transaction_failure_rolls_back_success_and_pointer(tu
         assert failed["response"] is None and failed["checkpoint_id"] is None
         visible = await service.get_case(first["case_id"])
         assert visible.facts == first["facts"] and visible.result == first["result"]
-        with service.repository.database.session() as session:
-            assert session.get(CaseCommitRecord, first["case_id"]).checkpoint_id == old_checkpoint
+        async with service.repository.database.session() as session:
+            assert (await session.get(CaseCommitRecord, first["case_id"])).checkpoint_id == old_checkpoint
     finally:
         event.remove(factory, "before_commit", fail_commit)
 
@@ -371,15 +372,15 @@ async def test_publication_transaction_failure_rolls_back_success_and_pointer(tu
 async def test_cancellation_during_reservation_leaves_no_orphan_pending_turn(turns):
     _, service, _, calls, _ = turns
     loop = asyncio.get_running_loop()
-    reserved, release = asyncio.Event(), threading.Event()
+    reserved, release = asyncio.Event(), asyncio.Event()
     original = service.repository.reserve_turn
     record = []
 
-    def gated(*args):
-        value = original(*args)
+    async def gated(*args):
+        value = await original(*args)
         record.append(value[0])
         loop.call_soon_threadsafe(reserved.set)
-        assert release.wait(5)
+        await asyncio.wait_for(release.wait(), 5)
         return value
 
     service.repository.reserve_turn = gated

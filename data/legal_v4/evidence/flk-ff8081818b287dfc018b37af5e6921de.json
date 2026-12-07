@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818b287dfc018b37af5e6921de",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818b287dfc018b37af5e6921de",
+      "ossFile": {
+        "ossWordPath": "prod/20230928/753bb97d00f444d99261e85e708bde71.docx",
+        "ossWordOfdPath": "prod/20230928/753bb97d00f444d99261e85e708bde71.ofd",
+        "ossWordOfdSize": 171049,
+        "ossPdfPath": "prod/20230928/161b19187d434482aab79626953a01de.pdf",
+        "ossPdfOfdPath": "prod/20230928/161b19187d434482aab79626953a01de.ofd",
+        "ossPdfOfdSize": 2297185
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818b287dfc018b37af5e6921de",
+          "title": "浙江省实施《中华人民共和国工会法》办法",
+          "gbrq": "2023-09-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285e32021d67",
+          "title": "浙江省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-09-03",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c9108eb018cc995851f0fc6",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省实施〈中华人民共和国工会法〉办法》的决定(公告)",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018ce45a16141bd4",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省实施〈中华人民共和国工会法〉办法》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018cc99522f332ad",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省实施〈中华人民共和国工会法〉办法》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018cc99571870fc3",
+          "title": "关于《浙江省实施〈中华人民共和国工会法〉办法（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2023-09-28",
+      "sxrq": "2023-10-01",
+      "title": "浙江省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0a3e4262370af076521755521faa1b96b1272ba443f58fa07c79b60e8354528b"
+}

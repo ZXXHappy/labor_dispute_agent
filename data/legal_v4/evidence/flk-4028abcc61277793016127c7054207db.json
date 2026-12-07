@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127c7054207db",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127c7054207db",
+      "ossFile": {
+        "ossWordPath": "prod/19951031/9a765122bf4f464bbd0730f6417007d4.docx",
+        "ossWordOfdPath": "prod/19951031/9a765122bf4f464bbd0730f6417007d4.ofd",
+        "ossWordOfdSize": 131787,
+        "ossPdfPath": "prod/19951031/5ee4de82b119489f99a07b00323bb075.pdf",
+        "ossPdfOfdPath": "prod/19951031/5ee4de82b119489f99a07b00323bb075.ofd",
+        "ossPdfOfdSize": 223772
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "1995-10-31",
+      "sxrq": "1995-10-31",
+      "title": "吉林省外商投资企业、私营企业工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "5b7ddd23ff8177afc1d0e8824d11c465b85bb0b5cf9a24c0000dd92d69d06b6a"
+}

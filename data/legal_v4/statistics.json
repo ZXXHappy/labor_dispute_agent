@@ -1,0 +1,75 @@
+{
+  "upstream_laws": 780,
+  "upstream_candidates": 524,
+  "supplements": 1,
+  "approved_laws": 434,
+  "excluded_laws": 347,
+  "fully_approved_laws": 278,
+  "approved_with_warnings": 156,
+  "warning_reasons": {
+    "unconfirmed_effective": 224,
+    "unconfirmed_promulgated": 124,
+    "incomplete_text_unit_isolation": 23,
+    "unstructured_attachment_not_included": 9,
+    "article_number_gap_or_duplicate": 14
+  },
+  "isolated_units": 38,
+  "dispositions": {
+    "approved": 278,
+    "excluded": 256,
+    "pending": 91,
+    "approved_with_warnings": 156
+  },
+  "regions": {
+    "national": 76,
+    "provincial": 289,
+    "municipal": 69
+  },
+  "exclusion_reasons": {
+    "upstream_historical": 160,
+    "unresolved_related_amendment": 3,
+    "upstream_future": 3,
+    "upstream_repealed": 93,
+    "official_effect_unconfirmed": 71,
+    "unresolved_partial_effect": 4,
+    "unknown_local_scope": 4,
+    "official_identity_mismatch": 2,
+    "official_not_current": 12,
+    "unknown_municipality_scope": 1
+  },
+  "parent_units": 19233,
+  "unit_kinds": {
+    "paragraph": 110,
+    "article": 19123
+  },
+  "chunks": 19237,
+  "parent_characters": 2390349,
+  "parent_lengths": {
+    "count": 19233,
+    "min": 3,
+    "max": 1541,
+    "p50": 103,
+    "p90": 234,
+    "p95": 287,
+    "p99": 406
+  },
+  "original_chunk_lengths": {
+    "count": 19237,
+    "min": 3,
+    "max": 991,
+    "p50": 103,
+    "p90": 234,
+    "p95": 287,
+    "p99": 406
+  },
+  "retrieval_chunk_lengths": {
+    "count": 19237,
+    "min": 30,
+    "max": 1030,
+    "p50": 135,
+    "p90": 268,
+    "p95": 322,
+    "p99": 440
+  },
+  "retrieval_max_utf8_bytes": 2971
+}

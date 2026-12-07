@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127f796d4381d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127f796d4381d",
+      "ossFile": {
+        "ossWordPath": "prod/20160929/352edaa1400b4446a57623c3c3732934.docx",
+        "ossWordOfdPath": "prod/20160929/352edaa1400b4446a57623c3c3732934.ofd",
+        "ossWordOfdSize": 113404,
+        "ossPdfPath": "prod/20160929/1a1337e9c47b4b54baadfdf3a46dac78.pdf",
+        "ossPdfOfdPath": "prod/20160929/1a1337e9c47b4b54baadfdf3a46dac78.ofd",
+        "ossPdfOfdSize": 10421257
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2016-09-29",
+      "sxrq": null,
+      "title": "浙江省工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "ecf38fcec8689dc3234fa78eec9e4473e96671658fd965d1f76a4c4248bc878b"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127fa0f8b3ad0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127fa0f8b3ad0",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/726e3e2eeba348eea738e521cd82ee3d.docx",
+        "ossWordOfdPath": "prod/19700101/726e3e2eeba348eea738e521cd82ee3d.ofd",
+        "ossWordOfdSize": 93135,
+        "ossPdfPath": "prod/19700101/26c5f178d0b243a58b4ae4d3d6d0e937.pdf",
+        "ossPdfOfdPath": "prod/19700101/26c5f178d0b243a58b4ae4d3d6d0e937.ofd",
+        "ossPdfOfdSize": 382526
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "大连市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "大连市劳动和社会保险监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3afae300a9bf8aa96e3d74337e76998877d0c6fec6de391368d0fe2ac2b6564a"
+}

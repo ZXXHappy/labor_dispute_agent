@@ -8,40 +8,11 @@ from langchain_core.messages import AIMessage, ToolMessage
 
 from backend.app.config import Settings
 from backend.app.model.workflow import LegalAnalysisDraft, TurnUnderstanding
-from backend.app.service.knowledge import KnowledgeBase
-from backend.app.service.mcp_client import ShebaoMCPClient
-from backend.app.service.tools import create_tools
-from tests.test_flow import fake_bailian, make_pdf
 
 
 pytestmark = pytest.mark.milvus
 
 
-async def test_lookup_normalization_full_text_pages_ambiguity_and_missing(tmp_path, fake_bailian, blocking_io):
-    kb = KnowledgeBase(Settings())
-    kb.workers = blocking_io
-    path = tmp_path / "中华人民共和国劳动合同法_20121228.pdf"
-    make_pdf(path)
-    kb.ingest_file(path, max_chars=25)
-    lookup = create_tools(kb, ShebaoMCPClient(Settings()))[0]
-    result = (await lookup.ainvoke({"law_name": "《劳动合同法》", "article_number": "第１条"}))
-    assert result["status"] == "ok"
-    article = result["article"]
-    assert article["pages"] == [1, 2]
-    assert article["start_page"] == 1 and article["end_page"] == 2
-    assert "跨页继续" in article["text"]
-    assert article["source_file"] == path.name
-    assert article["article_number"] == "一"
-    assert (await lookup.ainvoke({"law_name": "劳动合同法", "article_number": "999"}))["status"] == "not_found"
-    assert (await lookup.ainvoke({"law_name": "劳动法", "article_number": "1"}))["status"] == "not_found"
-    other = tmp_path / "劳动合同法.txt"
-    other.write_text("第一条 另一个来源。", encoding="utf-8")
-    kb.ingest_file(other)
-    ambiguous = (await lookup.ainvoke({"law_name": "劳动合同法", "article_number": "一"}))
-    assert ambiguous["status"] == "ambiguous"
-    assert {item["source_file"] for item in ambiguous["candidates"]} == {path.name, other.name}
-    assert (await lookup.ainvoke({"law_name": "劳动合同法", "article_number": "一", "source_file": other.name}))["article"]["text"] == "第一条 另一个来源。"
-    assert (await lookup.ainvoke({"law_name": "劳动合同法", "article_number": "一", "source_file": "不存在.txt"}))["status"] == "not_found"
 
 
 class ToolModel:
@@ -79,15 +50,18 @@ class ToolModel:
         return Runnable()
 
 
-async def test_graph_executes_one_batch_and_returns_matching_messages_without_vector_hits(tmp_path, fake_bailian, analyzer_factory):
-    kb = KnowledgeBase(Settings())
-    path = tmp_path / "劳动合同法.txt"
-    path.write_text("第四十七条 完整条文。", encoding="utf-8")
-    kb.ingest_file(path)
+async def test_graph_executes_one_batch_and_returns_matching_messages_without_vector_hits(tmp_path, analyzer_factory):
+    class ExactKnowledge:
+        def article_sources(self, law_name, article_number, source_file=None):
+            return [{"law_name": "劳动合同法", "article_number": "四十七", "source_file": "劳动合同法.txt"}] if article_number in {"47", "四十七"} else []
+        def get_article(self, law_name, article_number, source_file):
+            return {"law_name": law_name, "article_number": article_number, "source_file": source_file,
+                    "article_label": "第四十七条", "source_type": "txt", "pages": [], "text": "完整条文。"}
+    kb = ExactKnowledge()
     async def no_hits(query, limit):
         return []
     kb.asearch = no_hits
-    analyzer = await analyzer_factory(Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3"), kb)
+    analyzer = await analyzer_factory(Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3"), kb)
     calls = [
         {"id": "call-found", "name": "lookup_law_article", "args": {"law_name": "劳动合同法", "article_number": "47"}},
         {"id": "call-missing", "name": "lookup_law_article", "args": {"law_name": "劳动合同法", "article_number": "999"}},

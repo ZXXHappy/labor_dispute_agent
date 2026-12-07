@@ -1,0 +1,33 @@
+{
+  "generation": "2d4c26732c33ec623b8f249a13d0c0321ada1b2406f4a03b6d90f880e3316f74",
+  "pilot": false,
+  "parents": 878,
+  "chunks": 894,
+  "sqlite_bytes": 2531328,
+  "indexes": {
+    "dense": {
+      "metric_type": "COSINE",
+      "index_type": "FLAT",
+      "field_name": "dense",
+      "index_name": "dense",
+      "total_rows": 894,
+      "indexed_rows": 894,
+      "pending_index_rows": 0,
+      "state": "Finished"
+    },
+    "sparse": {
+      "metric_type": "BM25",
+      "index_type": "SPARSE_INVERTED_INDEX",
+      "field_name": "sparse",
+      "index_name": "sparse",
+      "total_rows": 894,
+      "indexed_rows": 894,
+      "pending_index_rows": 0,
+      "state": "Finished"
+    }
+  },
+  "collection_stats": {
+    "row_count": 894
+  },
+  "all_records_equal": true
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127f7ace83831",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127f7ace83831",
+      "ossFile": {
+        "ossWordPath": "prod/20031215/11a0eae08fe04f94bc0d6e90ed69714b.docx",
+        "ossWordOfdPath": "prod/20031215/11a0eae08fe04f94bc0d6e90ed69714b.ofd",
+        "ossWordOfdSize": 125467,
+        "ossPdfPath": "prod/20031215/909a905d36bb490aae0e4684f5fa4732.pdf",
+        "ossPdfOfdPath": "prod/20031215/909a905d36bb490aae0e4684f5fa4732.ofd",
+        "ossPdfOfdSize": 1372234
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "沈阳市人民代表大会常务委员会",
+      "gbrq": "2003-12-15",
+      "sxrq": null,
+      "title": "沈阳市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "71e71adb50e4be3b5dc71548bd99dd752708139789ad1c4b1ae377216ce6855d"
+}

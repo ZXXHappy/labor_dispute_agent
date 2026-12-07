@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819cf9f396019d6b19f14317fe",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819cf9f396019d6b19f14317fe",
+      "ossFile": {
+        "ossWordPath": "prod/20260327/d36aa4f464834044a8d2d39c2d9b6ac7.docx",
+        "ossWordOfdPath": "prod/20260327/d36aa4f464834044a8d2d39c2d9b6ac7.ofd",
+        "ossWordOfdSize": 179343,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819cf9f396019d6b19f14317fe",
+          "title": "北京市实施《中华人民共和国工会法》办法",
+          "gbrq": "2026-03-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285f71571ea0",
+          "title": "北京市实施《中华人民共和国工会法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "9b30195d0cc944e38e5954f529a665c8",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "0b84433ab56b4fa0b9872504a97987ba",
+          "title": "修订草案的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "d6e5469cca3446d386bc36d417823415",
+          "title": "审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "100d8f59edab42668d51aa44e3cbcbde",
+          "title": "表决稿的说明",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "北京市人民代表大会常务委员会",
+      "gbrq": "2026-03-27",
+      "sxrq": "2026-05-01",
+      "title": "北京市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "dcbba0414f3a47a70c03ff8e69aa032bf6be431aef9183794c020863ab0ab9de"
+}

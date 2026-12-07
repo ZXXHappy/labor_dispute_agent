@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612845ef770522",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612845ef770522",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/5811ccd7f5824bf1b2a7ddf381b0f5c0.doc",
+        "ossWordOfdPath": "prod/19700101/5811ccd7f5824bf1b2a7ddf381b0f5c0.ofd",
+        "ossWordOfdSize": 110244,
+        "ossPdfPath": "prod/19700101/9105016a65404f4889ad42c632dde129.pdf",
+        "ossPdfOfdPath": "prod/19700101/9105016a65404f4889ad42c632dde129.ofd",
+        "ossPdfOfdSize": 2475682
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁夏回族自治区人大常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "宁夏回族自治区劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a18c0c05a9c7d4efce7c067fba39c27cc4a93b0bcfa9411c3deecb9f454fc836"
+}

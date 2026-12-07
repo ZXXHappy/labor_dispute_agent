@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161283929d078a1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161283929d078a1",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/9117c04c3de94ee786ea5bf3c8776f58.doc",
+        "ossWordOfdPath": "prod/19700101/9117c04c3de94ee786ea5bf3c8776f58.ofd",
+        "ossWordOfdSize": 134041,
+        "ossPdfPath": "prod/19700101/91e32c6d3e5544e89bdcb578d846ea17.pdf",
+        "ossPdfOfdPath": "prod/19700101/91e32c6d3e5544e89bdcb578d846ea17.ofd",
+        "ossPdfOfdSize": 167003
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁夏回族自治区人大常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "宁夏回族自治区创业与就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "269907bbc3e02cd6fee582a2ec25fd2f6067b95b3a8904bafe945bf4578bc19f"
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c909fdd678bf17901678bf5a6740055",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c909fdd678bf17901678bf5a6740055",
+      "ossFile": {
+        "ossWordPath": "prod/19780524/e741b7460cef4d3abb49c4a6e2ff65d9.docx",
+        "ossWordOfdPath": "prod/19780524/e741b7460cef4d3abb49c4a6e2ff65d9.ofd",
+        "ossWordOfdSize": 24495,
+        "ossPdfPath": "prod/19780524/87666e5d3c024ffea857524f9d57b499.pdf",
+        "ossPdfOfdPath": "prod/19780524/87666e5d3c024ffea857524f9d57b499.ofd",
+        "ossPdfOfdSize": 99771
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "法律",
+      "zdjgName": "全国人民代表大会常务委员会",
+      "gbrq": "1978-05-24",
+      "sxrq": "1978-05-24",
+      "title": "全国人民代表大会常务委员会关于批准《国务院关于工人退休、退职的暂行办法》的决议",
+      "sxx": 3,
+      "content": {
+        "id": "79890000-3e3b-0016-1ee4-08dde37b2347",
+        "parentId": "00000000-0000-0000-0000-000000000000",
+        "title": "全国人民代表大会常务委员会关于批准《国务院关于工人退休、退职的暂行办法》的决议",
+        "index": 0,
+        "children": [
+          {
+            "id": "79890000-3e3b-0016-1f66-08dde37b2347",
+            "parentId": "79890000-3e3b-0016-1ee4-08dde37b2347",
+            "title": "题注",
+            "index": 1,
+            "children": []
+          }
+        ]
+      },
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "1e65d15fcbd525c2c2fcb3e9f62f4a218593fb6da02a0cbd7ce17b4a3fffcd25"
+}

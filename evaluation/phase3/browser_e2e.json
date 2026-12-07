@@ -1,0 +1,11 @@
+{
+  "turn_id": "7eefb49a-572c-448c-bb10-2ece6f062777",
+  "status": "succeeded",
+  "server_turn_seconds": 10.936335,
+  "request": "browser trial-period lookup",
+  "case_id": "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+  "citations": 2,
+  "messages": 6,
+  "browser_url": "http://127.0.0.1:5173",
+  "visible_progress_and_citations": true
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161280625b847d2",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161280625b847d2",
+      "ossFile": {
+        "ossWordPath": "prod/20101130/47886d1ec8764838a7cdc7ea802a018c.docx",
+        "ossWordOfdPath": "prod/20101130/47886d1ec8764838a7cdc7ea802a018c.ofd",
+        "ossWordOfdSize": 121847,
+        "ossPdfPath": "prod/20101130/7d8478d30cfe4be1bd4f181c472e755d.pdf",
+        "ossPdfOfdPath": "prod/20101130/7d8478d30cfe4be1bd4f181c472e755d.ofd",
+        "ossPdfOfdSize": 267775
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2010-11-30",
+      "sxrq": null,
+      "title": "福建省企业集体协商和集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "84472742f93f2eba668e0ad38612ae7a3e6aea021585c950f38307012bd3d203"
+}

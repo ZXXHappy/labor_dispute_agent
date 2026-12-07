@@ -1,0 +1,109 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808172b5fee801730f13063127e4",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808172b5fee801730f13063127e4",
+      "ossFile": {
+        "ossWordPath": "prod/20200603/d41e636389614b118df1398f7c8dc323.doc",
+        "ossWordOfdPath": "prod/20200603/d41e636389614b118df1398f7c8dc323.ofd",
+        "ossWordOfdSize": 188731,
+        "ossPdfPath": "prod/20200603/34ca2d7680694f55b1496d9d61e48bd2.pdf",
+        "ossPdfOfdPath": "prod/20200603/34ca2d7680694f55b1496d9d61e48bd2.ofd",
+        "ossPdfOfdSize": 6558586
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80808172b5fee801730f13063127e4",
+          "title": "湖北省就业促进条例",
+          "gbrq": "2020-06-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816facb59c016fb289164c0bb9",
+          "title": "湖北省就业促进条例",
+          "gbrq": "2019-11-29",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161286ef8592d28",
+          "title": "湖北省就业促进条例",
+          "gbrq": "2015-09-23",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817edd5786017ee7a5f28c1a3b",
+          "title": "湖北省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817ed76995017ee7a5f9611d5f",
+          "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181818ea4040181dc31d9592109",
+          "title": "湖北省人民代表大会常务委员会关于集中修改、废止涉及取消证明事项的部分省本级地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817edd5786017ee7a61ed31a42",
+          "title": "《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817ed76995017ee7a625c61d68",
+          "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817edd5786017ee7a60fbe1a3f",
+          "title": "湖北省人民代表大会法制委员会对《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的审议意见",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817ed766ea017ee7a60a491e5d",
+          "title": "湖北省人民政府关于提请审议《关于取消部分省本级地方性法规设定的证明事项的决定(草案)》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2020-06-03",
+      "sxrq": "2020-06-03",
+      "title": "湖北省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e7e8f48d8d4bea801b515da4533d363590301f6f56227d69c695dcc50dc23c7a"
+}

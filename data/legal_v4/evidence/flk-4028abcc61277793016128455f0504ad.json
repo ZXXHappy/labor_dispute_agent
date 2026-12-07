@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128455f0504ad",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128455f0504ad",
+      "ossFile": {
+        "ossWordPath": "prod/20161124/ea41f7cb060240fdae2e43a5054a5465.docx",
+        "ossWordOfdPath": "prod/20161124/ea41f7cb060240fdae2e43a5054a5465.ofd",
+        "ossWordOfdSize": 99262,
+        "ossPdfPath": "prod/20161124/c7001f9794154b3b9b234d08fe13e2cb.pdf",
+        "ossPdfOfdPath": "prod/20161124/c7001f9794154b3b9b234d08fe13e2cb.ofd",
+        "ossPdfOfdSize": 2280697
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2016-11-24",
+      "sxrq": null,
+      "title": "陕西省企业集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "29873db3153a3e6659bd5d04f7125ab11b87525cd9b90213ddaa149d200c07fa"
+}

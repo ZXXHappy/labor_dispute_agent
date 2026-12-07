@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127c415c804fa",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127c415c804fa",
+      "ossFile": {
+        "ossWordPath": "prod/20100722/746f6178e81848598312a6bffa98d167.doc",
+        "ossWordOfdPath": "prod/20100722/746f6178e81848598312a6bffa98d167.ofd",
+        "ossWordOfdSize": 102979,
+        "ossPdfPath": "prod/20100722/45603f0aa67847299e6dfd693648dbd0.pdf",
+        "ossPdfOfdPath": "prod/20100722/45603f0aa67847299e6dfd693648dbd0.ofd",
+        "ossPdfOfdSize": 246940
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "天津市人民代表大会常务委员会",
+      "gbrq": "2010-07-22",
+      "sxrq": null,
+      "title": "天津市企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "155ab987bb8c2189f1cd6eacb1a1a48b553e00e0bdab95defc2092c9da492ad4"
+}

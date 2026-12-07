@@ -1,0 +1,17 @@
+{
+  "status": "released",
+  "health": {
+    "status": "ok",
+    "chat_model": "qwen3.8-flash",
+    "knowledge_collection": "labor_law_v4_1024",
+    "business_database": "labor_business",
+    "checkpoint_backend": "sqlite"
+  },
+  "collections": [
+    "labor_law_v4_1024"
+  ],
+  "original_checkpoint_rows_unchanged": true,
+  "required_backups_present": true,
+  "deliverables_secret_check": "passed",
+  "corpus_generation": "f834b0bf102aa193686c4bb67d2c5352af05e5a9df1dbaf2b604b33bd6625335"
+}

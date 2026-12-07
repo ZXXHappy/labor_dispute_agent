@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161283d41657cbb",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161283d41657cbb",
+      "ossFile": {
+        "ossWordPath": "prod/20100823/f778e3942a744e8c8fbcc4e254d47a17.docx",
+        "ossWordOfdPath": "prod/20100823/f778e3942a744e8c8fbcc4e254d47a17.ofd",
+        "ossWordOfdSize": 153865,
+        "ossPdfPath": "prod/20100823/1f8c25a4f7e04034ab0c99a6aa36d35c.pdf",
+        "ossPdfOfdPath": "prod/20100823/1f8c25a4f7e04034ab0c99a6aa36d35c.ofd",
+        "ossPdfOfdSize": 253645
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "安徽省人民代表大会常务委员会",
+      "gbrq": "2010-08-23",
+      "sxrq": "2010-08-23",
+      "title": "安徽省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "1181c25b45564edb501576650648e9332c1b9627c16490a9f37b17c50ebe936c"
+}

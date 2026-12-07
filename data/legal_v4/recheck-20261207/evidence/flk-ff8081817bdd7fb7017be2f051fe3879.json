@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817bdd7fb7017be2f051fe3879",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817bdd7fb7017be2f051fe3879",
+      "ossFile": {
+        "ossWordPath": "prod/20210823/d92a9784f3704adbb2d34a0e560b12dc.docx",
+        "ossWordOfdPath": "prod/20210823/d92a9784f3704adbb2d34a0e560b12dc.ofd",
+        "ossWordOfdSize": 128909,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7b934017c2fae996c4d4e",
+          "title": "公告第 34号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7bfc9017c2fae8f4f4ce6",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c2fae89f34d42",
+          "title": "修改情况的汇告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7bfc9017c2fae87da4ce2",
+          "title": "审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黑龙江省人民代表大会常务委员会",
+      "gbrq": "2021-08-23",
+      "sxrq": "2022-01-01",
+      "title": "黑龙江省女职工劳动保护条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "509472d50816e30df0d79fc6a10c9cfb7dddefc42ac0644adca046f3c3de1587"
+}

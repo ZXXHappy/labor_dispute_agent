@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819cf9f396019dad94578a1d80",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819cf9f396019dad94578a1d80",
+      "ossFile": {
+        "ossWordPath": "prod/20260326/a14ca628e096474ba0d7285ebed956d5.docx",
+        "ossWordOfdPath": "prod/20260326/a14ca628e096474ba0d7285ebed956d5.ofd",
+        "ossWordOfdSize": 115004,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "5b5021ebcf0f4bf080c2118df8bdb3b4",
+          "title": "内蒙古自治区人民代表大会常务委员会公告〔十四届〕第八十八号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "3014adb3963046b0bcc8eec86ec6a388",
+          "title": "关于《内蒙古自治区企业民主管理条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "fcb71b83be0f41d79cdf967f045a4dea",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区企业民主管理条例（草案修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "4391ae4c141b47e0a8966507c3e285d8",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区企业民主管理条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2026-03-26",
+      "sxrq": "2026-05-01",
+      "title": "内蒙古自治区企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8d8c3fa11bac2e38df584e04e5bfbc756935a50cb52bc3deab628ae298cf90a1"
+}

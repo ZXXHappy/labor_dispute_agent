@@ -1,0 +1,93 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b019444db541d606f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b019444db541d606f",
+      "ossFile": {
+        "ossWordPath": "prod/20241211/e590e2d78a0a45ee91e4e4b911bace91.docx",
+        "ossWordOfdPath": "prod/20241211/e590e2d78a0a45ee91e4e4b911bace91.ofd",
+        "ossWordOfdSize": 148226,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b019444db541d606f",
+          "title": "广州市实施《中华人民共和国工会法》办法",
+          "gbrq": "2024-12-11",
+          "highLight": true
+        },
+        {
+          "bbbs": "2c90e5bb6a291f86016bdb2b50c22ffa",
+          "title": "广州市实施《中华人民共和国工会法》办法",
+          "gbrq": "2019-06-04",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc6127779301612858d9731839",
+          "title": "广州市实施《中华人民共和国工会法》办法",
+          "gbrq": "2015-12-23",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "2d59a1e64ec54b7bae65e073555e29e4",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01947e158dc17e28",
+          "title": "批准决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01947e15b5b37e30",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01947e15a1307e2d",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819440697201947e15ee4733bd",
+          "title": "审查报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广州市人民代表大会常务委员会",
+      "gbrq": "2024-12-11",
+      "sxrq": "2025-01-01",
+      "title": "广州市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "18746dcf0d39f0d0403d0821d1e59304351f446f3b186b145031325422645a76"
+}

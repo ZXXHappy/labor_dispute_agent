@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f12760193bf345a8a13f0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f12760193bf345a8a13f0",
+      "ossFile": {
+        "ossWordPath": "prod/20241129/8b17c1317b63411ebeecd7791b109df6.docx",
+        "ossWordOfdPath": "prod/20241129/8b17c1317b63411ebeecd7791b109df6.ofd",
+        "ossWordOfdSize": 119075,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818194406972019516f567410077",
+          "title": "黔西南布依族苗族自治州农民工人身损害救助服务条例的公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b019516f57b405b13",
+          "title": "贵州省人民代表大会常务委员会关于批准《黔西南布依族苗族自治州农民工人身损害救助服务条例》的决议",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019516f58e66007d",
+          "title": "关于黔西南布依族苗族自治州农民工人身损害救助服务条例的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019516f5a2140081",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818194406972019516f5b6150085",
+          "title": "审议意见报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黔西南布依族苗族自治州人大常务委员会",
+      "gbrq": "2024-11-29",
+      "sxrq": "2025-01-01",
+      "title": "黔西南布依族苗族自治州农民工人身损害救助服务条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "eca4954cffa5b6e319dc7b573555c67c081ae9b645d8dfd8b9732f87ae003b34"
+}

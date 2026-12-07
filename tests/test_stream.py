@@ -2,14 +2,13 @@
 
 import asyncio
 import json
-import threading
 
 import pytest
+from tests.test_turns import turns as turns
 from sqlalchemy import delete
 
 from backend.app.exceptions import ModelOutputError
 from backend.app.model.case import TurnEventRecord
-from tests.test_turns import turns
 
 
 def frames(text):
@@ -65,13 +64,13 @@ async def test_progress_precedes_result_and_disconnected_observer_does_not_cance
 async def test_disconnect_before_turn_id_keeps_admission_and_request_dedup(streaming):
     _, service, _, calls, _ = streaming
     loop = asyncio.get_running_loop()
-    reserved, release = asyncio.Event(), threading.Event()
+    reserved, release = asyncio.Event(), asyncio.Event()
     original = service.repository.reserve_turn
 
-    def slow_admission(*args):
-        record = original(*args)
+    async def slow_admission(*args):
+        record = await original(*args)
         loop.call_soon_threadsafe(reserved.set)
-        assert release.wait(5)
+        await asyncio.wait_for(release.wait(), 5)
         return record
 
     service.repository.reserve_turn = slow_admission
@@ -118,25 +117,25 @@ async def test_http_stream_replays_success_or_safe_error_and_conflict(streaming,
 async def test_result_event_is_not_readable_until_publication_transaction_commits(streaming):
     _, service, _, _, _ = streaming
     loop = asyncio.get_running_loop()
-    saving, release = asyncio.Event(), threading.Event()
+    saving, release = asyncio.Event(), asyncio.Event()
     original = service.repository.commit_turn
 
-    def gated(*args):
+    async def gated(*args):
         loop.call_soon_threadsafe(saving.set)
-        assert release.wait(5)
-        original(*args)
+        await asyncio.wait_for(release.wait(), 5)
+        await original(*args)
 
     service.repository.commit_turn = gated
     try:
         turn = await service.start_turn("我工作三年", request_id="publish-first")
         await asyncio.wait_for(saving.wait(), 3)
-        before = await service.workers.run(service.repository.events, turn["turn_id"], 0)
+        before = await service.repository.events(turn["turn_id"], 0)
         assert "node_end" in [item["event"] for item in before]
         assert not {"result", "done"} & {item["event"] for item in before}
         assert (await service.get_turn(turn["turn_id"]))["response"] is None
         release.set()
         await service.aclose()
-        after = await service.workers.run(service.repository.events, turn["turn_id"], 0)
+        after = await service.repository.events(turn["turn_id"], 0)
         assert after[-2]["event"] == "result" and after[-1]["event"] == "done"
         assert (await service.get_turn(turn["turn_id"]))["response"] == after[-2]["data"]
     finally:
@@ -206,10 +205,10 @@ async def test_old_turn_without_events_can_be_queried_after_upgrade(streaming, s
     if succeeded:
         turn = await service.turn(body["message"], request_id=body["request_id"])
     else:
-        turn, _ = await service.workers.run(service.repository.reserve_turn, body["request_id"], body["message"], None)
-    with service.repository.database.session() as session:
-        session.execute(delete(TurnEventRecord).where(TurnEventRecord.turn_id == turn["turn_id"]))
-    await service.workers.run(service.repository.recover_incomplete_turns)
+        turn, _ = await service.repository.reserve_turn(body["request_id"], body["message"], None)
+    async with service.repository.database.session() as session:
+        (await session.execute(delete(TurnEventRecord).where(TurnEventRecord.turn_id == turn["turn_id"])))
+    await service.repository.recover_incomplete_turns()
     response = await client.post("/api/case-turns/stream", json=body)
     events = frames(response.text)
     assert [event["event"] for event in events] == ["start", "result" if succeeded else "error", "done"]

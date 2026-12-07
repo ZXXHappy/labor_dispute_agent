@@ -1,0 +1,101 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f12760193b881a1556ffc",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f12760193b881a1556ffc",
+      "ossFile": {
+        "ossWordPath": "prod/20241128/e77d9e873a66467a962bdba1cdf22479.docx",
+        "ossWordOfdPath": "prod/20241128/e77d9e873a66467a962bdba1cdf22479.ofd",
+        "ossWordOfdSize": 122722,
+        "ossPdfPath": "prod/20241128/bbd3773c08ac474cb08f4b30d13b76d6.pdf",
+        "ossPdfOfdPath": "prod/20241128/bbd3773c08ac474cb08f4b30d13b76d6.ofd",
+        "ossPdfOfdSize": 280401
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f12760193b881a1556ffc",
+          "title": "云南省劳动监察条例",
+          "gbrq": "2024-11-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff808081752b7d430176b1418d2c3bdb",
+          "title": "云南省劳动监察条例",
+          "gbrq": "2020-11-25",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127db0bc819eb",
+          "title": "云南省劳动监察条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0193b9f4181d59de",
+          "title": "云南省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0193b9f390ce59c8",
+          "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181966737700196f783e37a7119",
+          "title": "云南省人民代表大会常务委员会关于废止和修改部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193b9f3f20f5980",
+          "title": "对《关于废止和修改部分地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0193b9f3ddcf59d0",
+          "title": "云南省人民代表大会法制委员会关于《废止和修改部分地方性法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193b9f42c255985",
+          "title": "云南省人民代表大会常务委员会法制工作委员会关于《废止和修改部分地方性法规的决定（草案）》审议意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "云南省人民代表大会常务委员会",
+      "gbrq": "2024-11-28",
+      "sxrq": "2024-11-28",
+      "title": "云南省劳动监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "365c4478afa6b858ebadc7ea9dcdad0ae4c11c9ae91cd1a10f81306692af75e9"
+}

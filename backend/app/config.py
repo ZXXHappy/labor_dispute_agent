@@ -10,7 +10,7 @@ load_dotenv()
 
 @dataclass(frozen=True)
 class Settings:
-    api_key: str = field(default_factory=lambda: os.getenv("DASHSCOPE_API_KEY", ""))
+    api_key: str = field(repr=False, default_factory=lambda: os.getenv("DASHSCOPE_API_KEY", ""))
     base_url: str = field(default_factory=lambda: os.getenv("BAILIAN_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"))
     chat_model: str = field(default_factory=lambda: os.getenv("CHAT_MODEL", "qwen-flash"))
     chat_timeout: float = field(default_factory=lambda: float(os.getenv("CHAT_TIMEOUT", "60")))
@@ -19,14 +19,10 @@ class Settings:
     shebao_mcp_url: str = field(default_factory=lambda: os.getenv("SHEBAO_MCP_URL", "https://www.shebao.org/mcp"))
     shebao_mcp_timeout: float = field(default_factory=lambda: float(os.getenv("SHEBAO_MCP_TIMEOUT", "30")))
     
-    # 三类法规文件目录
-    pdf_dir: Path = field(default_factory=lambda: Path(os.getenv("PDF_DIR", "./data/pdfs")))
-    docx_dir: Path = field(default_factory=lambda: Path(os.getenv("DOCX_DIR", "./data/docxs")))
-    txt_dir: Path = field(default_factory=lambda: Path(os.getenv("TXT_DIR", "./data/txts")))
     
     milvus_uri: str = field(default_factory=lambda: os.getenv("MILVUS_URI", "http://127.0.0.1:19530"))
     milvus_token: str = field(default_factory=lambda: os.getenv("MILVUS_TOKEN", ""))
-    milvus_collection: str = field(default_factory=lambda: os.getenv("MILVUS_COLLECTION", "labor_law_v3_1024"))
+    milvus_collection: str = field(default_factory=lambda: os.getenv("MILVUS_COLLECTION", "labor_law_v4_1024"))
     milvus_timeout: float = field(default_factory=lambda: float(os.getenv("MILVUS_TIMEOUT", "30")))
     embedding_dimension: int = field(default_factory=lambda: int(os.getenv("EMBEDDING_DIMENSION", "1024")))
     retrieval_strategy: str = field(default_factory=lambda: os.getenv("RETRIEVAL_STRATEGY", "hybrid_rerank"))
@@ -38,11 +34,19 @@ class Settings:
     rerank_url: str = field(default_factory=lambda: os.getenv("RERANK_URL", ""))
     rerank_timeout: float = field(default_factory=lambda: float(os.getenv("RERANK_TIMEOUT", "10")))
     blocking_io_workers: int = field(default_factory=lambda: int(os.getenv("BLOCKING_IO_WORKERS", "8")))
-    case_db_path: Path = field(default_factory=lambda: Path(os.getenv("CASE_DB_PATH", "./data/cases.sqlite3")))
-
-    @property
-    def document_dirs(self) -> dict[str, Path]:
-        return {".pdf": self.pdf_dir, ".docx": self.docx_dir, ".txt": self.txt_dir}
+    checkpoint_db_path: Path = field(default_factory=lambda: Path(os.getenv("CHECKPOINT_DB_PATH", "./data/cases.sqlite3")))
+    business_mysql_database: str = field(default_factory=lambda: os.getenv("BUSINESS_MYSQL_DATABASE", "labor_business"))
+    business_mysql_user: str = field(default_factory=lambda: os.getenv("BUSINESS_MYSQL_USER", ""))
+    business_mysql_password: str = field(repr=False, default_factory=lambda: os.getenv("BUSINESS_MYSQL_PASSWORD", ""))
+    business_mysql_pool_size: int = field(default_factory=lambda: int(os.getenv("BUSINESS_MYSQL_POOL_SIZE", "4")))
+    legal_mysql_host: str = field(default_factory=lambda: os.getenv("LEGAL_MYSQL_HOST", "127.0.0.1"))
+    legal_mysql_port: int = field(default_factory=lambda: int(os.getenv("LEGAL_MYSQL_PORT", "13306")))
+    legal_mysql_database: str = field(default_factory=lambda: os.getenv("LEGAL_MYSQL_DATABASE", "legal_knowledge"))
+    legal_mysql_user: str = field(default_factory=lambda: os.getenv("LEGAL_MYSQL_USER", ""))
+    legal_mysql_password: str = field(repr=False, default_factory=lambda: os.getenv("LEGAL_MYSQL_PASSWORD", ""))
+    legal_mysql_pool_size: int = field(default_factory=lambda: int(os.getenv("LEGAL_MYSQL_POOL_SIZE", "4")))
+    embedding_rpm: int = field(default_factory=lambda: int(os.getenv("EMBEDDING_RPM", "600")))
+    embedding_tpm: int = field(default_factory=lambda: int(os.getenv("EMBEDDING_TPM", "1200000")))
 
     def validate(self) -> None:
         if not self.api_key:
@@ -52,7 +56,6 @@ class Settings:
         if not 0 < self.chat_timeout <= 120 or not 0 < self.embedding_timeout <= 120:
             raise ValueError("CHAT_TIMEOUT 和 EMBEDDING_TIMEOUT 必须大于0且不超过120秒")
         
-        # 自动创建所有目录（不存在则新建，存在则跳过）
         if self.retrieval_strategy not in {"dense", "hybrid", "hybrid_rerank"}:
             raise ValueError("RETRIEVAL_STRATEGY 必须为 dense、hybrid 或 hybrid_rerank")
         if not self.milvus_uri.startswith(("http://", "https://")):
@@ -63,5 +66,3 @@ class Settings:
             raise ValueError("检索候选数必须在1到500之间")
         if not 0 < self.milvus_timeout <= 120 or not 0 < self.rerank_timeout <= 120:
             raise ValueError("检索与排序超时必须大于0且不超过120秒")
-        for dir_path in self.document_dirs.values():
-            dir_path.mkdir(parents=True, exist_ok=True)

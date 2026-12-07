@@ -1,0 +1,32 @@
+{
+  "deleted_collections": [
+    "timeout_demo_5c0f726b32f44c099b75a9336fc8a9f9",
+    "timeout_demo_9d960a0398054ade9f26330de6b1781f",
+    "labor_law_v3_1024"
+  ],
+  "remaining_collections": [
+    "labor_law_v4_1024"
+  ],
+  "deleted_roots": [
+    "data/pdfs",
+    "data/docxs",
+    "data/txts",
+    "data/law",
+    "data/vector"
+  ],
+  "backed_up_files": 17,
+  "preserved": [
+    "data/cases.sqlite3",
+    "data/backups/phase3",
+    "data/legal_v4",
+    "evaluation/chunk_size",
+    "evaluation/mysql_v4"
+  ],
+  "retired_code": [
+    "backend/evaluate_retrieval.py",
+    "tests/timeout_demo.py",
+    "tests/analysis_stream_demo.py",
+    "KnowledgeBase v3 file ingestion/search implementation",
+    "law_parser old manual chunking"
+  ]
+}

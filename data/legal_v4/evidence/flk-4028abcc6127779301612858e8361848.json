@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612858e8361848",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612858e8361848",
+      "ossFile": {
+        "ossWordPath": "prod/20140818/da6afdaf03eb4528b27cfefdd47f61ce.doc",
+        "ossWordOfdPath": "prod/20140818/da6afdaf03eb4528b27cfefdd47f61ce.ofd",
+        "ossWordOfdSize": 119643,
+        "ossPdfPath": "prod/20140818/72b1df653a124ed1b6cc75d5108db78c.pdf",
+        "ossPdfOfdPath": "prod/20140818/72b1df653a124ed1b6cc75d5108db78c.ofd",
+        "ossPdfOfdSize": 1735283
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "包头市人民代表大会常务委员会",
+      "gbrq": "2014-08-18",
+      "sxrq": "2014-08-18",
+      "title": "包头市人力资源市场管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c7386a41d7572c460da92cea329334a6204fe6d27784fe210a6797bd5801c93d"
+}

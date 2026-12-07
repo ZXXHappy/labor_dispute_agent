@@ -3,7 +3,6 @@
 import asyncio
 from contextlib import suppress
 import json
-import threading
 
 import pytest
 
@@ -46,8 +45,9 @@ class GatedModel(ScriptedModel):
 
 @pytest.fixture
 async def concurrent_cases(tmp_path, analyzer_factory, blocking_io):
-    settings = Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3")
-    database = Database(settings.case_db_path)
+    settings = Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3")
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     analyzer = await analyzer_factory(settings, FakeKnowledge())
     model = GatedModel()
     analyzer.model = model
@@ -71,7 +71,7 @@ async def concurrent_cases(tmp_path, analyzer_factory, blocking_io):
         for task in tasks:
             task.cancel()
         await asyncio.gather(*tasks, return_exceptions=True)
-        await blocking_io.run(database.engine.dispose)
+        await database.engine.dispose()
 
 
 async def test_different_cases_enter_model_and_finish_independently(concurrent_cases):
@@ -240,18 +240,18 @@ async def test_cancelled_commit_retains_case_lock_until_worker_finishes(concurre
     case_id = (await service.turn("我被辞退了，能拿多少钱？"))["case_id"]
     loop = asyncio.get_running_loop()
     entered, committed = asyncio.Event(), asyncio.Event()
-    release = threading.Event()
+    release = asyncio.Event()
     original = service.repository.save_turn
     writes = []
 
-    def gated_save(case_id, message, new_case):
+    async def gated_save(case_id, message, new_case):
         writes.append(message)
         if message == "第一轮":
             loop.call_soon_threadsafe(entered.set)
-            assert release.wait(5)
+            await asyncio.wait_for(release.wait(), 5)
             if fail_save:
                 raise RuntimeError("controlled commit failure")
-        original(case_id, message, new_case)
+        await original(case_id, message, new_case)
         if message == "第一轮":
             loop.call_soon_threadsafe(committed.set)
 

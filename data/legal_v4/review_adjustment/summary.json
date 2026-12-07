@@ -1,0 +1,16 @@
+{
+  "baseline_pending": 246,
+  "baseline_date_only": 143,
+  "recovered": 155,
+  "date_only_recovered": 143,
+  "remaining_pending": 91,
+  "other_recovered": 12,
+  "remaining_reasons": {
+    "unresolved_related_amendment": 3,
+    "official_effect_unconfirmed": 71,
+    "unresolved_partial_effect": 4,
+    "unknown_local_scope": 3,
+    "official_identity_mismatch": 2,
+    "official_not_current": 12
+  }
+}

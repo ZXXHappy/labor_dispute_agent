@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e56ce32479",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e56ce32479",
+      "ossFile": {
+        "ossWordPath": "prod/19940729/85a73bf8d27347658c1db021094081ea.docx",
+        "ossWordOfdPath": "prod/19940729/85a73bf8d27347658c1db021094081ea.ofd",
+        "ossWordOfdSize": 104088,
+        "ossPdfPath": "prod/19940729/7b8fce3bf7d849b5b55d680f164ab767.pdf",
+        "ossPdfOfdPath": "prod/19940729/7b8fce3bf7d849b5b55d680f164ab767.ofd",
+        "ossPdfOfdSize": 10035077
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广西壮族自治区人大常务委员会",
+      "gbrq": "1994-07-29",
+      "sxrq": null,
+      "title": "广西壮族自治区外商投资企业工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "060643e2f6f05743ca9b86df497ec8ba94cbff64bb7b594f7c0d7032b58443c5"
+}

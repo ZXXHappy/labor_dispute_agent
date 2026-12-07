@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612866c70f258d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612866c70f258d",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/1cf3ed39114d4a449343b8cae5cf557b.docx",
+        "ossWordOfdPath": "prod/19700101/1cf3ed39114d4a449343b8cae5cf557b.ofd",
+        "ossWordOfdSize": 111468,
+        "ossPdfPath": "prod/19700101/7381ed9f91f04c47ac3a58091d158989.pdf",
+        "ossPdfOfdPath": "prod/19700101/7381ed9f91f04c47ac3a58091d158989.ofd",
+        "ossPdfOfdSize": 1554058
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "辽宁省劳动监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9e5932cf0c803516c46ffc286c8ec7c521a43af81c8b5fc01745eccd1b2cfd5d"
+}

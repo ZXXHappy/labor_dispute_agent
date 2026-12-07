@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b019614a1fbd254cb",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b019614a1fbd254cb",
+      "ossFile": {
+        "ossWordPath": "prod/20250326/88a0383ffe9f47d59589ef225cd10cc0.docx",
+        "ossWordOfdPath": "prod/20250326/88a0383ffe9f47d59589ef225cd10cc0.ofd",
+        "ossWordOfdSize": 124096,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b019614a1fbd254cb",
+          "title": "湖北省企业民主管理条例",
+          "gbrq": "2025-03-26",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612808aa624aa8",
+          "title": "湖北省企业民主管理条例",
+          "gbrq": "2007-12-06",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818195b1209d01961f11cfdd1875",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1101301961f11b6b0176b",
+          "title": "湖北省人民代表大会常务委员会关于集中修改部分省本级地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1101301961f11c6901773",
+          "title": "关于《关于集中修改部分省本级地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1209d01961f11c1b31869",
+          "title": "湖北省人民代表大会法制委员会关于《关于集中修改部分省本级地方性法规的决定（草案）》审议情况的说明",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1101301961f11d489177a",
+          "title": "湖北省人民代表大会常务委员会主任会议关于提请审议《关于集中修改部分省本级地方性法规的决定（草案）》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2025-03-26",
+      "sxrq": "2025-03-26",
+      "title": "湖北省企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "fff52041cf29ac90388a8157a9347a3b39c89129aa1e7c8f7d1a1dc6b968260d"
+}

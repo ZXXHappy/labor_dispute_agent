@@ -1,0 +1,8 @@
+{
+  "annual_method_official_pdf_articles": 19,
+  "all_article_bodies_matched": true,
+  "normalization": "Whitespace, NFKC and standalone X PDF extraction markers only",
+  "collective_wage_articles_matched": 26,
+  "relationship_notice": "Substantive units checked; retained typography variants documented in reviews.json",
+  "note": "No missing legal date guessed or populated from website reposting metadata."
+}

@@ -1,0 +1,99 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818a1cb546018a4e9a020d595d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818a1cb546018a4e9a020d595d",
+      "ossFile": {
+        "ossWordPath": "prod/20230726/7a0d8bfc777947ff930a907980302b36.docx",
+        "ossWordOfdPath": "prod/20230726/7a0d8bfc777947ff930a907980302b36.ofd",
+        "ossWordOfdSize": 205480,
+        "ossPdfPath": "prod/20230726/3482b849050e432e81b24ada471a2240.pdf",
+        "ossPdfOfdPath": "prod/20230726/3482b849050e432e81b24ada471a2240.ofd",
+        "ossPdfOfdSize": 413431
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818a1cb546018a4e9a020d595d",
+          "title": "江西省安全生产条例",
+          "gbrq": "2023-07-26",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff80818191d62db00191d992140c077d",
+          "title": "江西省安全生产条例",
+          "gbrq": "2019-09-28",
+          "highLight": false
+        },
+        {
+          "bbbs": "2c90e5bb6200722a0162f56062c13bd2",
+          "title": "江西省安全生产条例",
+          "gbrq": "2017-07-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc6127779301612810dccc5147",
+          "title": "江西省安全生产条例",
+          "gbrq": "2007-03-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0194022129880962",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019402211d88095b",
+          "title": "关于《江西省安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0194022118930957",
+          "title": "江西省人大法制委员会关于《江西省安全生产条例（修订草案）》修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01940221138a08db",
+          "title": "江西省人大法制委员会关于《江西省安全生产条例（修订草案二次审议稿）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019402212fa40965",
+          "title": "江西省人大社会建设委员会关于《江西省安全生产条例(修订草案)》的审查报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": "2023-07-26",
+      "sxrq": "2023-09-01",
+      "title": "江西省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "946ca19431c9d9c39b817e53863dd89f89295a1bd6fe65f491d01b39d8d71d3f"
+}

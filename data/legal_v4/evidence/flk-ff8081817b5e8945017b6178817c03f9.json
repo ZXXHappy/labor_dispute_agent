@@ -1,0 +1,58 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817b5e8945017b6178817c03f9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817b5e8945017b6178817c03f9",
+      "ossFile": {
+        "ossWordPath": "prod/20210729/226d8df9b8ed499cba813b0a29d1d8aa.docx",
+        "ossWordOfdPath": "prod/20210729/226d8df9b8ed499cba813b0a29d1d8aa.ofd",
+        "ossWordOfdSize": 134889,
+        "ossPdfPath": "prod/20210729/3236ae813fec4f7fb94454ad236561eb.pdf",
+        "ossPdfOfdPath": "prod/20210729/3236ae813fec4f7fb94454ad236561eb.ofd",
+        "ossPdfOfdSize": 2768078
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817b6450e6017b7b56f97b081e",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817b6450e6017b7b56fbf20823",
+          "title": "关于《山东省工会劳动法律监督条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817b6472a3017b7b56fc3c0794",
+          "title": "关于《山东省工会劳动法律监督条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山东省人民代表大会常务委员会",
+      "gbrq": "2021-07-29",
+      "sxrq": "2021-10-01",
+      "title": "山东省工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "7283bdfbc8a4e50cb6719d2d6a23b41ace28ea3b644af5528276ac3c017b78bf"
+}

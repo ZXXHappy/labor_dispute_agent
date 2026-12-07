@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "disconnect_recovery": true,
+  "idempotent_replay": true,
+  "conflict_status": 409,
+  "fact_correction": true,
+  "cross_case_parallel": true,
+  "remote_severance_mcp": "ok",
+  "case_ids": [
+    "8a4776e2-a7f7-46ef-bf5d-55f584f78177",
+    "b97b5c31-db40-4f46-b8cb-5cd2ae7692d5"
+  ],
+  "note": "SSE与HTTP结果按同一Pydantic Schema比较默认字段。"
+}

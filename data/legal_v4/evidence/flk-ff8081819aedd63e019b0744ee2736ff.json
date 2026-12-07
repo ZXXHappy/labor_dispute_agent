@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819aedd63e019b0744ee2736ff",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819aedd63e019b0744ee2736ff",
+      "ossFile": {
+        "ossWordPath": "prod/20251127/23a987bcad3c4d5ea8cf28b0f1eb9b2a.docx",
+        "ossWordOfdPath": "prod/20251127/23a987bcad3c4d5ea8cf28b0f1eb9b2a.ofd",
+        "ossWordOfdSize": 132252,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819aedd63e019b0744ee2736ff",
+          "title": "广西壮族自治区实施《中华人民共和国工会法》办法",
+          "gbrq": "2025-11-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161283856da77ce",
+          "title": "广西壮族自治区实施《中华人民共和国工会法》办法",
+          "gbrq": "2005-07-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "1b8c9501b59b45aeafc5e8512cab550c",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ce00e240ccb541798d04422cd6aec4c6",
+          "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区水利工程管理条例》等九件地方性法规的决定 ",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "827c490d7d4f426999611346882a362f",
+          "title": "自治区人大常委会主任会议关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff0554a2e6c241898577d954f0d2756d",
+          "title": "自治区人大法制委员会关于《广西壮族自治区人民代表大会常务委员会关于修改〈广西壮族自治区水利工程管理条例〉等九件地方性法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广西壮族自治区人大常务委员会",
+      "gbrq": "2025-11-27",
+      "sxrq": "2025-11-27",
+      "title": "广西壮族自治区实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "7a886fd59dc46af206bfc31675c617d265615ddd8715cac0578ab7fa74b330ea"
+}

@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817bc08894017bc2dcf21e0082",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817bc08894017bc2dcf21e0082",
+      "ossFile": {
+        "ossWordPath": "prod/20210331/d9c6547a8a0647459603ba43c3349bc1.docx",
+        "ossWordOfdPath": "prod/20210331/d9c6547a8a0647459603ba43c3349bc1.ofd",
+        "ossWordOfdSize": 113458,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7bfc9017c0cc913542100",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7bfc9017c0cc9150c2103",
+          "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7b934017c0cc90efc2146",
+          "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c0cc90a85215a",
+          "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2021-03-31",
+      "sxrq": "2021-03-31",
+      "title": "湖南省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6268aa1bda49942da9ffa9fddf91dcf51e855b8d69ba31b263b05ddb8649657c"
+}

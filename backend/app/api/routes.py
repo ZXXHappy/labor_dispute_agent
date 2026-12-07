@@ -1,17 +1,14 @@
-from pathlib import Path
 from dataclasses import asdict
 
 from fastapi import APIRouter, Depends, HTTPException
-from fastapi.responses import FileResponse, PlainTextResponse, Response
 from fastapi.responses import JSONResponse, StreamingResponse
 
 from ..config import Settings
 from ..dependencies import get_analyzer, get_case_service, get_settings
 from ..exceptions import CaseNotFoundError
 from ..schema.analysis import CaseRequest
-from ..schema.case import AnalysisResponse, CaseDetailResponse, CaseSummaryResponse, CaseTurnRequest, CaseTurnResponse, TurnStatusResponse
+from ..schema.case import ArticleResponse, AnalysisResponse, CaseDetailResponse, CaseSummaryResponse, CaseTurnRequest, CaseTurnResponse, TurnStatusResponse
 from ..service.cases import CaseService
-from ..service.knowledge import decode_txt
 from ..service.workflow import Analyzer
 
 
@@ -20,7 +17,9 @@ router = APIRouter(prefix="/api")
 
 @router.get("/health")
 async def health(settings: Settings = Depends(get_settings)) -> dict:
-    return {"status": "ok", "chat_model": settings.chat_model}
+    return {"status": "ok", "chat_model": settings.chat_model,
+            "knowledge_collection": settings.milvus_collection,
+            "business_database": settings.business_mysql_database, "checkpoint_backend": "sqlite"}
 
 
 @router.post("/analyze", response_model=AnalysisResponse)
@@ -69,28 +68,18 @@ async def get_case(case_id: str, cases: CaseService = Depends(get_case_service))
     return asdict(detail)
 
 
+@router.get("/law-provisions/{provision_id}", response_model=ArticleResponse)
+async def law_provision(provision_id: str, province: str | None = None, city: str | None = None,
+                        analyzer: Analyzer = Depends(get_analyzer)):
+    try:
+        article = await analyzer.knowledge.aget_article(provision_id=provision_id, province=province, city=city)
+    except ValueError as exc:
+        raise HTTPException(status_code=422) from exc
+    if not article:
+        raise HTTPException(status_code=404)
+    return article
+
+
 @router.get("/documents/{filename}")
-def document(filename: str, settings: Settings = Depends(get_settings)) -> Response:
-    if Path(filename).name != filename or "/" in filename or "\\" in filename or "\x00" in filename:
-        raise HTTPException(status_code=404)
-    suffix = Path(filename).suffix.lower()
-    folder = settings.document_dirs.get(suffix)
-    if folder is None:
-        raise HTTPException(status_code=404)
-    root = folder.resolve()
-    path = (root / filename).resolve()
-    if not path.is_relative_to(root) or not path.is_file():
-        raise HTTPException(status_code=404)
-    if suffix == ".txt":
-        try:
-            return PlainTextResponse(decode_txt(path.read_bytes(), filename))
-        except ValueError as exc:
-            raise HTTPException(status_code=422, detail="文本文件无法解码") from exc
-    if suffix == ".docx":
-        return FileResponse(
-            path,
-            media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-            filename=filename,
-            content_disposition_type="attachment",
-        )
-    return FileResponse(path, media_type="application/pdf")
+async def document(filename: str):
+    return JSONResponse(status_code=410, content={"detail": "旧版法规来源已退役，历史引用保留；不能自动映射为新版法规。"})

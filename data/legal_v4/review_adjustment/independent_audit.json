@@ -1,0 +1,22 @@
+{
+  "law_ids_unique": true,
+  "law_id_equals_source_id": true,
+  "eligible_laws": 434,
+  "parents": 19233,
+  "children": 19237,
+  "excluded_or_pending_laws_in_parents": 0,
+  "orphan_children": 0,
+  "partial_text_laws": 13,
+  "isolated_units_in_eligible_laws": 15,
+  "all_evidence_hashes_and_official_identities_checked": true,
+  "partial_repeal_removed_from_parents_and_children": true,
+  "formal_collection_written": false,
+  "output_sha256": {
+    "catalog.json": "ff9d62f5bc9ba975f6e458a9400b1cbdbc60acb5ddc7706fb5d2c70b8252d7aa",
+    "provisions.json": "ddb139d5dc33347f53c6c8797b7c2c928ca4053f05ee14584690357e0b8b71a3",
+    "chunks.jsonl": "71f38619d74154e0e812fc1e4e5d10ee5fe11f68b96ce8cdc32d269bf0793420",
+    "issues.jsonl": "fbce70837a9014d51f1cadc4a624ed958d9102e7e504894076b4c94d3c15f414",
+    "statistics.json": "45744aaff004ffaa1ec7185752d2539226641dc3e0fce93333b64c24aad5dc91"
+  },
+  "final_chunk_size": 1000
+}

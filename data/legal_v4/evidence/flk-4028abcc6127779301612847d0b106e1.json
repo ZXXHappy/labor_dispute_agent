@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612847d0b106e1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612847d0b106e1",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/f7bfa1c89e4b4077baab561e223a6fa3.docx",
+        "ossWordOfdPath": "prod/19700101/f7bfa1c89e4b4077baab561e223a6fa3.ofd",
+        "ossWordOfdSize": 129891,
+        "ossPdfPath": "prod/19700101/ed02add0cb534afcb58345a9a1e7c2e0.pdf",
+        "ossPdfOfdPath": "prod/19700101/ed02add0cb534afcb58345a9a1e7c2e0.ofd",
+        "ossPdfOfdSize": 5183285
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "陕西省劳动监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9dca43499bc6334b63a3663d0703aa3c29e898581222025c80d46903876ce86a"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127dac31419a5",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127dac31419a5",
+      "ossFile": {
+        "ossWordPath": "prod/20060927/03ef04e090ba474e9a347128de4b4908.docx",
+        "ossWordOfdPath": "prod/20060927/03ef04e090ba474e9a347128de4b4908.ofd",
+        "ossWordOfdSize": 141617,
+        "ossPdfPath": "prod/20060927/ff787242a2df46cba285032d5841d9ac.PDF",
+        "ossPdfOfdPath": "prod/20060927/ff787242a2df46cba285032d5841d9ac.ofd",
+        "ossPdfOfdSize": 2749609
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "南京市人民代表大会常务委员会",
+      "gbrq": "2006-09-27",
+      "sxrq": null,
+      "title": "南京市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "1e148e1ef575637707c9a6f5fa0e85ad900de3c0e60f8c244ffa0a43bc4ffe7c"
+}

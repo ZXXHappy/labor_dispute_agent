@@ -1,0 +1,23 @@
+[
+  {
+    "id": "official:gov-cn:521605:consolidated",
+    "title": "全国年节及纪念日放假办法",
+    "short_title": "全国年节及纪念日放假办法",
+    "version_group": "全国年节及纪念日放假办法",
+    "promulgated": "2024-11-10",
+    "effective": "2025-01-01",
+    "issuer": "国务院",
+    "status": "有效",
+    "status_code": 3,
+    "level": "行政法规",
+    "level_code": 2,
+    "province": "",
+    "source": "https://app.www.gov.cn/govdata/gov/202411/12/521605/article.html",
+    "path": "supplements/holiday-2024.md",
+    "articles_path": "supplements/holiday-2024.json",
+    "sha256": "7a726e410e85e6301cc2d76d2e36e9e9b18b7a4b49b30636500cfdd3f6b52443",
+    "articles": 8,
+    "supplement": true,
+    "notes": "Official consolidated full text; upstream holds the amendment decision only."
+  }
+]

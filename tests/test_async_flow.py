@@ -1,7 +1,7 @@
 """Async admission, cancellation, waiting requests and resource ownership."""
 
 import asyncio
-from contextlib import contextmanager, suppress
+from contextlib import asynccontextmanager, suppress
 from dataclasses import replace
 import threading
 
@@ -17,7 +17,6 @@ from backend.app.service.blocking import BlockingIO
 from backend.app.service.cases import CaseRepository, CaseService
 from backend.app.service.rerank import Reranker
 from tests.test_severance import EmptyKnowledge, INPUTS, RemoteStub, SeveranceModel
-from tests.test_flow import fake_bailian
 
 
 @pytest.mark.parametrize("path", ["/api/analyze", "/api/case-turns"])
@@ -26,7 +25,7 @@ async def test_waiting_analysis_keeps_health_list_and_detail_responsive(
     tmp_path, analyzer_factory, blocking_io, http_client_factory, path, wait_at,
 ):
     entered, release = asyncio.Event(), asyncio.Event()
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
 
     class SlowTool(RemoteStub):
         async def acalculate(self, arguments):
@@ -50,7 +49,8 @@ async def test_waiting_analysis_keeps_health_list_and_detail_responsive(
 
     analyzer = await analyzer_factory(settings, EmptyKnowledge(), SlowTool())
     analyzer.model = SlowModel(INPUTS)
-    database = Database(settings.case_db_path)
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     cases = CaseService(CaseRepository(database), analyzer, blocking_io)
     app.dependency_overrides.update({get_settings: lambda: settings, get_analyzer: lambda: analyzer,
                                      get_case_service: lambda: cases})
@@ -75,7 +75,7 @@ async def test_waiting_analysis_keeps_health_list_and_detail_responsive(
         with suppress(asyncio.CancelledError):
             await task
         app.dependency_overrides.clear()
-        await blocking_io.run(database.engine.dispose)
+        await database.engine.dispose()
 
 
 async def test_blocking_pool_is_bounded_even_after_cancellation():
@@ -107,28 +107,29 @@ async def test_blocking_pool_is_bounded_even_after_cancellation():
         await pool.run(lambda: None)
 
 
-async def test_orm_session_lifetime_stays_inside_one_worker(tmp_path, blocking_io, monkeypatch):
+async def test_async_orm_session_lifetime_stays_on_owning_loop(tmp_path, blocking_io, monkeypatch):
     db = Database(tmp_path / "cases.sqlite3")
+    await db.initialize()
     repository = CaseRepository(db)
     original = db.session
     sessions = []
-    @contextmanager
-    def tracked():
+    @asynccontextmanager
+    async def tracked():
         ids = [threading.get_ident()]
-        with original() as session:
+        async with original() as session:
             yield session
             ids.append(threading.get_ident())
         ids.append(threading.get_ident())
         sessions.append(ids)
     monkeypatch.setattr(db, "session", tracked)
     try:
-        await blocking_io.run(repository.save_turn, "one", "案件", True)
-        await blocking_io.run(repository.get_summary, "one")
-        await blocking_io.run(repository.list_cases)
+        await repository.save_turn("one", "案件", True)
+        await repository.get_summary("one")
+        await repository.list_cases()
         assert len(sessions) == 3
-        assert all(len(set(ids)) == 1 and ids[0] != threading.get_ident() for ids in sessions)
+        assert all(len(set(ids)) == 1 and ids[0] == threading.get_ident() for ids in sessions)
     finally:
-        await blocking_io.run(db.engine.dispose)
+        await db.engine.dispose()
 
 
 @pytest.mark.parametrize("response_kind,reason", [("timeout", "timeout"), ("bad_index", "invalid_indexes"), ("ok", None)])
@@ -163,6 +164,8 @@ async def test_lifespan_owns_resources_and_cleans_partial_startup(tmp_path, monk
             state.update(pool=workers, http=http)
             if fail_open:
                 raise RuntimeError("test startup failure")
+        async def check_ready(self):
+            pass
         async def aclose(self):
             state["async_closed"] = True
         def close(self):
@@ -174,18 +177,21 @@ async def test_lifespan_owns_resources_and_cleans_partial_startup(tmp_path, monk
         async def aclose(self):
             state["graph_closed"] = True
     database_type = dependencies.Database
-    def database(path):
-        db = database_type(path)
-        dispose = db.engine.dispose
-        def close():
+    from sqlalchemy.ext.asyncio import AsyncEngine
+    original_dispose = AsyncEngine.dispose
+    async def close(engine, *args, **kwargs):
+        if engine is state.get("business_engine"):
             state["orm_closed"] = threading.get_ident()
-            dispose()
-        db.engine.dispose = close
+        await original_dispose(engine, *args, **kwargs)
+    monkeypatch.setattr(AsyncEngine, "dispose", close)
+    def database(settings):
+        db = database_type(tmp_path / "cases.sqlite3")
+        state["business_engine"] = db.engine
         return db
-    monkeypatch.setattr(dependencies, "KnowledgeBase", Knowledge)
+    monkeypatch.setattr(dependencies, "V4KnowledgeBase", Knowledge)
     monkeypatch.setattr(dependencies, "Analyzer", Graph)
     monkeypatch.setattr(dependencies, "Database", database)
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
     if fail_open:
         with pytest.raises(RuntimeError, match="startup failure"):
             async with dependencies.services(settings):
@@ -200,34 +206,4 @@ async def test_lifespan_owns_resources_and_cleans_partial_startup(tmp_path, monk
         assert state["async_closed"] and state["graph_closed"]
     assert state["http"].is_closed and state["pool"].closed
     assert state["open_thread"] != loop_thread and state["close_thread"] != loop_thread
-    assert state["orm_closed"] != loop_thread
-
-
-@pytest.mark.milvus
-@pytest.mark.parametrize("failure", [None, "timeout", "bad_index"])
-async def test_native_milvus_async_search_and_rrf_fallback(tmp_path, fake_bailian, blocking_io, failure):
-    from backend.app.service.knowledge import KnowledgeBase
-    kb = await blocking_io.run(KnowledgeBase, Settings())
-    source = tmp_path / "异步检索.txt"
-    source.write_text("第一条 解除合同应当说明理由。\n第二条 经济补偿按工作年限计算。", encoding="utf-8")
-    await blocking_io.run(kb.ingest_file, source)
-    def forbid_sync(*args, **kwargs):
-        raise AssertionError("Async search must not use the sync retrieval/rerank entry")
-    kb.search = kb.reranker.rank = forbid_sync
-    async def handler(request):
-        if failure == "timeout":
-            raise httpx.ReadTimeout("test deadline")
-        return httpx.Response(200, json={"results": [
-            {"index": 0 if failure else 1, "relevance_score": .9}, {"index": 0, "relevance_score": .1}]})
-    async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
-        await kb.aopen(blocking_io, client)
-        try:
-            kb.settings = replace(kb.settings, retrieval_strategy="hybrid")
-            rrf = await kb.asearch("经济补偿如何计算", 2)
-            kb.settings = replace(kb.settings, retrieval_strategy="hybrid_rerank")
-            kb.reranker.settings = replace(kb.settings, rerank_url="https://rank.test/reranks")
-            actual = await kb.asearch("经济补偿如何计算", 2)
-            assert actual == (rrf if failure else list(reversed(rrf)))
-        finally:
-            await kb.aclose()
-            await blocking_io.run(kb.close)
+    assert state["orm_closed"] == loop_thread

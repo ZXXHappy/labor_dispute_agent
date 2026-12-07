@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128909084472c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128909084472c",
+      "ossFile": {
+        "ossWordPath": "prod/20171201/7d18a1bd8ced454b8cabdf0d28bff189.doc",
+        "ossWordOfdPath": "prod/20171201/7d18a1bd8ced454b8cabdf0d28bff189.ofd",
+        "ossWordOfdSize": 183427,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "4028abcc61277793016128909084472c",
+          "title": "吉林省安全生产条例",
+          "gbrq": "2017-12-01",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127d33453126a",
+          "title": "吉林省安全生产条例",
+          "gbrq": "2005-03-31",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2017-12-01",
+      "sxrq": "2018-03-01",
+      "title": "吉林省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a23f0e8d7ff2705d0a1fc768ec5250ee744e1d1282358c194734ec0572474253"
+}

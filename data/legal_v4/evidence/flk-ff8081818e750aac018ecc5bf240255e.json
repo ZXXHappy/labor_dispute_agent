@@ -1,0 +1,93 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818e750aac018ecc5bf240255e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818e750aac018ecc5bf240255e",
+      "ossFile": {
+        "ossWordPath": "prod/20240328/1f28a81be5314980a7c36e4b7af2c95d.docx",
+        "ossWordOfdPath": "prod/20240328/1f28a81be5314980a7c36e4b7af2c95d.ofd",
+        "ossWordOfdSize": 291757,
+        "ossPdfPath": "prod/20240328/006a432e843243edaa348656bef80580.pdf",
+        "ossPdfOfdPath": "prod/20240328/006a432e843243edaa348656bef80580.ofd",
+        "ossPdfOfdSize": 1635020
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818e750aac018ecc5bf240255e",
+          "title": "河北省安全生产条例",
+          "gbrq": "2024-03-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161282d5a0c7098",
+          "title": "河北省安全生产条例",
+          "gbrq": "2017-01-12",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc6127779301612806d25d488c",
+          "title": "河北省安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a424b018f0ff789c77084",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018f0ff775bd6ff2",
+          "title": "关于《河北省安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018f0ff7614a707e",
+          "title": "关于《河北省安全生产条例（修订草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018f0ff74b78707c",
+          "title": "关于《河北省安全生产条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018f0ff79d927087",
+          "title": "关于《河北省安全生产条例（修订草案）》修改意见的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2024-03-28",
+      "sxrq": "2024-06-01",
+      "title": "河北省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f90b40cda82e4975c764f370e24236252dde963da9652c5049754f611061724e"
+}

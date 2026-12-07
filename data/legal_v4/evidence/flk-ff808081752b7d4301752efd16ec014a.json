@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081752b7d4301752efd16ec014a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808081752b7d4301752efd16ec014a",
+      "ossFile": {
+        "ossWordPath": "prod/20200924/5480aab0ebd94ab4aa04f3e93d480f84.docx",
+        "ossWordOfdPath": "prod/20200924/5480aab0ebd94ab4aa04f3e93d480f84.ofd",
+        "ossWordOfdSize": 133884,
+        "ossPdfPath": "prod/20200924/55cde02d7d524ff99c0d8f28edb9171d.pdf",
+        "ossPdfOfdPath": "prod/20200924/55cde02d7d524ff99c0d8f28edb9171d.ofd",
+        "ossPdfOfdSize": 930486
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808081752b7d4301752efd16ec014a",
+          "title": "浙江省劳动保障监察条例",
+          "gbrq": "2020-09-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612800318e4178",
+          "title": "浙江省劳动保障监察条例",
+          "gbrq": "2005-04-14",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2020-09-24",
+      "sxrq": "2020-09-24",
+      "title": "浙江省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "472b4f1a76667d2a58742c841b5b6659d16e49f7d7b7850d08f0a5f17665a076"
+}

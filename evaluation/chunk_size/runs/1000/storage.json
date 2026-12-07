@@ -1,0 +1,8 @@
+{
+  "generation": "ab23bd8841ad8feb6d86e36fd925996cb7eea5ced4c1bbbf4f4d73820867c957",
+  "collection": "chunk_exp_6de982f2f166_1000",
+  "model": "text-embedding-v3",
+  "dimension": 1024,
+  "purpose": "temporary_chunk_experiment",
+  "status": "accepted"
+}

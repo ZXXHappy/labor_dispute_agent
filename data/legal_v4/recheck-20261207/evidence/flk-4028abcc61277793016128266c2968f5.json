@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128266c2968f5",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128266c2968f5",
+      "ossFile": {
+        "ossWordPath": "prod/20060330/f3c1fdaf6766475c931bda1033206623.docx",
+        "ossWordOfdPath": "prod/20060330/f3c1fdaf6766475c931bda1033206623.ofd",
+        "ossWordOfdSize": 134788,
+        "ossPdfPath": "prod/20060330/1b251bf096d746ac8ed363aa743172a8.pdf",
+        "ossPdfOfdPath": "prod/20060330/1b251bf096d746ac8ed363aa743172a8.ofd",
+        "ossPdfOfdSize": 3350687
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": "2006-03-30",
+      "sxrq": null,
+      "title": "江西省职业技能考核鉴定管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f89c96b0224c906d1ecaef178e5fb452ef74e034824869c23985af2958d42220"
+}

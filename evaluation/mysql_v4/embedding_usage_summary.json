@@ -1,0 +1,9 @@
+{
+  "successful_requests": 1846,
+  "actual_api_tokens": 1738379,
+  "embedded_texts": 18356,
+  "actual_charge": "not accessible; public rate estimate only",
+  "public_cny_per_million_tokens": 0.5,
+  "public_price_url": "https://help.aliyun.com/zh/model-studio/text-embedding-v3",
+  "public_rate_cost_cny": 0.8691895
+}

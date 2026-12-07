@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612805207446c9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612805207446c9",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/b361049de85b4b29a32ed3aa0a6d5375.docx",
+        "ossWordOfdPath": "prod/19700101/b361049de85b4b29a32ed3aa0a6d5375.ofd",
+        "ossWordOfdSize": 61843,
+        "ossPdfPath": "prod/19700101/db05fd88ac9648f3b55a81d12bc452e1.pdf",
+        "ossPdfOfdPath": "prod/19700101/db05fd88ac9648f3b55a81d12bc452e1.ofd",
+        "ossPdfOfdSize": 75787
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "福建省保障企业职工民主参与权利规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e063478c1a80a88976b1508486162cd68ece7b0ae7d3422bf61e09c47243647a"
+}

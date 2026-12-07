@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808172b5f24f0172c57610620833",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808172b5f24f0172c57610620833",
+      "ossFile": {
+        "ossWordPath": "prod/20190725/3bf7a446e46743a19e0e6256dbf6a02a.docx",
+        "ossWordOfdPath": "prod/20190725/3bf7a446e46743a19e0e6256dbf6a02a.ofd",
+        "ossWordOfdSize": 148875,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2019-07-25",
+      "sxrq": "2019-07-25",
+      "title": "河北省企业集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c9e521edf6da8eb99b6608c2271ac41ab228bf6374b8d888b298bfc259b41aed"
+}

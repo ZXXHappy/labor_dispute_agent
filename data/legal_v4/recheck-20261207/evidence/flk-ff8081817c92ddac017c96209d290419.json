@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817c92ddac017c96209d290419",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817c92ddac017c96209d290419",
+      "ossFile": {
+        "ossWordPath": "prod/20210728/7164755a4b6341e08a961210c2bdbeeb.docx",
+        "ossWordOfdPath": "prod/20210728/7164755a4b6341e08a961210c2bdbeeb.ofd",
+        "ossWordOfdSize": 145138,
+        "ossPdfPath": "prod/20210728/8724325176c44799acce3efe0f2f56ee.pdf",
+        "ossPdfOfdPath": "prod/20210728/8724325176c44799acce3efe0f2f56ee.ofd",
+        "ossPdfOfdSize": 450632
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817c92ddac017c96209d290419",
+          "title": "甘肃省就业促进条例",
+          "gbrq": "2021-07-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161281009b9506a",
+          "title": "甘肃省就业促进条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7c2e4017c9ca07df50f55",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c9ca0754a0f50",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c9ca070920f4e",
+          "title": "修改情况报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c9ca06df00f4c",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "甘肃省人民代表大会常务委员会",
+      "gbrq": "2021-07-28",
+      "sxrq": "2021-10-01",
+      "title": "甘肃省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "fb77f1e83fe01f0fdc4a6603a4681165dc56de212940c32acc765899aa4edeba"
+}

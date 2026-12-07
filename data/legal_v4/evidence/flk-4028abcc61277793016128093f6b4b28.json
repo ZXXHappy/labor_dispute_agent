@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128093f6b4b28",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128093f6b4b28",
+      "ossFile": {
+        "ossWordPath": "prod/20091128/516b7fd820c841f98f6e2e678cdc0752.docx",
+        "ossWordOfdPath": "prod/20091128/516b7fd820c841f98f6e2e678cdc0752.ofd",
+        "ossWordOfdSize": 131572,
+        "ossPdfPath": "prod/20091128/216c92aac5394316bf82555bde53dc3d.pdf",
+        "ossPdfOfdPath": "prod/20091128/216c92aac5394316bf82555bde53dc3d.ofd",
+        "ossPdfOfdSize": 11187894
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2009-11-28",
+      "sxrq": null,
+      "title": "河北省实施《中华人民共和国就业促进法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "5a3d58415f3484a47d73e3af426441c131283e03fb7815a61ea90d7561281bac"
+}

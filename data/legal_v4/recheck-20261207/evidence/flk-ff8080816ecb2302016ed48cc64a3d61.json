@@ -1,0 +1,52 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816ecb2302016ed48cc64a3d61",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8080816ecb2302016ed48cc64a3d61",
+      "ossFile": {
+        "ossWordPath": "prod/20180628/ffa43b99c2d04b16ba9ba9b1b10cf3b1.doc",
+        "ossWordOfdPath": "prod/20180628/ffa43b99c2d04b16ba9ba9b1b10cf3b1.ofd",
+        "ossWordOfdSize": 144198,
+        "ossPdfPath": "prod/20180628/7acf87f2f4e149fd86e04f4ff9c13af8.pdf",
+        "ossPdfOfdPath": "prod/20180628/7acf87f2f4e149fd86e04f4ff9c13af8.ofd",
+        "ossPdfOfdSize": 2698646
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8080816ecb2302016ed48cc64a3d61",
+          "title": "黑龙江省劳动力市场管理条例",
+          "gbrq": "2018-06-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816eb1afb8016ec07ff15e0034",
+          "title": "黑龙江省劳动力市场管理条例",
+          "gbrq": "2018-04-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161284046037fc6",
+          "title": "黑龙江省劳动力市场管理条例",
+          "gbrq": "2016-06-17",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黑龙江省人民代表大会常务委员会",
+      "gbrq": "2018-06-28",
+      "sxrq": "2018-06-28",
+      "title": "黑龙江省劳动力市场管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9203a5d182e811de3cc33010e5de2b1466db42baf5ad7e5a99e727afeb945b34"
+}

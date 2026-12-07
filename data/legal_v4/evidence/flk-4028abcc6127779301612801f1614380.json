@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612801f1614380",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612801f1614380",
+      "ossFile": {
+        "ossWordPath": "prod/20090813/ba46fccfbf0043838940a0b328e10592.doc",
+        "ossWordOfdPath": "prod/20090813/ba46fccfbf0043838940a0b328e10592.ofd",
+        "ossWordOfdSize": 131073,
+        "ossPdfPath": "prod/20090813/80a75c74e3dc4052b9b4a95a2c72e191.pdf",
+        "ossPdfOfdPath": "prod/20090813/80a75c74e3dc4052b9b4a95a2c72e191.ofd",
+        "ossPdfOfdSize": 8061550
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "西藏自治区人民代表大会常务委员会",
+      "gbrq": "2009-08-13",
+      "sxrq": null,
+      "title": "西藏自治区职工代表大会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "af148a186e21dbd494519409d04c96ef6a9de4d4babd4cead9f979f6fc38117a"
+}

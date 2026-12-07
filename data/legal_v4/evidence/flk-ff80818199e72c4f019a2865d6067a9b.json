@@ -1,0 +1,101 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818199e72c4f019a2865d6067a9b",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818199e72c4f019a2865d6067a9b",
+      "ossFile": {
+        "ossWordPath": "prod/20251011/4aa3a419f43f404fb57700a7845cf23f.docx",
+        "ossWordOfdPath": "prod/20251011/4aa3a419f43f404fb57700a7845cf23f.ofd",
+        "ossWordOfdSize": 133752,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818199e72c4f019a2865d6067a9b",
+          "title": "呼和浩特市实施《中华人民共和国工会法》办法",
+          "gbrq": "2025-10-11",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817ca77b71017cbaa565ce1e7d",
+          "title": "呼和浩特市实施《中华人民共和国工会法》办法",
+          "gbrq": "2021-08-24",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161288695e93e27",
+          "title": "呼和浩特市实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-12-03",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081819a77678a019a80d6be821057",
+          "title": "呼和浩特市第十六届人民代表大会常务委员会公告第三十八号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a77678a019a80d620b71031",
+          "title": "呼和浩特市人民代表大会常务委员会关于修改《呼和浩特市实施〈中华人民共和国工会法〉办法》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a77678a019a80d66ffe103e",
+          "title": "内蒙古自治区人民代表大会常务委员会关于批准《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市实施《中华人民共和国工会法》办法〉的决定》的决议",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a77678a019a80d69734104a",
+          "title": "关于《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市实施《中华人民共和国工会法》办法〉的决定》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a77678a019a80d683301044",
+          "title": "呼和浩特市人民代表大会法制委员会关于《呼和浩特市实施〈中华人民共和国工会法〉办法（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a77678a019a80d6d18d105d",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《呼和浩特市人民代表大会常务委员会关于修改〈呼和浩特市实施《中华人民共和国工会法》办法〉的决定》审查情况的报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "呼和浩特市人民代表大会常务委员会",
+      "gbrq": "2025-10-11",
+      "sxrq": "2025-10-11",
+      "title": "呼和浩特市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "daab89aadc4aad8719dedfa13ae6f831d8d04b288a427e75f9eaa3b3aa62172a"
+}

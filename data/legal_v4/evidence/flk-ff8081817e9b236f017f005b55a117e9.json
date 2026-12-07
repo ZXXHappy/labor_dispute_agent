@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817e9b236f017f005b55a117e9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817e9b236f017f005b55a117e9",
+      "ossFile": {
+        "ossWordPath": "prod/20220123/46517529d22c477cad00a4a53a84afc5.doc",
+        "ossWordOfdPath": "prod/20220123/46517529d22c477cad00a4a53a84afc5.ofd",
+        "ossWordOfdSize": 228805,
+        "ossPdfPath": "prod/20220123/e2b9069b3b2a42aeb771042b0dc40bac.PDF",
+        "ossPdfOfdPath": "prod/20220123/e2b9069b3b2a42aeb771042b0dc40bac.ofd",
+        "ossPdfOfdSize": 11012424
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081817f25e032017f2e95b43c0453",
+          "title": "江苏省就业促进条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072c99017f2e95d1362073",
+          "title": "江苏省就业促进条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f25e032017f2e95db1d0461",
+          "title": "江苏省就业促进条例修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f25e032017f2e95c27a045a",
+          "title": "江苏省就业促进条例审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会",
+      "gbrq": "2022-01-23",
+      "sxrq": "2022-05-01",
+      "title": "江苏省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "18940d61777f7861ec38958bdee21ec0f86803bf835991b62aa845c290e05d41"
+}

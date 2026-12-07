@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612802378e43ce",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612802378e43ce",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/1e9a7fdf345f4cdfacb572b726a248aa.docx",
+        "ossWordOfdPath": "prod/19700101/1e9a7fdf345f4cdfacb572b726a248aa.ofd",
+        "ossWordOfdSize": 83969,
+        "ossPdfPath": "prod/19700101/c7d62109faaf48f79e00abab763b8f48.pdf",
+        "ossPdfOfdPath": "prod/19700101/c7d62109faaf48f79e00abab763b8f48.ofd",
+        "ossPdfOfdSize": 154790
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福州市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "福州市私营企业工会若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c8dea97a697e266349337e03bd59adf1409ad8d2d6206e50dcc6e3a53664eb71"
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5ba64fa820601656aecbb620808",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5ba64fa820601656aecbb620808",
+      "ossFile": {
+        "ossWordPath": "prod/20180726/82f07863edae41d58fedd7c66d82adbd.doc",
+        "ossWordOfdPath": "prod/20180726/82f07863edae41d58fedd7c66d82adbd.ofd",
+        "ossWordOfdSize": 118659,
+        "ossPdfPath": "prod/20180726/5da54373d613434b979ea3af0c3b5f32.pdf",
+        "ossPdfOfdPath": "prod/20180726/5da54373d613434b979ea3af0c3b5f32.ofd",
+        "ossPdfOfdSize": 779355
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "2c90e5ba64fa820601656aecbb620808",
+          "title": "四川省劳动和社会保障监察条例",
+          "gbrq": "2018-07-26",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612823f043661a",
+          "title": "四川省劳动和社会保障监察条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "四川省人民代表大会常务委员会",
+      "gbrq": "2018-07-26",
+      "sxrq": "2018-07-26",
+      "title": "四川省劳动和社会保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c1c205ae9740d1775dd3947c617037c7c6d30ae56119e4b77fcbbdd2a0f246d8"
+}

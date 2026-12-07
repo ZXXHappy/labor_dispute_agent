@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818d736ac1018dc41bd557678f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818d736ac1018dc41bd557678f",
+      "ossFile": {
+        "ossWordPath": "prod/20240112/b2ce7137eaae41b29a6501f47029b133.docx",
+        "ossWordOfdPath": "prod/20240112/b2ce7137eaae41b29a6501f47029b133.ofd",
+        "ossWordOfdSize": 150171,
+        "ossPdfPath": "prod/20240112/a87e4be437d942b6bdc70d0a91946060.PDF",
+        "ossPdfOfdPath": "prod/20240112/a87e4be437d942b6bdc70d0a91946060.ofd",
+        "ossPdfOfdSize": 5418108
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818d736ac1018dc41bd557678f",
+          "title": "江苏省职业病防治条例",
+          "gbrq": "2024-01-12",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161283878de77f2",
+          "title": "江苏省职业病防治条例",
+          "gbrq": "2002-06-24",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a4464018e5619dece224e",
+          "title": "江苏省职业病防治条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018e561a1bb62297",
+          "title": "江苏省职业病防治条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018e5619f32d2290",
+          "title": "江苏省职业病防治条例审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018e561a06af21ea",
+          "title": "江苏省职业病防治条例审议意见报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2024-01-12",
+      "sxrq": "2024-05-01",
+      "title": "江苏省职业病防治条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8f9b8f7474dffa98ae3270c96071a620817912884466373117a3a0c48c0bb8e8"
+}

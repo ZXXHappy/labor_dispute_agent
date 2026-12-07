@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161285c7f741bc0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161285c7f741bc0",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/5b957509d878413f8aa1b5a2514f87a6.docx",
+        "ossWordOfdPath": "prod/19700101/5b957509d878413f8aa1b5a2514f87a6.ofd",
+        "ossWordOfdSize": 112219,
+        "ossPdfPath": "prod/19700101/4af63f13e7fb43e2a93968de3e92cc9a.pdf",
+        "ossPdfOfdPath": "prod/19700101/4af63f13e7fb43e2a93968de3e92cc9a.ofd",
+        "ossPdfOfdSize": 8260145
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "上海市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "上海市职业病防治条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "823d3e51ca9cf38fdfca4bbaac97d0ed8755e44752d05e6bd7b1d43865fd189e"
+}

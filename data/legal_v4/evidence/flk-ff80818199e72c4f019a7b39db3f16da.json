@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818199e72c4f019a7b39db3f16da",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818199e72c4f019a7b39db3f16da",
+      "ossFile": {
+        "ossWordPath": "prod/20251015/ee3d2d10125741f8be336786383bfaaa.docx",
+        "ossWordOfdPath": "prod/20251015/ee3d2d10125741f8be336786383bfaaa.ofd",
+        "ossWordOfdSize": 143454,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818199e72c4f019a7b39db3f16da",
+          "title": "新疆维吾尔自治区职工代表大会条例",
+          "gbrq": "2025-10-15",
+          "highLight": true
+        },
+        {
+          "bbbs": "2c90e5b96c128b4c016d716b25652da1",
+          "title": "新疆维吾尔自治区职工代表大会条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "2c134cfb24bd48b6b71764771f16654c",
+          "title": "新疆维吾尔自治区第十四届人民代表大会常务委员会公告（第69号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "1e50dfaf43d94295ad8bab5f17dd53ff",
+          "title": "新疆维吾尔自治区人民代表大会常务委员会关于修改《新疆维吾尔自治区实施〈中华人民共和国农业技术推广法〉办法》等十五部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "15235691ce6a4870ab794b82342af6d8",
+          "title": "关于《新疆维吾尔自治区实施〈中华人民共和国农业技术推广法〉办法》等十五部地方性法规（修正草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "f17996d5ad33406eb5bc0ccc8a8eb33f",
+          "title": "关于《〈新疆维吾尔自治区实施《中华人民共和国农业技术推广法》办法〉等十五部地方性法规（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "新疆维吾尔自治区人大常务委员会",
+      "gbrq": "2025-10-15",
+      "sxrq": "2025-10-15",
+      "title": "新疆维吾尔自治区职工代表大会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "259dacc22078029329daac58f32640573ee783b1373ef0fcb1c6afc16df27369"
+}

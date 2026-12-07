@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b01941f61ffdc6fde",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b01941f61ffdc6fde",
+      "ossFile": {
+        "ossWordPath": "prod/20241127/845d31367a6941dd9015ce007bc8a081.docx",
+        "ossWordOfdPath": "prod/20241127/845d31367a6941dd9015ce007bc8a081.ofd",
+        "ossWordOfdSize": 122129,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b01941f61ffdc6fde",
+          "title": "吉林省劳动保障监察条例",
+          "gbrq": "2024-11-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612847e98006fa",
+          "title": "吉林省劳动保障监察条例",
+          "gbrq": "2010-11-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "56ce2de650d64af38f5c017d5426b44c",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "07cfcc4809074d139c83b69e81338aff",
+          "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省无线电管理条例》等9部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "935234374daa402ca74c1e8ae29a8260",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "86531c5729da4801ae7836aeeb51e424",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2024-11-27",
+      "sxrq": "2024-11-27",
+      "title": "吉林省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "dcb9346c16e7674b382ee28464bb4f30f9a2015dbe349d73c20b75e5ce188be7"
+}

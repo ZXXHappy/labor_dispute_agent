@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819bdff260019be4a9df5e2275",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819bdff260019be4a9df5e2275",
+      "ossFile": {
+        "ossWordPath": "prod/20251208/ba27164f6bf6467bb6f9c7cf28f288bc.docx",
+        "ossWordOfdPath": "prod/20251208/ba27164f6bf6467bb6f9c7cf28f288bc.ofd",
+        "ossWordOfdSize": 151038,
+        "ossPdfPath": "prod/20251208/49143c38aff14d8fbf210d81f7f388c6.pdf",
+        "ossPdfOfdPath": "prod/20251208/49143c38aff14d8fbf210d81f7f388c6.ofd",
+        "ossPdfOfdSize": 730255
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819bdff260019be4a9df5e2275",
+          "title": "宁波市职业技能培训条例",
+          "gbrq": "2025-12-08",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161280e5ba54ec2",
+          "title": "宁波市职业技能培训条例",
+          "gbrq": "2016-04-20",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "8378e2c75bee44a6a602e5dbfcfc62cb",
+          "title": "宁波市职业技能培训条例（公告）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a22727685ec74b71a1d6e2fcbcf26b87",
+          "title": "宁波市职业技能培训条例（批准决定）",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "2d103787a43a4ac284d8042d485160cc",
+          "title": "宁波市职业技能培训条例（修订说明）",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ef9b65830c25464aa0aa254c159bf433",
+          "title": "关于《杭州市全民健康促进条例》等十二件报批法规审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁波市人民代表大会常务委员会",
+      "gbrq": "2025-12-08",
+      "sxrq": "2026-01-01",
+      "title": "宁波市职业技能培训条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "78e93fa795cd4500dbae4d30892daed6621c898738793060c362b35b387825f8"
+}

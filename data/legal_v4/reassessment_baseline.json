@@ -1,0 +1,6004 @@
+{
+  "catalog_sha256": "1aebd120ae86c4c6c0a1ca407ac40556b1f9eefb49ec53dc397910e7214dd8c8",
+  "statistics": {
+    "upstream_laws": 780,
+    "upstream_candidates": 524,
+    "supplements": 1,
+    "approved_laws": 279,
+    "excluded_laws": 502,
+    "dispositions": {
+      "approved": 279,
+      "excluded": 256,
+      "pending": 246
+    },
+    "regions": {
+      "national": 50,
+      "provincial": 194,
+      "municipal": 35
+    },
+    "exclusion_reasons": {
+      "upstream_historical": 160,
+      "unresolved_related_amendment": 3,
+      "upstream_future": 3,
+      "upstream_repealed": 93,
+      "unconfirmed_effective": 224,
+      "official_effect_unconfirmed": 74,
+      "unconfirmed_promulgated": 124,
+      "unresolved_partial_effect": 4,
+      "attachment_inside_article": 6,
+      "unreviewed_attachment": 9,
+      "article_number_gap": 14,
+      "duplicate_article_number": 2,
+      "unknown_local_scope": 4,
+      "official_identity_mismatch": 2,
+      "official_not_current": 12,
+      "unknown_municipality_scope": 1
+    },
+    "parent_units": 13208,
+    "unit_kinds": {
+      "paragraph": 57,
+      "article": 13151
+    },
+    "chunks": 13211,
+    "parent_characters": 1727874,
+    "parent_lengths": {
+      "count": 13208,
+      "min": 3,
+      "max": 1541,
+      "p50": 110,
+      "p90": 243,
+      "p95": 295,
+      "p99": 416
+    },
+    "original_chunk_lengths": {
+      "count": 13211,
+      "min": 3,
+      "max": 991,
+      "p50": 110,
+      "p90": 244,
+      "p95": 295,
+      "p99": 417
+    },
+    "retrieval_chunk_lengths": {
+      "count": 13211,
+      "min": 31,
+      "max": 1030,
+      "p50": 143,
+      "p90": 276,
+      "p95": 331,
+      "p99": 451
+    },
+    "retrieval_max_utf8_bytes": 2971
+  },
+  "laws": [
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf5a6740055",
+      "version_id": "e8de7af0242aebede784ef83bea1e94dec0cd6dbedf0af8237d04fc93ca3f40e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf5acd40087",
+      "version_id": "e70fedd4bfd3d999580437ef2d6ab21f482fd1f30b4a0c8e3ba2d1d610a1f2f2",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf5dd5c01c7",
+      "version_id": "abf957a8986004fda40608da15356cf94cfd69bd6a55e7198bf025cf523d1af9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf632a90307",
+      "version_id": "4ee1973c8625a736af797c590eeeefcb2d209b8ed5d1affa83aa96883c5864c2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf64f28039d",
+      "version_id": "6bab0c098a4f3cf200743c740be44e5a77bd2b78972df54c208ee0b608d7601a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf6508b03b1",
+      "version_id": "23e53e3103b241f80ac8629e0f4bfa24efcbb81ccc4541bcc11de7e19169d02d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf6e3c00505",
+      "version_id": "526375b24c9cc5c20fa390f082c7639a690ad44c95850bdc9e96f4bb90c09db9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf6f8a3050f",
+      "version_id": "60c78d9115ec1deb0b7c727eb936c2289f635ee5e66eb59884110872e87604a1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf6b19e04f1",
+      "version_id": "b4306ab317068bf3a7df5f6c55a795366215041305f25a137dd29213da03c110",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf713d305b9",
+      "version_id": "5e1eabe443c9328f9d686607d9399e1517dea3f58f2566161dfa703383f2d7d1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf7187305f5",
+      "version_id": "8b4afbbbde3bc0070225903215e8284abe65d450b623b7ec58d0f6b1989b8956",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf746430681",
+      "version_id": "7763901ca98c60ae4657ac168ce1cbe04e93a474f75f189c10444e679afefbf9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+      "version_id": "a3b4da84abbd3fd38ff25f540a9bc2d5f479ac79c3474bf2d552c8f5444b696c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf74ede06c7",
+      "version_id": "3adf41756a6ba273432d419e77453ff0a3fd447cf915c1ed7e743d8c084d77f6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf76e990735",
+      "version_id": "473d36c866b874fbda68591e8b1ccb51257872582f47293b69de70f29c6d12bd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf7b34f07df",
+      "version_id": "432b846017017b9c700cbd86a5f6032a5188b414b82b0c2a1a2221baa3caa7c8",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf7a4d807c1",
+      "version_id": "db05cb49f150de7e2718fb1cdf000d6fdcb088bcf6792be360d0192762a7ec83",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf8017a08b1",
+      "version_id": "c994ea0189999ec3cb45fc373a5663312c6b6068bcb979fd5442c3c19cb4ada9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf8313d098d",
+      "version_id": "b1c047b97ff28e6801175da90ed8067171c52d7f8317ddc994ab39ed282791e0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c909fdd678bf17901678bf88c0e0aff",
+      "version_id": "e0f53e8d00b7d985e1e741fb300d5c43562090ae68d3c11f86e503b8d53beb68",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f1d16e370133e",
+      "version_id": "99cd8daee7fd6c72f0f8af8d0107a07cc5f6b4da3b442c3e18a6e22c0f4b68cb",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f1d134c88132b",
+      "version_id": "298ffa0f2505be72b6c9d75791ac2ecf39ca69732d487a6209d074d95abe2322",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f20f16ee11737",
+      "version_id": "1a341455e903f3cb7439a224457c6293ecb660ac252a2cb1e3e49c5f45733d2b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f210989b9179a",
+      "version_id": "4ba8c714eb172995535ccfd7282e7585ae142dc92fc3199d644630ebaedb071e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f20f4bf851746",
+      "version_id": "40c70ae59d24e66743354333384cccbcff8244a1650c210fd9c31923999cfe52",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f212ea20a17f8",
+      "version_id": "da7ddad678e882f0a0ebfdbf22bb898213b5e8d02f0a246cf066fbaff79901f0",
+      "status": "pending",
+      "reasons": [
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f135f46016f21740ae61b10",
+      "version_id": "a51c00b8b3391be68cb960407ace711546cf3b81892cc89d71ec8556407c82fc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd401753fb9c458127b",
+      "version_id": "aa74d234cd6ef4d59ba5a9ee5dd83f566ecd11b343b7e7d4ebe6aab512a2d52a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd40175d58c08410310",
+      "version_id": "565e383c5e19a242b99207fa00fe9a206675d95dc01c107c7bc335ad0ea0f9ba",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817a66b816017a7956b7db0ad4",
+      "version_id": "56e3954028334f53098389559135292fc869390c8f25c5d7526f0fee1d03803b",
+      "status": "pending",
+      "reasons": [
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817ba965c4017bb8921d13077a",
+      "version_id": "2e767f82e4ebe5e94bdb0401e6345f30b090ab8889a890ddb93a12b39859493a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817f072a2e017f0ae1a7f600f0",
+      "version_id": "753671e3e99a6f6a7f7c1b284fde1ede870a6b328f4de384f87093f80ed82630",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181802d2853018044c7370108c6",
+      "version_id": "996baa346b7f0154e671a5a48dcc055a470facde20abe853e4b86edb5a9acc73",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181841257210184281512de0eec",
+      "version_id": "48682318d9cacd159c285d5a836f8228d50528c224479bb170a16cf727df56be",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818f197cf001905e567af635a0",
+      "version_id": "13a2e329f3af00c1d3c54efbdc26da3b170c930733b46b9dadb2b3853db47da7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2933e1a00644487bbd43d0960cb01931",
+      "version_id": "571299a2356cb78ce24fb3d3e97ee50c93fd3540ae7a18804cde8acdccea86c5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-5d298a33dc474da595bf956cec680163",
+      "version_id": "255ad04c583f6798cb49dbcd7da5aeaa9ea55b4c1f5364b6fcbecc20d6d1fb5a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_future"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081777d0c940177cdb0394c4fac",
+      "version_id": "b43d5a69c6f393b8869cef69859dc66f1e1f1e7dde97bda37d0cc8fe9e72328b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e9784016f41f740360220",
+      "version_id": "1c83ff72b7e4df5acce970e17a14edde9c828d03e989990930495d108ba0b0ee",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "gov-1978-anzhi",
+      "version_id": "91e071c0793fb4d0691da91c24350ef0961a931cc00f5d71c592d8db05fb4be6",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "upstream_id": "gov-1978-tuixiu",
+      "version_id": "8339a96bdf7c87d11601f5116e5bd0dbc7a0830d189ad40c351d4111eef7e001",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "upstream_id": "gov-1981-tanqin",
+      "version_id": "1c7ed4289cc37b99352a00d7ef28b8a3d387d9b49147f5ae10dfc063f1984b1b",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40ef434b0c3e",
+      "version_id": "214dd4978ee82d767bd73fa2d7be519f7e8c5eaeb7f7a23f727f427ab9889899",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f411a44f7173d",
+      "version_id": "cff3725e412d3dcb56b8aa28f35ac8c53119caab11a403c9326cc3a3cf09fce8",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4153bc772240",
+      "version_id": "6b8b8c656540d7b1bbf59306fb88413dd1969aac7f51eea3e0456a5f3ebad2ba",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e9784016f4201bf5d028c",
+      "version_id": "579f03450c2bdd901f392b5acf5541ccee85949056a48882fed5d6a859ca2e4c",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e9784016f424fe00c04e5",
+      "version_id": "365804fccef05ae5c418aa507a75ce13ebf546408d224ef4d698fa501c40cb8e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40fd4631102f",
+      "version_id": "03e84510a52319819b7d29b9f06bccae087fbeb2feb10b9acf37ea44bfb3ee1b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f41260ca619e7",
+      "version_id": "bcea679eba8452f6ca8178817ad49141eab7ccc604d84af7c19630a44a232679",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e9784016f423752750349",
+      "version_id": "96f1e1267b744237a8501cf34393b7555300b80ecdf831ce5647fc69c63707ce",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40f8971f0ef3",
+      "version_id": "fb8f733d99d27f009fbd28b49f376b5f64fca9b7c61f45b890771317311ba639",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4120931218db",
+      "version_id": "378c5a5c64b8395756b5eb044d1120e27758aaa28371f203cc0343c6da5328b4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e9784016f42453ffa043a",
+      "version_id": "51992b4a2ab556769f7eda2cc610a38c28f47312ddc9d220970840f56eb56bc2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40a1b7230583",
+      "version_id": "b7b402f92eaabfba7012d23a6f0c3177feb1de69940d541e5e8bc0f579d87f1d",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40ea51880ae9",
+      "version_id": "a543a273a551811d2154f86b63759c9fc9a3fee00eb155047810dc6530852027",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f41114fec14e9",
+      "version_id": "98cdd880cddeff403be4d2fe20181639bf621e26d4cd5159a5ebc7ea6b2a9756",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e98bd016f41eb2b4a01cc",
+      "version_id": "c7262e40243ff1da1e357b1c9f93b1bb26a2f60a5d2365def70a7cc8e38ca446",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e98bd016f41f5b268023f",
+      "version_id": "18dc5a16a0008f15f049eb0ebfd88a312055479281bff5d6387d37b5fefa9912",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3e98bd016f420b9b460371",
+      "version_id": "dafef0c54da395c8d37a98dbcc67c60c87a1835c819ea98a2bc685e22735858d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+      "version_id": "5d1796af7a5d45ce3150df59b2dc7bba0cbdb0205fbecbb4b768a440cdf61617",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40d306b705f3",
+      "version_id": "eb2a4a351ddeae53ca8949ae6a89046c70f70a168fe3714e70ef37ece7801052",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40d5bc0f0659",
+      "version_id": "b285fbc77ec41706a8a14c8c5ec5d8c538decd7f2506f7d3e053dbb3064d9477",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f410f1ed51451",
+      "version_id": "f067013d4911cc5a063327c6a4d760cf11800452f7bb8e1e3c345507954d3d4c",
+      "status": "pending",
+      "reasons": [
+        "attachment_inside_article",
+        "unconfirmed_effective",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4129dbe61a9b",
+      "version_id": "2af4cd709705a4f39d6a5bcf867605f80418b4270eb27c40f1c1b595ba81868f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f411bba911795",
+      "version_id": "6fb83531ea667ca45b279b4d5ca8177a000d4310a9a791c13028499722b0b348",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4087cdcc03d9",
+      "version_id": "23dc89f746d98908bff47f91cefefac390f796167fb4c21b17c2329fb1c1d58a",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4125dd7719de",
+      "version_id": "29774456e29682d41668793eed95521f1cb327cc0e33d364381ccbaf4dfef230",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40ee9ee50c0f",
+      "version_id": "542dd6979a6c6e028ab7b49791ed7114bb0ac4b5e24bcdafe76461e0ee64bb69",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f412e35e31b74",
+      "version_id": "015df62437c7b6f44650b48f152de22d08d9397266b9fb1d673c62e2ae0d31d7",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f414082e71ee1",
+      "version_id": "5f35114a0938138ca02bdae4781823d47bbc9432b1752b445d4fc10a542cd104",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f4143a1591f56",
+      "version_id": "b87f40f723a08bd054ed0a61f061fce2656ff089e7302b26ab8bb050d8f23c44",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40fc7b680ff2",
+      "version_id": "76f8b521f398659c8f9e033241061b6c14d1ad32243366b486c51092b6e854d5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f3cbb3c016f40f97d360f29",
+      "version_id": "78a88bc2da24c510c2237484df079abb6137868eaa6c16ff1b887948d4fd3a23",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081774c7a3d01776c41674315b2",
+      "version_id": "b9ec45d6ce8e2da94e5ea2ddb028fd0f7cea671f17aa7d3b1363b4b4dbca7fa6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081777d07c50177be8941b04084",
+      "version_id": "f58d61fa21d0bfa85ad3a94d5eee396c1cc2dabffd1c2ece734921691f3ae315",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818a1cb709018a6dbc91b6301d",
+      "version_id": "55992a7809c06d5d962f50708aed82f1769085b028176ec72ec932759d835a8a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818d736ac1018dcfa3fda42e0d",
+      "version_id": "31f9f95ca895980dc66c892970c4a854d2c73542e9e901316d888d730f61a879",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819c230ff2019c2d0fcc20642c",
+      "version_id": "552cbba1de22c31b443c2f3ec27a984b1f32737fc84a994c95bdc02619e0df99",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819f12cdb7019f20e2bce8514c",
+      "version_id": "47f0a6b76e55d23d5e42a33f35c379d7ffedda157b99ca194138ea095d84fbfc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54a6401a01df735565134",
+      "version_id": "ba426c79213f2b9f92733d72af6d3c916d4f5e0ba5df7eea98fe9ddf59bbda27",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e46000e279016001a56615086f",
+      "version_id": "e5d4329bc0ed15e04411c0c74edf507fe5ef7687ec3f8f077f0621639964ab22",
+      "status": "pending",
+      "reasons": [
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffc12ce2404b5",
+      "version_id": "303a6760026eca45073c20347b57afbc7b19576c72f1184a4ba32095eda2bf22",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffff9500160009008fd08cd",
+      "version_id": "c5d30ee0acdcce8f7f1107be617fe1b7fe88af1b571bfa9e130a77b9c636cae1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffff9500160007c95e0078b",
+      "version_id": "a55cabb0308b73445b472b7ae88a91195b7bf377f8881e85c76d7250694676f7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffca091ce10f9",
+      "version_id": "f4c1dabf2c42352ed9d5fce7925bfc187fab7ee0fe4f14bb7aa22a71f61749da",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffc450153086b",
+      "version_id": "f8b3e6821348da447e46941a42f6a381d5ed7ded03f381fadabec228a8b632a0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffb5c4c015ffb6aa3850159",
+      "version_id": "94ca454f41f6de54ef16c9a93543b2fdac7d91ad98c8eff7a7dbb2f660c2f9c0",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffff95001600072f47d0686",
+      "version_id": "7bce5a9853006b8c143ec1250fb5362e182aed1554e365e5afdc9f5be9e3c914",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e46000e2790160013834320071",
+      "version_id": "aac4e85b82a9700c547a64c820788131db965e1569cd5dcabc9d65920a72e7dc",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffca7c50e11a0",
+      "version_id": "b72c37de5d73ac07eb24b7e05d5c36d24292c0076f647518040bbb7e4480bf16",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffca575fb1177",
+      "version_id": "ce74d6e03d1782dab32e8ff454a07006eab98a6cf97e6d1199afd9417eb7d1ed",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffc9927c51085",
+      "version_id": "7c489fef5d151924d953055d888d43d5022ef259f17d92afde79d5db47857b75",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffbbe41015ffca32c48113d",
+      "version_id": "684d9212e6ef491011afd4d8f0e420c27a9a40d653113e4e01d98c62f8df5984",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-402881e45ffff95001600055c01c0494",
+      "version_id": "90a2eb956314af7f3242ae72f691cf0bc13ae733f646ae7fc99f84dd39055f67",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffb0c10015ffb372f4c014f",
+      "version_id": "4d1c6fbdfb3ea9d2727539a54826fa5ca1d88cc536f124525c930c11e6e34420",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-402881e45ffb5c4c015ffb805bcf034c",
+      "version_id": "39c52ac058a4984f6a1355304a47f29f0c171fe71884095af2ef0ccf7ea1c476",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181799df4000179b0a7f8d31899",
+      "version_id": "92754d30e57f4252a43de56fc368895a261969c291c4a3364b62ccc5f960864a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808177e75f88017800739d621b12",
+      "version_id": "b7f3156ae2ad72c38585b699f989bd38233af8001f724148e2e69360f898b77d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818198a7eafa0199329bcc11687f",
+      "version_id": "72dea46eb1ebf8f7ee4edab61b19d4aacb0229097ba095b13f43c9e60d21b4e4",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "mohrss-431605",
+      "version_id": "bb65d30690f00a2e7abbf0c986f16b231a19d481f14e34380cb5ec01876d151e",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-xj-1990-2",
+      "version_id": "dd5b103091acae4f3817a679e9e4c4daa0f1581f1387b6239422b6b802a9cc8b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431518",
+      "version_id": "4f846e4f6a84982b479de9daf6b75aa98d9e492e5cdb974f5367e15ff8d453ff",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431515",
+      "version_id": "0f301b2c75cb45aa230cda670b658c5ea04bc30ddef83e01f8debe22d01fe963",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "duplicate_article_number",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431549",
+      "version_id": "7f7f425d3c2702106fb845e922482091ee9884f4d9b6da5af7cbb1909d25acb7",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431551",
+      "version_id": "1387b9fa7770aca3467ae311efeda69f3c275b4a0a59d1954b5c6d601f6c6118",
+      "status": "pending",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431555",
+      "version_id": "0bf43c63ea982b031a010101d6615b7a6fcbd770e7469a51741f5f9d78f47a89",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431554",
+      "version_id": "f27412b6aacdfedc30f5c6fcb7f3bd469bb935f48e65126c8148ea67a7bdd7f2",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431556",
+      "version_id": "67280b983508692991e7d760a6df554f668e133d3f018e7546a793f57ece1ee9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "mohrss-sd-481",
+      "version_id": "273d6b59e1a46ed863ba77dcb8d94dc1538b0db137141f0f44aab2263c90a644",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431557",
+      "version_id": "a7e369d68d77564e82e65f333e9a31c40712c4edc2fd9ef394b3afe6f06fd753",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "mohrss-431560",
+      "version_id": "31002ed347b9334ce60c749ed9d50ae70fe545f948a77da004cc5268b55a9f6d",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431561",
+      "version_id": "0607ce692ff21805c0dd6d3c4e2b18020c758235489f95563b7b5e64364a9809",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "mohrss-431564",
+      "version_id": "a208e388ec2c0b1dae2a9c69e06cc6b9bc68a90839ed96886ce2b82ded816f46",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431565",
+      "version_id": "7c517e1e91f331592f11e7660740ce1e031e980424153980d5a78dec60e68d55",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431568",
+      "version_id": "78bc22635a4813ff3b353dac3f1ff32cd2d962a4bc0f4c99f551bdcdbcdf6cb7",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431569",
+      "version_id": "3ea658fc534a404d23cf1128fece0895a43e7048fedff2beac7e3408ed210ad0",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431655",
+      "version_id": "df628f33380a3d29cf1208b3b65157008a8d3ed3d0f1f1174b75e52b81d8e112",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431572",
+      "version_id": "4c402723c0491eaab58b5a78c186968c9756833ad1c5e6eebbd23ff75ff8958e",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431573",
+      "version_id": "fb3229b0afbb41e602c94ad1ac7322838ca41ac2bc3ee9051c1748c8608c72f2",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431574",
+      "version_id": "153ea3c980d41976360b3d0db195a75ece56aa72c35b3599adafb2c54f48031b",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431575",
+      "version_id": "5ea8f6f9c2e860df97f79dac9b01a2ccc4fc6c9393a43b54b2b4c15b211f75bd",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431576",
+      "version_id": "0943ee35fc636536bc40d3dadbf16bfbd1459c0ee9d8057b00bd8d51d867460b",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-520462",
+      "version_id": "4d5f15156b432f93dce342887d149518abc450ac563e869677f5d7172d4220b2",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "attachment_inside_article",
+        "duplicate_article_number",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431577",
+      "version_id": "ffcd383621c35937345a6c99ff93fd8e5f56944db7c23f731629e6a11171d81e",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431805",
+      "version_id": "bb63333c5010980709d6b53d260b7d159fcc7887a018e5b5e8f5b300c28392ff",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431803",
+      "version_id": "76c3d9d1c6b1e5b14d7561a0db7ec1113649c945fd49c73b9c367ca734e31345",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431584",
+      "version_id": "bbc760ad407cad844def8ffad70e92481653ce52262d3ac1d84d131a155a4405",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431806",
+      "version_id": "3099171a7b8fbc1bea1619c6a2591f3dae2ffb0f83dfab927e89f2cbdeb7f6c6",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431585",
+      "version_id": "e2a88c6a5b6e1e7b3a4419e8094b14537027512c3258fc4f24dc792030ea2356",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431587",
+      "version_id": "7381ee871bb75f086a2e525897667e3268a09df47ef2632a10259bd5511c7435",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "mohrss-431588",
+      "version_id": "28471cea80d645724cf848dd75c0157a86cc66bedfa9e9f7779eba97acd6adb9",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431646",
+      "version_id": "87d65ba3f91ff6890f10021d90d8c5efb00d4ba0b78e4e03787248e7e30b19b6",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431590",
+      "version_id": "b8e6bfac6eb52d2bb422c37f5b4cf0a4bc980a40983d8fa4b3225167837a85c2",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431591",
+      "version_id": "f3cbe2534ad3595942d4f4a2524bafce334911fbb9c3195534bdac6e5b1e2261",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431651",
+      "version_id": "8fc3da1365a1a801329c9f9f2ba8a8631930a975ac1eddd84e7b96a3f02e46a6",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431757",
+      "version_id": "f385c69456c6e4104d933c4f1fa08c0b89179135ccf4343e006cb3244dd78e96",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431593",
+      "version_id": "f9b8f2a37438c1708c9fa826189a748189065ee89903b04bc8b363e77582e397",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431594",
+      "version_id": "fc5c0d185697183c099cc15ce198ee64bcaa800a05800e373b23730bec8d48ad",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431596",
+      "version_id": "6264321525ae32333e7684237ce364a6de4eca42f77d2bcdab7b1b6344c7a4da",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431597",
+      "version_id": "a032d39b874cc77e1d5199a80e2e226acbb6d93e47b3d8b8b5c7018effb7390b",
+      "status": "pending",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431606",
+      "version_id": "745c4cc560a2be259802a3a542215321038940e246cfb4e6dbe7089ab586acb5",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431608",
+      "version_id": "7a09ece2fc3e2f6e7d98b6272c96b155cc931369d860cd993a612dce4470446f",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431607",
+      "version_id": "453a5cb56ce5cb338128aa874e785f1a1ef5ce76dcc431cc95dcb7e566834ac2",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431643",
+      "version_id": "64bdb867111ab92b7bc4c1dfe585f86090e2b74c7cd17ed5bd1aa545d0a03497",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431614",
+      "version_id": "3c378851a911fc233596ddb6cee25f4dac50dd7eae624400f85956080688603c",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431609",
+      "version_id": "ea9f73fcba1955cd3f320c34b210156960325f832e3cfa5222c64cabaec32df3",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431766",
+      "version_id": "55c28b08131118dcea6b884662a6d89623e20c7a525aa7a6c8dce0fb9694c696",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431615",
+      "version_id": "0f7f4883e73a782dd24a32c00e254f4f39c733746e67822803e635d5bcc65352",
+      "status": "pending",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431626",
+      "version_id": "e98503032a226388b95ff1aa777ea768a17a444040d1ea22340610caaef05b0a",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431634",
+      "version_id": "4c6758e7b91ea13303713f6d79c7ded6d9fd156725d5ca9f92520c9b1dff4453",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-gov-2603507",
+      "version_id": "7a1d909a67dc3ca93512f01460ad89b1d5d0f0644f6f699fcf7a5dad1152548b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431639",
+      "version_id": "3d81c17fa5071a9d54274b3f931a7b10cf9c3e44f011b538214cb3f2959ee27f",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-gov-5711336",
+      "version_id": "f06e14aaaa466592732dd9e6d8b796ddaba6b60f1e8091a02851b7a07f7b6c70",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431647",
+      "version_id": "fb4db2840dcaa29545b90cd144da8e47766bbaefb587491fa278baaae8fbe5d5",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431765",
+      "version_id": "53f8de97272d5075bcb372309b084a8677372fc19cd043df95a9e1c2b8f23ab5",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431652",
+      "version_id": "6f236e789fb6d5f2ee7843043fd442ae779b3b1cc600da1c0ecbc6b7f3ab65f4",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431653",
+      "version_id": "68e3d2394ef70a610b23dba65f250c4f91ce7b9163fbedbcf2c21470635fbe4c",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431661",
+      "version_id": "7cbfd3d4a000e06ea458bc9b114aadf5618c6b1ed4e89da398bd33339042ad46",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431665",
+      "version_id": "e882e96efda84be3727442dc0fa1f294c858bb90349976badca66e5f3a5ec108",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431750",
+      "version_id": "920a34e0a7e6d57f16f99901cab7934d9589a89d4856dad6c74cd591a153f284",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431752",
+      "version_id": "01cc10a476c06660b1c35ea5b3cbce16214a1098e57af25b57ff9805bee1dc13",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431768",
+      "version_id": "bcdc5a3be841fc697204c2a1899901b3095fdb77191fffebd0a1fd0c22bc48f3",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431769",
+      "version_id": "913bb476d5ebf92f0f2eb16968e5353feece3615dc8397d5c1a4ad1dc5b70426",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431807",
+      "version_id": "7e33cdf83722d68aa4115fb3cb5c17620111ca48433fbe7649d8324fb9333605",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-431810",
+      "version_id": "a87de968de5b7af6a43b7001c3d7b54a2b64e47855a5ee40238affa9b596bb4a",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-436454",
+      "version_id": "2dad2d809f2a3679655027fa541718e47aaeade70c32d5bd9b98f9066252c5d3",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-494177",
+      "version_id": "56d7225e9fc37ca1faf892871b8e1644780510e71d57e153addb7385faa85429",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-502242",
+      "version_id": "dd65669f64a3331f0429e5441e5144d6afca0e1f59d159a5ac200013fec6d7f7",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-542492",
+      "version_id": "57280dd06a319d2cd440e1714424cb3aa9db67fcb65ae41483902f956e7a9fcb",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-576849",
+      "version_id": "dfdb1bf716d81cb53e439158985c166b073801b57323a3cbd2c31c8346784664",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ddc4c21c8c",
+      "version_id": "85708195746061d14bf834bda33e505b42f77b941212e64afadcd5907d9522eb",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f48ae434a7",
+      "version_id": "3a0361b4214d466f1d17a4837b075ce8c00fe3c4e6c499097670a7ddfd327b96",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280744724912",
+      "version_id": "977c2466763587437bcf2a3e1d50af80d9862435c0dd93e8f3c2c069b0759aee",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612862db3821e6",
+      "version_id": "33c52f1ed27e05f1e72df32348ce47886d69497455d269e7b1b76683177f3dcc",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d48c8d1399",
+      "version_id": "397bef6f6e02f37df08f3989d106fa7c58fc0267fda5e0a90b546dbb3e8cfb12",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e56ce32479",
+      "version_id": "f2aaa321ffde8c2e8db054664e0f5e39723644625ad742b62548cb6a61b5bdf8",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f26a4b323c",
+      "version_id": "33aa246c68d877bd70489dff2febc7841f1f6ebb8302e38fc7f0916793ed6c05",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c7f6b908d4",
+      "version_id": "5ca73fffe7cae33d5d4befe6eb13fcd1a9fd8165cc85ef703ff89aa5c055381d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128121f8f52ac",
+      "version_id": "00378eec9bac96e423f1a7a2c3ac70f04704e79dc5a53566d57198c430313f2b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612804298045c5",
+      "version_id": "9cf3dbd010d689e8a813059a3314587e76495474e3fa1e7590338750b9a884d7",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c7054207db",
+      "version_id": "cd0bc656ea6010cf146def358957a09b2a3099ceea0cfa5fd1ea97b87281006c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fd14943e18",
+      "version_id": "7d8857a576a641fb6e2a6eb9090e56ad04c62ff71082d510bf167139003975b9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284855ca0764",
+      "version_id": "8b066c4bb041b07b1dfbf80e0f422b4a89e9beb831db4e6c60346359e567fde2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ed231c2ce3",
+      "version_id": "d1630248b05c4ae0b9022e51131c0d6383dbc37fc206eb8e4825195e3729b899",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96c128b4c016d5c4f4a0d299d",
+      "version_id": "d698945111489f5496d1823affe23a11b5ffa7ed0c5c77d43f7fe1272671d745",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288cf7e2435d",
+      "version_id": "b07aa9130cb0e3f39881fffb4eed3400156211839e656931ae00ea41c09cc3aa",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612818bb01597a",
+      "version_id": "462233f194c5b2c17ecf59f434c0f8f44cf873b7ca5587c73528813e27963563",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d0b8dc106b",
+      "version_id": "055332f163ca03fa624d841eac50a360666878444c6013bca0ef048bc1e36475",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284b29b70a00",
+      "version_id": "da860f5b1eb957a756b98082d1facd9408142528a182efd6466e0e2d26aa8387",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287f07693952",
+      "version_id": "923241fd160d50b479570192551ac97da60e23df6ef482b9ce448dd7b45dbf5c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286280f8218d",
+      "version_id": "74cebae1eb926a956c370c826a084141df60d34e29aa24cdc55769a65eab65e4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612865470d2429",
+      "version_id": "59f8b090270911d5c046caeb962ad3fdff91d502e4faaa9fa281f75cfc0b09e9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128477f8e0696",
+      "version_id": "4527ef1173bf016c7d3c6a12153ddbe9fc628c1e58518d6c39a674daa600b7df",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d86a0e1763",
+      "version_id": "a9ab513a03cab25b488b72e793e32f200041f19ec795a3092c7e324a22d4699b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127db0bc819eb",
+      "version_id": "e89ae7143fe4722c9702e0bb878efa191bd4a1777508990520a3a91caa420c44",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128150b7455b8",
+      "version_id": "5d5c64fe37916512598d13166a2b67cf7f3a66d4ffb26354041810f6376a6c89",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dc5d9c1b26",
+      "version_id": "7af06630a7f9bbec0203d015f3982712101aeccee5b138a0ea7f987aef444ec4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e876de27b7",
+      "version_id": "fa83416220b45c7fc6ead9b024ee95ac99346c4d156675d0b06428699b88dbe7",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281594985656",
+      "version_id": "c5cede57925f727424a42025eef84473dee4ce3d93e4e49a12a81ba2ec9fc91b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dbc5581a95",
+      "version_id": "38fec23ba5c4b79539bde2fc19cb8277f86e905133f53effe54fe26a681c9e40",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612823b5c565d9",
+      "version_id": "fcb746adc45b4f9befb3b3f8a83b73ba1b0b1633f6a5e4aff91a18fb7cc4956b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128008c2241e6",
+      "version_id": "2c5fd5f7e27db462be9b3c3430af399b74fc27d945f6151493e0c972c836055a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281943455a16",
+      "version_id": "7dc3b7938615f3081bf447acae5887e45aecb669a48b68b95af12e3a16a2d876",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612805207446c9",
+      "version_id": "caf9359b950b31703254b62517715af5a107da15c42b1a6a6fff255c8b52d32e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cbc17e0c11",
+      "version_id": "e271e6f192768d4ad6b574cecefb310a8268f6b7c0ddccfa5f2c6e264d5c17f2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ed38fa2cf9",
+      "version_id": "ae9d8e1f3becffcda818a742783cff4be73d699026a8d40d5f17ae7d3dfe837c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d1a4d61140",
+      "version_id": "be9e8d0792266a7cf9a0f9a5385343bd8053076eb0fa55bee8558061cdc8597d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f406eb3412",
+      "version_id": "191fe583f41dedc7ddd7e3730c71b34bfcede6e00498204660e4ed1f5b1a980e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96c128b4c016d70d7a80a2d3f",
+      "version_id": "92bab2a6474c962e190d7df8afd16e4d094a95b4325cc9f74802a6f3cd2609bd",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f8fb3c39a2",
+      "version_id": "ae8b89d731dd5800c23d681f448f407bf11ad6a2c0ea4d055d713d62c8cc8505",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128252cf96785",
+      "version_id": "6f262b3d548417de07aec03009dae9e3bd2cde1041e34c893a619e5c681d5cbe",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128641e392311",
+      "version_id": "51d178138c559974be93b4b031d2f0730dc2c4d4d7e4fce0045cd1fbe9a68a8d",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e39f7922a9",
+      "version_id": "819c9a2f52dff3ee3f9cb92d0b01677e786cb0e2474aa84a57803877cc5e3ae2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d9bce318a3",
+      "version_id": "7c83b9dab63c898a4a1302af6e360dbb977b0f5925ab057f4eff44210895a889",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f167d03131",
+      "version_id": "8947f744a9793425b9a17b59ec602645c45a767005734aa56405c5d5ebe6e79e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128671c1a25de",
+      "version_id": "036bf2af0324561216c23dbd0b962c82914e7d769f10ab3f7b7c9c33bb3012ba",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612814d36b5570",
+      "version_id": "c4b5744099ffb291188bdc20f9622f5360f17e766c511f86ca3756572e53e15c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612854f0261461",
+      "version_id": "90e0c11682f54f8646b8bd12a19ad77dbdc10bcf632bb49975a2d908b2cf5f76",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802378e43ce",
+      "version_id": "95bbb1da6cbcb9aaa027cd5a28da56db0e1ecf7905dfc0f965984b86f6805ebb",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ec28ac2bdf",
+      "version_id": "95b1eb09ead7475dbdfb259d2e22f1373994dad94825d14ffb0d70a7a27b7d70",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c5caea0698",
+      "version_id": "6acc4b3707d5914aed2f8fd04983f1d812bfdbb8f81345f6634bb44e24d319b6",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dc02871acc",
+      "version_id": "d7b73c859cfe1633bbfa5c9a6f4b8472c8aabda849a2a0c7936ff7fbeabc5e96",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280d0abf4d84",
+      "version_id": "431a91fdbe1e952c5878c4953576eed5ab1649e2182a348a7768d002e1c16e6c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612823f043661a",
+      "version_id": "016b347e2ac88a3fe2bfac8d2987e4f16924798d985e9af53b356ae281b3d698",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c708ff07df",
+      "version_id": "f9a1036b445483dd0ea9d07b15eb54b35bd7e7a6d8f21794accbe22a5d088eb2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283878de77f2",
+      "version_id": "d236cee0aaceeaab5306f5085b7cb4c7f9ebe22d25e0001b7e12323854476118",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285f71571ea0",
+      "version_id": "6fd62e17613c616f4e79f40847fee716849ac251d10c3c122863babf88c60a6a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612859ab3f190d",
+      "version_id": "0f9d88d71173775d8142516bda3255ad2fe639ab7ec0990996259b098bf3611f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284ffa500fc6",
+      "version_id": "c0e71eb750cf4918dc48c9c45be5063c9dd68167a084541b739b5211156b53e0",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285e32021d67",
+      "version_id": "074c4170a77e33268e93a431ecd70693626c29b56b11af38974881c406f98860",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fa0f8b3ad0",
+      "version_id": "b5c8c49e01ef81e1dba4189bf255627ac092ffb03bbcf18aee4727939511e7eb",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e4977a239f",
+      "version_id": "c3e40993c1a03160ba3b3b09dc3e7005217e4c34cb6ef3e6db4252a8691405ff",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612864822e2373",
+      "version_id": "31fdd30c9263617e30c5d85d93031c835a0bdaea9fa4b7c2fa7636131e92b3db",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128762e193418",
+      "version_id": "08a72617b4cc7f8ab4b9e4fa449f4dbb2ea4c7815e189d201c34f9484451edcb",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cbfce00c47",
+      "version_id": "7d98c37a79ab47c1ee56545404c7312acb17b81662e5dd899b52bf885954d204",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284d063b0bc9",
+      "version_id": "66b92b82b1d5e3d2ca1a9c0d1f556b51215aadb864b666ae3a6350ca116c8dda",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e40a542314",
+      "version_id": "25d4080280b44799daac8d1fa598faebfc7351e876eadf766877eadbaa37dabf",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127efe8152fb8",
+      "version_id": "05e38f9b3f54c50d321b1be6e70da9ca5f1cc9590bf0f00dbd5da42aceb1a840",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288695e93e27",
+      "version_id": "c9ce5062b522a9289a41f4ae52ecd09603a92e1a7995540649e4cb820a7eba5b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eff7e22fc9",
+      "version_id": "1665c11393dd3c2a26ce361f966c8742570520c1c5d2d5eb889b4b1560e91c7e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285ab1841a0e",
+      "version_id": "a0d74444a75bcf132dd3e7e71ba948f587c48b4e35a86ad12ac7bb56c930e36e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285c7f741bc0",
+      "version_id": "e7ebc309f79801b4f55fe27538ff877bbfcec539c640daa402a825bb2583cee2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283e6f177ded",
+      "version_id": "fb83b3e54f7ae0fcc183dd7855ecb0d126723ef60a12e8da6278efdb471b4883",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96c128b4c016d712751092d4a",
+      "version_id": "dd2203b028959a7a945c3b836812fe9bd5bea3a995bd4b344a3933a5a5c9a8dd",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128631cca2229",
+      "version_id": "7ba5e72608b8ba605375bc01b73ebeb1287e649784215f34365a4abfba02a40e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612853b3a21349",
+      "version_id": "c068f419b655a2ddd8c938e287b615e6e771b24ec40fcf578436f091082c4418",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f721113798",
+      "version_id": "3c60c23c4702d094eeaaaf01888c50aa4d993f9ebb977ea69d5a2c92a929d2c1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fd99e83e9f",
+      "version_id": "904c231a478c32622feddf81f06d063bdb323e3d426b21d5d79d75ad227ff865",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285d63991c99",
+      "version_id": "7f6d6cbc8ea8c234d48d9653e208c98abc3ba9f1c19f0b73930b10ca5481f74a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283f39da7eb4",
+      "version_id": "f01a13428405c6ea5938b150b85cd4e6263d9897bbcbab509514811176c2648f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f7ace83831",
+      "version_id": "3695247e36a8b7441f3ad7f64b3ed31c74d5e4c9006c1580ebb732c8f99a9068",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5ba6a291d8f016d7125e7fd61db",
+      "version_id": "b53aee94eab6e103ab43b9ca833887015a382b793e81f14bb241392c3902994e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d12e0c10d4",
+      "version_id": "e654354e2ad2ea9889b8517e0e81fcd5aaa6d90aff71557824ea4f55f3a74369",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d7e17916d8",
+      "version_id": "20edbfa7ff4aaf8b02f8c492590cc480d2a5a1da22fabac76c5d7cc6f571323e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283704467687",
+      "version_id": "e7ad7da2751999849d8eff53ec20eb140872943427ce1a5bfc3104204324acbf",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283bef747b60",
+      "version_id": "3d3eb6fac54126dc387f04324a7a7b96d6a58deb04d76a4ab1b487c3bb6ec734",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612837c843774c",
+      "version_id": "373ed237f6c5a65732e8f10ef377adfec8e69b112516a6ea732bcc9b56c6af1e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283b34a17aa3",
+      "version_id": "7179fc8ad52de1e2d7685b86d90d9e1c464a3aa9f13a2154617e1ab4acf67140",
+      "status": "excluded",
+      "reasons": [
+        "article_number_gap",
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e80a632742",
+      "version_id": "de9d0052959c8591db4954824f15af8bb95911f3696328af78ec646776775fbd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612860f5072017",
+      "version_id": "09b1a42766614732e4e3e607f2d540c4d27fd094980d16123356a4cadcd2cf5c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287400ec31f1",
+      "version_id": "74f72b32d8cba06b8a533962a05ff9716a0e87c0ef76df854ab9ba7dfcf7e017",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128895a724039",
+      "version_id": "e756a08466287605d7af6a1ccd910b507bd452acc143f9da2241cac00a5b8841",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127df1e481df4",
+      "version_id": "59b72a6d189296c0fd586858a7be8c311758075baa2737f6c3c02c51fac7fff7",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612837fa997774",
+      "version_id": "b7200094636e421065b4abca0d007138c16566d08e33d758c10037d2cd3a0d73",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128513f9010fe",
+      "version_id": "362084aacb02ddcaf583b6ebe7362f431f1427073befba29e35b057b769f0d3d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802ad46444c",
+      "version_id": "acf1f65c0c6aeefcef3c57e847fa6229c621ca40b5418becef6488229a553f72",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d0c2ab1073",
+      "version_id": "88d64a2495b3b735ddc2b282cfedca81910c3ad4d2d07be0f8eb58597c1023b3",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e5a65f24b5",
+      "version_id": "47f8240bc0cb10cb832860d043fb420bbe3d429d20b4d88bf7b3653ecb60694b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f46947347f",
+      "version_id": "ef7e6a7bdfb4eb58c2e5b5c3d8e99d56eec34de58cbf896ebc22b7be256b84e0",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283e73347df1",
+      "version_id": "0ada91a154e70fe47ea6e8324d1562fc5c731b82d884571c9e8b370c1a0f6a08",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f6ba543721",
+      "version_id": "a6c2cdce4361930386c927ded2f3898268e05ed98007e44a796db30509fca6e3",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cdb2500dbb",
+      "version_id": "9c3d8ec514ae833bbc166947f0934c4bc7189e985bce614edbc8d8d9c60c87d6",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280fb00b501e",
+      "version_id": "d584ff6cbaaa82edddb90c1969f6a2fd2799c04bf59f299ec4eac3f88cd0edbd",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280959854b3b",
+      "version_id": "66e1dd86f5ab97ff5189207deb466586c3a43238652c13340581ec15d07edffa",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e83423276d",
+      "version_id": "fa71d5a58bbf2ae4de0d7559ebe53d748c9880a603f37048d15480ed5503ec17",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96214c5010163910cb5113c93",
+      "version_id": "5fbe3375411ad1cc95799d97f6801be245e4c4eb9721ee49b27d1484d761b7a3",
+      "status": "pending",
+      "reasons": [
+        "official_identity_mismatch",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128037d53452f",
+      "version_id": "032cd00e02ec76bdd9b7904946bfa0bc8d57db4632b04054423ad89b22e8b2dd",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612800318e4178",
+      "version_id": "3b18efd5770a23e4eb07bfab77077690fcfa648247c128dccbb9aa113ce620f9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f396423395",
+      "version_id": "f92c0bfae8fb029ec9fb77c4ec406ffd08d9868b47762315e73baa9b7cc72f27",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5ba65c68cf70167aaad7de22016",
+      "version_id": "9f868bfc8473173c9df236cd97330f44c2f22c78f161d12bacf5a7090fd8421b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283856da77ce",
+      "version_id": "e85aff5ef2b517aa419f8c67dba1c455e0f573b97edeaa5edbef491e37bca437",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fa5dbf3b26",
+      "version_id": "9d98c992f1baa45349780ec237b0244424f06d50b2ee5354cc197d2853f68dad",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96c128b4c016d716b25652da1",
+      "version_id": "206e42a69f5918ad5790f1f3ee06a5ff3c5cafd3f484ea23a9cfdf81def385b2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127efb55a2f83",
+      "version_id": "2a5268f4edf718723f3fcc8cde7947e261e359b9294bfa3b739909c6eef8e0e1",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802089a4397",
+      "version_id": "d7d30e360ad11dacfd4d2f14bf2d75e93f6ef0f102709a50591e6b2a6a081f15",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081819a7c98d2019a99c82ffc4c9a",
+      "version_id": "82fd1d044c6b86ec4dc5f74b895c24ea9ee265d314a92b821afad9c4fb4933c1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f763d337e4",
+      "version_id": "5e36ae6a887321a1a0b52b2e4691795b9e4668d1c41a5fa1f8b944540df81066",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eb12472aa2",
+      "version_id": "a80fbc5ad79e5305e2bfa3df5af8f98d62e30df13fb7af9566ffa3573a16d1d7",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f32cd43317",
+      "version_id": "3b86a3de105615742cc9bb5fe499f09c8d941218420c05b4ed42674fb91c219a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fec6cf3ff9",
+      "version_id": "99b10b4165b46081745ee82176ad13231822789f780463d3f50eab26f29417ca",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f7606837df",
+      "version_id": "ee9dc6de1a90e5d6c00e99e0ff92bf25b043a056e93f1c38022bc85fea074a56",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286eef4a2d1f",
+      "version_id": "b6e1ac948c7b4b5ba831b6bdc310d8b84f2c7166cdb3ee810514b9c8349a9fb7",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128266c2968f5",
+      "version_id": "2d22e707bc58fc13955790e899b8974c87dd4ff85992ee81db1d39b75e836b6b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d714d71608",
+      "version_id": "d57eeff02d3a914a0b7151181f33e6c1fd716d98167fbc5ebfc1cb27c3b07d5c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e2ae6e21a1",
+      "version_id": "388f90bbc3529827e557f7644bf175ef7b1d2d9308e15421906d68b02d164af1",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282c132a6f21",
+      "version_id": "77ae6b9b57372c6e1c3d97ac4c02eee3a02af4a4c2a83fcef35777837dcef501",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612842abb00225",
+      "version_id": "19883898d16591178bece2553bd7b307814d1ea05928295a4ad4ff9b05d2d82b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282125be62da",
+      "version_id": "6ec4e037bc933ff6198bc6bff9cf09d2807fd60bb2d5ef5fb759564e36f07447",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eefd192ecf",
+      "version_id": "53270a392487667dfdb44df118451bd1f967dd69d556e28ad9495c04299875af",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dac31419a5",
+      "version_id": "fd6d964529d4d8f277b7c58bc0a6e647e14e887bbbc03178feddb921ce8a273a",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e029451f17",
+      "version_id": "b3b2da4e7b0f9073c159041df9535ef581ea9253c36d361f490e27bee9b62364",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127db59af1a3b",
+      "version_id": "17803a919e43e522cb197b73e0ff3f05b1db25a5a983c3038794da03ec910c0c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ca2cb00add",
+      "version_id": "1e837a41c7ac4c58a8936b94231b63e69457354f41bd3e88d09f15faed282c61",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281657425718",
+      "version_id": "cb7ff0c25bb879bda9a864c66627e68dac2aeb1c3d2d932187d0e9b8eb4becb1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281385e75417",
+      "version_id": "75c8efd17ed5591cf29dbb874b0b6b0b0b716bb03c9319a8b28422bfc69a4707",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fb6b593c55",
+      "version_id": "91f860e87837c19df424fe530dd1eaf2429bd8242374a4b7940807deb3225987",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280d7b384ded",
+      "version_id": "78b60de9ea998762e7959c16c236258365b99018ba7a7d2327293e5cc66263e2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ec94422c4d",
+      "version_id": "16d2075907b98ebad19376470189d59b167402ca8b7bfd97eb58058a9c94de82",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fcced93dc5",
+      "version_id": "e712f7b5561e9b7c112bd6874a318d981c00172cf6232506792224149c01abab",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e1173f1ff9",
+      "version_id": "69345ea4cbc42e89c6a0b5269ff5e75e02a952c8958143cd542d0c4534e115b6",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c80e8208ee",
+      "version_id": "4a157d9b511d55cbcacf125de26cf7f26e8802afe4c275ab4392d342cf4ccada",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285e9b3a1dd0",
+      "version_id": "4cee45c8b3a22ac8a7ba052d5477d4dace73e328b91070b3bc90be665e488fc4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280693b0484d",
+      "version_id": "5704f93b20a86c5f243b8f1429266ba02ac902dea48598bf8f5e6ec58a141367",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d241f411ab",
+      "version_id": "4bc04f441f2a25e87f6d87ba119e61d4b7eea988a655bedeede0381709b88064",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fb8fd13c7c",
+      "version_id": "960cc2e3334cdf782171a00f58b1d464756c5ce90ff436047e6bf43acccdd434",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c6055206d2",
+      "version_id": "d7fdf14785138ffde3e0175cb1a4b8acaa02e33bbb2952dc36813b18e4ae1b6b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dfd6b21eba",
+      "version_id": "eae2b104ad5a7df9600144148290ec11a4f381d9a202fd587e5ed275ad27c90e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cea6470e93",
+      "version_id": "8c52ef12c983268f3fa5fb0f4a914f9b550580d44320ba06248d7a83f8a1b146",
+      "status": "excluded",
+      "reasons": [
+        "article_number_gap",
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612817192657b0",
+      "version_id": "a464c9490dd518ed0411de971705b3ca3c81054d489920ba2e0d6da71f5cb752",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c8163d08f6",
+      "version_id": "976b2bcd5249c87113870434a03d1515746e2b228c7145b5d81fc550ca5dc379",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612808aa624aa8",
+      "version_id": "76953f6c29f42288c3313936c1438a177bcb849c28742b35fa1974e2b14bf385",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128155b025615",
+      "version_id": "cde8e92e779e72b05eeeaa858fd36c90c2c78f1cbb2fef5d1604b9fdc56cb314",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285c144f1b60",
+      "version_id": "d3dd11686ec337457efb08afdf790c674fb79844789b3053a4d1a2cfe6f5d13b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128013a5142ad",
+      "version_id": "27ef2eb74a269ebc0a80e9dfdf5acecb344b2d631c6ccc4cd4fd412f7697844b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283f851c7f01",
+      "version_id": "67e3014e568bbd5ca52f475a3b53ad25c5c846ac39bc9731bffa58e71bef5fe2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dbe69e1ab2",
+      "version_id": "c07ead2ae10439682699b1f5e301bbad3f04362ef761d430f6fa542d1968577e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281dab745ef4",
+      "version_id": "3df4cdfe4b0041d2e8c06fa10981e10a55bdab9774750e31c167d0d62d3e1b4c",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802180543aa",
+      "version_id": "142fec1f364213f110e2d4963b4275c3cb50f042be78a60c5978a266b1666934",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281b22f85c3a",
+      "version_id": "77a5907fc4b230e059cd3de6094a2d8c75ea59131214d28addf903797ccc483b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ea748429f3",
+      "version_id": "24610724890b1b0f522b6a4fc7a8705d655aaa1ea1481353e333859a580534b2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ce9c300e8a",
+      "version_id": "4473cdf9c6a51d9d98f540c96f0abb0a01cb214b7d8808c6a07d1aa3d104a1c4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128156477561f",
+      "version_id": "6b302d5725e00514a4e59cb1508d0708f58ee5f9d1fa5096c9fa5fb41b7ad8e0",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f4d5ff34f8",
+      "version_id": "d4fbc30a55d06f60430a849a27962139be21bb15eb4e78cb56218b80d91d3b3c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e2f50721f1",
+      "version_id": "881446d5fe3609c5829a4d3d4546a5ab7145b0bb3703373129dd1b6827a2ff12",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fd1c383e21",
+      "version_id": "239d68990564e16aafd056027e6b3b86f3c6872e1da9353c897fa4c78fd2ccbc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612812686352f9",
+      "version_id": "059fc8647c29e9d314f0c0a72eccb9d9366a0e9efd51ec77acf04996219dde5c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d35835128b",
+      "version_id": "b42763dfee9c0b76c64f256b79c665f8386f4ed5fe56e3eab99db7b0db9d9332",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cbcc8b0c19",
+      "version_id": "3588a2c1643f03d77e0f96da06656debef8726b2eb44a04d1e9e99c73f3e0ae8",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280056e541a6",
+      "version_id": "64e5fbcf2c79e223a09444355aece8686a0503ecef5a845918bc2645aa27a046",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284001357f7d",
+      "version_id": "5842cdb26069097b0e208cd27359137696c2824ef328e537c441af8857ae09c4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282049af61dc",
+      "version_id": "961425494a754e455647824655a25afd5bf61dba93e4369caf44c5faa38cba64",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cccbad0d19",
+      "version_id": "e549b70b4e6c7d530e73deb5128d4d9abe9166a9d2775cb793af5a208b7a36fd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281e59ce5fa9",
+      "version_id": "f6696fe2849b0f1ecfab1e46b374d208b12c3bc615c1030a257bab46d4f2a290",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612801f1614380",
+      "version_id": "18347187647e56934c3547186c6f1aeeeed701568dbe0bf048227c1262548bc8",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284250d901d1",
+      "version_id": "c2bfa7cd36d6e45aeaea7ca7109c54ca36af548d6ca45cdbf1ef09e4003e1b26",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cc68530cb8",
+      "version_id": "d3f30294d2bdafe3feb8723be1a7ad5f14dc5d035872eff6e7d5b086d4d299eb",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e10a581feb",
+      "version_id": "f06f07efed1a74885a3d0cbcb4a8ecad2ff9b23be175c6b386727eaff544faa2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280048394194",
+      "version_id": "70da83861ac80676833159b3140ee4ef36d5d1ba1699895356776d7919504fd9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128093f6b4b28",
+      "version_id": "75bb319115ecac5ad060c0c1580567ce41a0d48d42a86fab83d23e7d684a9577",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802055a4393",
+      "version_id": "167204ad4f0e00dee4531d951b3cf511f181094e04c8159408e79898e5b91263",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280479ad4618",
+      "version_id": "ffff28e1bbb81b109cbe1677c99a972319928719f5ecae98e7e98999c90b0f1d",
+      "status": "excluded",
+      "reasons": [
+        "unknown_local_scope",
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280cd5e04d53",
+      "version_id": "2a7bbf8837ae9a5d5344ff756f2018f91bbc512d9ac1a79b27890dcebd689ec8",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eab8362a39",
+      "version_id": "89a2f3c6e9e234bc92363d6bcf670668b5a90725c2874841a1900b66f660a79a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c6d81807aa",
+      "version_id": "9ffaabbcffdbd6e2f5f66e354a558df174863d428e9444f6a24d98e7b2f6d167",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280eec834f47",
+      "version_id": "a1b6eb36f196b80750dd10aec68ac6847f8a8861088c3094df7193068f940803",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612836433c761d",
+      "version_id": "bc52666ffcf59e5f5f85169f4c25153b9261cd1ac555c312662fc12e9c885a2d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f45ee83476",
+      "version_id": "7ec8edbdcd61ceeb496fdd0b44004a8ff0a4e290792ae880793eaa92e8393ffe",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f0f9ab30be",
+      "version_id": "a2ecc502fb2692b0fa6306eb51a2b54671169a17d492b15d4a45e3cfc2326969",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281009b9506a",
+      "version_id": "0163a0aa853eff2e5d77e4fcd1874e490a1f5ac73ccfcab77cc32b2e4420c2f1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127caf9c00b59",
+      "version_id": "2716f1f11b102f62891417a3afbcd9696f90f94d6fd496327375a89c711dd1ee",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612846fc8c0618",
+      "version_id": "f333a034039bcfc5c4f42b50f3fb64c29e8255e61444ca59fd37f1a09733cac3",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d04caa1018",
+      "version_id": "56bbe5f3d19fb980945956186a2abc5cc0768ad401cacb41861fd04c2782c8f5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c415c804fa",
+      "version_id": "7e4869c77acf0ebb331cccafdf1ca52fdb26b3e31d2c619083660b9487670e0a",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cfaede0f86",
+      "version_id": "694e6776d080233a7c2163142706e3109f3392736c54a7c6b3d390e56d5e85f8",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287697f93483",
+      "version_id": "72ee0a32fbe25efd2542f381a487d88926ef2592ea964842ad3abe02e7c8019b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612840a4e10026",
+      "version_id": "1f82644fd542524640eeb5d91767e6f236bae7dd5d050a30436c47d5f94d66e8",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283e422b7dbe",
+      "version_id": "ffadaf6de374eff33407d95379f475c85e005cb17199117b2b0e20f61808cbdf",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283d0a177c81",
+      "version_id": "1fea76ecb188db1898b103f17e9f1a0c18e7c6838236367101f08d5c60c71b2b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816ea719d7016eac3085bc24e8",
+      "version_id": "f6e6b0eb736bb2e842ac637d9429eb1ec4e9dc9cc2100eb18181b5abfb6e3bab",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612866c70f258d",
+      "version_id": "75209bdf2c679f48482b20ee86ab6e621013289f8908c07827a112755c461f90",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612869bc02284f",
+      "version_id": "96f4627f0bf1f9bd603212b196786296925bfd642ff01156ba75212209251902",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817c79349c017c9284c22344a8",
+      "version_id": "c7b96061a8375816859ed7f1841a882e50b562ecb42f77d4f9108822f547a465",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283d6d9c7ce9",
+      "version_id": "767a1220d3e7fd55a74e65278faf38ac895a49027d979fd84307ced36cee622b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283d41657cbb",
+      "version_id": "b284cfe713a3f6f4cdcceb2b471e3caaca27291947bd3f3ccc15f2a8eb839a06",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285bed7b1b3d",
+      "version_id": "c9addb8deb94e21d6eab17000cb97ba3014cf208fc61fa6f78b5e5c6833e5350",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286c599e2ac3",
+      "version_id": "8a071f663867e78f659fa055c0b4274b1de3e090a0a9b3dc21114a3c79ee05c9",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef8b0c3ee2f14",
+      "version_id": "9644b4605fd247d641be4c12ccd796da28196045614bbebb33eafb07263912aa",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef8bdf54a2f89",
+      "version_id": "ed15c767cbfca0794ae34868036620f6388c66292ad83a5000c8563db168a9a2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef8a56b812ef3",
+      "version_id": "68dd22a1df6f74d0ee504713b2c04066fc60d4415e8eed016cefc2d38598c54a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef89a2ae42ea5",
+      "version_id": "dd7e5195141c8020c3c25bc8dadaf4f8471b8f6669a7ab91b2aad7e348349bde",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef8b7309a2f46",
+      "version_id": "3080d02d5574e1960199a17b200bfdfd9385710358ef39cc9ad4ea8be43e7a0e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283df7897d75",
+      "version_id": "6861d51048e0949d82542d2ad50702f39bf0df7cbc316de15f57a3741a816455",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612810f452515d",
+      "version_id": "ba142953241edb6bb92ce2b7def41fc98acbe7470ddd606d3df0db75bb36d49f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287d31183872",
+      "version_id": "2d91eb0b46817be25d58d6a212834d4d15a7dfd807f1261949a33fd06c39357e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c4e48a05b8",
+      "version_id": "5caec61bc6acb35be3cafab2c7e4e0fd59ad144240100b40190499f77832306f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284b3e8d0a12",
+      "version_id": "2ae0082c5c78e759d218e99293d9d3501bdcb9588e4354e79bb6895acbc605db",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612859e7641948",
+      "version_id": "4a4c752036eabb809bd6a6f89878d23fe386875c2874a77bfb35a4b3736680de",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e21c332106",
+      "version_id": "644851bfd4bcdb81ad4f41d3fcc0dae21e0bcee4d5de037266595146855bcec1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e7b65b26e6",
+      "version_id": "dd10a717d6528ba39ff3e1f8c5dbaadf2d99ee9ae2595403100f5ba49441ac0f",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612847e98006fa",
+      "version_id": "fe3da917684432d02854552b9da1641a8d33b072d567ef32891a62aaf93559f9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128704ae52e64",
+      "version_id": "e52277620ee082477bb523e9fb4dc191ce792a2975da1dd04cbc08e86d01bc9e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285b6b8e1ac0",
+      "version_id": "aa63753449acb1236441ae3705c4b6295be348ffe241b319294d1a952ce8265c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128650c5f23f3",
+      "version_id": "5a99b6f24fcc4fb502c92df94a78c95edfd8a648d80d811015b6e0683d571e29",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612866482c2517",
+      "version_id": "d5a8790f23734d1c2c71419ddc16da126b7e06b1b980185f21ff5f77c4ccd937",
+      "status": "excluded",
+      "reasons": [
+        "article_number_gap",
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280625b847d2",
+      "version_id": "a7aa42aa99285f548043c5f906695b148940021217374276b8171d4e1935fb68",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612857000d164f",
+      "version_id": "39a8eb263770e68fbebce15673f2fd6662fb7b420aba8001331228286f134ccd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cb48ab0b9e",
+      "version_id": "e3c2c3d9b583876315140ed390ade83bcabc142e8a882aae5a9d549429b81bbb",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127deee671dc0",
+      "version_id": "5e8a949893dd8ee8a722f8eaa0da24fdde0c9c4ac041486cf4bf24e5edf76bdb",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f7b3cc383a",
+      "version_id": "557397e38ef5e057e15a4dc772d131f0f5b1ac502538118710d87cc260f115f8",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127cdc7180dcb",
+      "version_id": "d9b4a0b753c62d6b2ac8b908d54a0d569506468cc9041e70060ac02b807310f7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285432ba13ba",
+      "version_id": "a8356f5021b740b4854b7b9cf6af4ebcefd1a47ece35f351ed46623944f86e1e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612807faa949e0",
+      "version_id": "b83d81a42322bbe39021c5493f0682e15080b4e853a47db83709c61c873c4569",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128121bc952a7",
+      "version_id": "48354736ea93247e85e37927d1520982f3861267e00cf285b4377d825d502178",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286458f12349",
+      "version_id": "37d23948aa7d58665116346e2a215b2f9c9de6712ce944558c087a509fc86b5d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128646c44235b",
+      "version_id": "854fd9357ce227420134a280d87f1981b9a90eb6d3f5334e0f497b34d4b3fb0c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286a08b5289a",
+      "version_id": "85ee8a8045e920f6b8569fd8ecbc67c865bad27283e40850b8cb966192e239f6",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612850da3a109a",
+      "version_id": "0d333290637a149d65957cf8ecda83d3ef923207bc09616e0d714e2bab733789",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281da42a5eeb",
+      "version_id": "d932c8762945e8d2cd2a95ccc85854d674b653c09bfec7e6f9aadbc294573fe2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ea300b29a5",
+      "version_id": "a1de4a8e97c73a7a27fe9c40daf30a91918f01854a2edb47ed03129c798c0b30",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fbf4b83ce8",
+      "version_id": "2a9f0fe777c2179ed9f5b935a09ffbb96f6105ae5395b1f3a715c3672b4efe70",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ebf13f2ba2",
+      "version_id": "65ac92d44049175376cbfc3f9862aac51d8ac7e1224059359a8ee2b31312b4fe",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d6862b157e",
+      "version_id": "127cf9e9cc6c3942fc70b5a7fb3f4523ef53bd8ce281c94b36660305784b9710",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128641793230d",
+      "version_id": "e361347d07ca1e64c75502a7be08fb1f546ded623082ab95e26309852a544fe7",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128188817593e",
+      "version_id": "b439ab51d0faa654276a8c8f8e27715920f4d32a91aea69e1abb455814f520cf",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286bb1392a26",
+      "version_id": "164dd4fb4285ecd7529bdf3ccf3eb34e809c56a943fed0836d885d6b40d78f90",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612876d2a934be",
+      "version_id": "44069c1233c4a7a8ed47ae03a37cc60fbe8f550c82a53b035940275ce8af4375",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f523be354b",
+      "version_id": "88ff8715cfb6dd89a9af679c9f665d64b8c010eb63138bd5b684515d7e75acf1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128261150688c",
+      "version_id": "de7fa97ca1bf6637dff8c781c3511b731a06fc860a30fc0356a938347cd01177",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281c163c5d33",
+      "version_id": "2a64265f214de306e8a87363d8bea7018b5a129fccf6692ad932e278e3ac65fd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612885c91b3d89",
+      "version_id": "c533b1276627986400293b34ab65185d7da859842d4c59734c4eed2bc5faf412",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280871a14a6c",
+      "version_id": "fbd2de121e57c7c4adfdd3231b2d3e622222ca300d8fd8f2f9092ef9b0ab6e62",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612804f0f04699",
+      "version_id": "9e2e32c1a14da4d0d611320c8baaec0bec266ce41aaee6566fa3e325ecf06649",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128012ba2429b",
+      "version_id": "40b84e7bcd96b24a51f81435b9a2a9fc6c9457d09c218427f3dbf98bb973df0d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288aa9104163",
+      "version_id": "3e2b83f608e1be962596cf1f5d413b130b0812107d9912e1a5daa998a636d3d0",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c982c30a62",
+      "version_id": "e203b0c21a36315a7da45c5ea1fcfe9cdcb126d5210f220cab362596ffcc18f8",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5bb692e81550169c35f7f3f6d9a",
+      "version_id": "9c43dd96d08cf5caf5c5647041cb76d12f00dbcd80e3f2a9484e326670799181",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128885a9d3f96",
+      "version_id": "fc6617a6e74c8f2ec50424425b2259e0a53ed6364ae19ab6cb74533ad50c4369",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128715f932f73",
+      "version_id": "6178b7a2060d40192b417204ca6eff6b4c54a656f1224518b2f257c28a9b0f62",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128794a30369a",
+      "version_id": "78824a6a06d3b90116d3f782e4c4c837d26ae9224344421e845a9389ac667236",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dd403c1c06",
+      "version_id": "deb1d436484f161ddb7a634049275a546ef86bb4a1bb01cb5ac5ada2d8a16f2e",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612847d51f06e5",
+      "version_id": "ccb2e564b3cd58a18bc64f2108a56b3a86aa732ad0a72d52ceb2b3876b53a64d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612850f71c10b6",
+      "version_id": "6e73d70e03ad1046584197a58fb38eee71b56e508493531d5532ad7d165acca4",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128644c83233f",
+      "version_id": "4162fcd03e4127d97495ccea93df371577c3f99c72259daac018b34651b7fa07",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287a3e8536fc",
+      "version_id": "041e1d4279c388f836bef36e5bb16e6f6aa51bc193a251819ca772d16f639b86",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287be2f537da",
+      "version_id": "f088643858c7bfa0076ab8fee38cdc5455f3e4d8002aadf4e302203230ec5d1f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612822c18264bc",
+      "version_id": "ada4f067dda77aac948c65d24042369dca6156a24b1b2981a78096c7905be21f",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e7e1f62716",
+      "version_id": "278dba9e63cdb645319852634b228ac5152bb4eb970bced6a35bd93aa8dd093c",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128474651065c",
+      "version_id": "66393fa416e5b999033d5a8b4f118bbb369f9c8cc0c3e30aa1c8035f93604a0d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128474b990661",
+      "version_id": "e505ac9301b35f34587eedb6bc34252f6bbbc5cd2eae18df8c068bf60c114985",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161289231d548d1",
+      "version_id": "d1c734c022a317c27ef1340479eca027c87cd44ff24388e8aa0c1e3287113a17",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f3b71c33b7",
+      "version_id": "01dd7d3ab54f67982e13ea3fcbd2196af68f13e734d867f4337f3a6b3dfd8507",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d80d381704",
+      "version_id": "502737ccc7a4623ab599ef058d752b5c9f53c60be4c046c3edc354201a6cad41",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f0a97c306a",
+      "version_id": "afe215555e8c937199ff47f1005a010d89ed9fdef6ecd7f002fa3a9f855aa430",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612843410702b8",
+      "version_id": "1273821872779a7e3dd81a121bd7a3b25b03760d6908fec404e3c56a2733cb5e",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e291b12181",
+      "version_id": "3c2b893d6a4957e0abe061901853fc8260786bccf7791e30be57ac03917a6ed3",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e73b3b2665",
+      "version_id": "2515173d222dcd96df49bf79130ed61e7bae7aa866e542f3908699cd0394511d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283c39577ba8",
+      "version_id": "a5a14cf92059ae72d3fb6183eae6f1d02f87315f9adbdab94c3c99afac32099a",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c7c2830899",
+      "version_id": "57e10bf3501def2b738409d17f3471fc695d568c304c592798c941f48dd25848",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288944d24028",
+      "version_id": "c31de3f30a1fa415a36c802e440fc4c76c2e83d85bf8f326f0dd0f4368f05a5b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281ccd255dff",
+      "version_id": "22b53a9c14815a47f7c2a4c649cef87fea1f7905c269580dad51531f4013a737",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128031d5144c4",
+      "version_id": "6b552383050aced6a59f9c39f9c073551fc64f933ab16bd21d0f957c31322955",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288a039940ca",
+      "version_id": "596c6f95925432c44c8923ecfe0493727b897d1a7837a6c874cecc052addb4dc",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96a292396016b266913bf1b86",
+      "version_id": "7859c5f1b939b57bb0cbc2bb49e4e37716e97d605bba8cb14c0b7efe2b02bdf9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612804bf6e465e",
+      "version_id": "916498302e35645ad01bffc74f460f2885e35b2203f94b5230ec430ec99eb2ef",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281b62e65c83",
+      "version_id": "f3184b5f14eacdbb1aae13782eb9890cf89fe4c56347293fcf5b89f0cf1fe226",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c33d220418",
+      "version_id": "4f670e71491e01df0414a4b3bdc6bed709981d4d812f93cab3120cb4a99d1c07",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127fac6903ba1",
+      "version_id": "7993aa27e52c6c19ec3300bae24f03e85c593b5562989f7d09db6357dad6978f",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612851f20c11ab",
+      "version_id": "029bc9db0b0c8d9ef3cbf241aa79efc426f66fcd76b82a592973c55b26a19802",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ec05092bb6",
+      "version_id": "4a65235c58e4f67d54ba17dd796e702c147a609ec1b2da0f4037c7c406710be7",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285daf3d1ce9",
+      "version_id": "51840f25815f092f6423704bc38b49eeb83db5f7931d1eca03a54226a52184fd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127df31ed1e0b",
+      "version_id": "5b7b19f7d2c554367c81df22f96b83b6e9c51500ecfe398ed1391de44ba4977d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5bb617a3f0f0161f3ff361f1ab2",
+      "version_id": "62bbbd2048a17c412b589894fea73200da81086d803a526a56312931aa109358",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ec4e222c05",
+      "version_id": "5b3acb2c94fb67518895decf26fd226f64e19da6e9a3ea8880ca2b813a6ea702",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128250e786765",
+      "version_id": "0b3bfa1728787fcbe4fe08289008d437b78a146ce808342224337043af618011",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612800cc6a4233",
+      "version_id": "5817ec09209f3053bacae7350aee7bc6b7c1baf4bc4922c299fce52e5d5eebd2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612858e8361848",
+      "version_id": "25850d20df693c65608e9c808b8e0fbfda8781c8d513fba4ac16845d645e8f58",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612802a194443f",
+      "version_id": "439afa1446fc3418215ece2dfd2bfcf71442a8b58b3c4090a75f35e4979ad30d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612837cf697754",
+      "version_id": "67617969b4616ce4f63b2753fee9c633ab8fbed689321a2ef29bf9d814629f95",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161287018142e34",
+      "version_id": "c048507e5440cf44cf677a80f36d98299b77b9b2d28afd0137fd465369a1fcb5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128662d8224fc",
+      "version_id": "d1628c8062121e5a1611adf7b9f3723007632395a6ded8f03a41153b1806109a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612862ca1421d6",
+      "version_id": "b0fb473760b51d3ae71b0383b9492da6e1ffdf1589fbc5da1cd63d32e4a0c9a1",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280aa1814be0",
+      "version_id": "cd4f4dbf652067fa37fb64f428ee25155ccdfb81683a8d11a7c681baa3ad9925",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eee2f52eb3",
+      "version_id": "f52a23d75ff2cb830010898fe1e4c31a1a8d8deb54121e6233a403e2dec52463",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612841dd9a015f",
+      "version_id": "c90cf8539b6d8899f1b504376171fbb60048bf477973d9052ad18ee15adc2f62",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280510c446b9",
+      "version_id": "5c641ee060782e59af1591ed41f1cff1ed31056ec39c54910a710faf3d86726a",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612826eae36991",
+      "version_id": "ae2e18d09b83f9a175adb8fb19415919a96db29816626983145f4c181590307d",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612847d0b106e1",
+      "version_id": "6dc1e4c528e138e8301d540fd7d70f0737d53c936867e08da575dcfb46f6dbe0",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128717f7f2f93",
+      "version_id": "43ad92f75b24a973cf855dd7f37b717b8df66cd429634907b1cc2fe13719213d",
+      "status": "pending",
+      "reasons": [
+        "official_not_current",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d525ca1429",
+      "version_id": "5fcec888508241ace66720db9d9fae1d51e4927cb2e5973eac3e131728ed29d8",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128441e040393",
+      "version_id": "e63e5a20465933f3a2922860dce30ec14b383f3e3711f00407b87d5ed0e0a7dd",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285bdb791b29",
+      "version_id": "11b085228b2fae42850e1506879ae3bc0af9b43345cf4d83e90cf68206077b95",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127c8d43609ab",
+      "version_id": "de4fd88275a4786ce37016a748e42677157cae36e06567c461b49e37b070574b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281863d25918",
+      "version_id": "e766c12ba2d34a0d05e9bbc8de034baae249d5baa321f7a84ae52ae0db66cfbd",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127ff47034084",
+      "version_id": "faa3fab501ea0888fb7e2c699fb20709d80878a73d172af7c535fb870e94c7b9",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612806044747b2",
+      "version_id": "93cdec7935e4533790c76633af225df8a12a6012faf0741baa9b12e48db44837",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612843c34b033f",
+      "version_id": "fb5522b38bb848156824878ead65666aa47b869caa5b0808023adebf76ed5cbe",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161286ef8592d28",
+      "version_id": "78e17693013c088c62b1be75afd95d9cf52e5ef39bc736bdd3b51c3d59f45cb5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612885e8b03d9e",
+      "version_id": "d753ca805567fffaacfbfe25bac697b03c7ea47a80e456b92a6c4bd7c861c7bf",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127eb90c72b37",
+      "version_id": "71bb3991157766aa774d1c5e83998aadb25e40959e3467e739baf8ebfc5093c3",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127e3f2eb22f8",
+      "version_id": "f12dc133f44d2de9f226a412e7aaf228df8ffefda873dc53e0fe11c07d7c8826",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b96a292396016ac47941790d6a",
+      "version_id": "e02169caaedf0af0618d987268a7be232aea0594be6ae12e91a3f6ec265fb961",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128587b7e17cf",
+      "version_id": "bcc312deac88055858b8b518ab6975f1e6e6edc752cd5bbd48ca1c16e7d3e0e5",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284d23070be5",
+      "version_id": "23cb702bc1a2421edea4eb2e3e03d2a258487bbe6dc1d08f137e9a525777b979",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612858d9731839",
+      "version_id": "79c9e42d76aa0667f91e299cdff1a52ea54ff585cc7be83b7bcd30a6dcd83fe2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612856f3361640",
+      "version_id": "d842edb2ec8e53b3a6789d2b76d841f5036f79b4c16c0ca0bd3f7f5346815474",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128413b9d00c0",
+      "version_id": "ede583d0971779c1bdd8924db99d1c15832ac694ee0297c069336f3a032a6b60",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161283929d078a1",
+      "version_id": "dd815dc1817a0fabbc8143c1bda4cc5c28ef0160e8ddfe45eb28ef1360e2d36b",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef980130e3a2d",
+      "version_id": "3200811a502445fa24fa3e5e999294d39e436ca0234cf60993e4108f28ea698b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef985858b3a62",
+      "version_id": "550c27475db802c251d4587832aa5c4f2e60955d72678cb2964c5e1af2f6f238",
+      "status": "excluded",
+      "reasons": [
+        "unknown_municipality_scope",
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288a196040db",
+      "version_id": "51a0344a902cc7ad614a1369aba36a49548a3aff8d67dc8475d737b6010920f3",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127dc9fc81b69",
+      "version_id": "a76af526b9ea626873bd5f30d846aca2c53a7f000bfc18af7a4cad50cf50a397",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161280e5ba54ec2",
+      "version_id": "656fa46b7ef793c31cbea69b597d926b8404d97fdf694e0bcd0ca65c2aa06350",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161285c03b31b4f",
+      "version_id": "ae6c832669c6c8fd53f110eb142dca8e61600b62c641fc0498728852ea575c06",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612845ef770522",
+      "version_id": "86bfc85a47e7e3698598200da515f9d73963fbd3e04f5f6ab75cf5659c6cb4a0",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161284046037fc6",
+      "version_id": "76f6e3bda20216a06366f5b19c0849b7b5cd3f7a3103f48916ab00e4190a0a21",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eea6bee016ef815d0ed2e05",
+      "version_id": "c2ac7eb4833d35a0afd4f9ad87d12d2d0c54e39b53918649a962c6aa748cb845",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612845bb5c04fa",
+      "version_id": "95c7aaa2d001c9d20bcec053ea800745d735969596685fea0ec1122fa34b62c0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127f796d4381d",
+      "version_id": "da082bf245106145f504adfc472b20684a2a8f301483aa0e6d46d070ac1230d2",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128552fd01498",
+      "version_id": "09329ad244e9768c2bc40306d4d33ef915800c367b1c83f4e9c51438c28e510d",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128455f0504ad",
+      "version_id": "7a84f581c9c1b1feea3c1cabc5ab938032d3299a9cf6321df9fe421822adb280",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128119cbe5217",
+      "version_id": "4d96533c17cdd647f161b46c7548f2ab737f91f7360035d91fb1d8ebaf2c0d0c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016127d1185310c1",
+      "version_id": "f2566f57a914061241f70853c554026ab133141f8a47a731314e8a53188888c3",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281bb2db5cdd",
+      "version_id": "28fcc2a11be9839abeece4db61810d765b22eae7a805fbc2fd473e7bbea1780a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128232a126534",
+      "version_id": "e3fcb9a1464881a599888dcc6751db68a8c95235241f37339fbacdbcdb89cfef",
+      "status": "pending",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288ee19d452d",
+      "version_id": "32d31638d705621ef147500da32b0d2d00c8b2b4237f08b91e2c8e2c095758c7",
+      "status": "excluded",
+      "reasons": [
+        "article_number_gap",
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5b9617a3e490161c13deb920534",
+      "version_id": "443f2dfe25cccad43e9daeb768d20dd19560785ca53d707dad27a575befa3a63",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5b96214c5010162f59548b02599",
+      "version_id": "d32fa4cad60016cc179edeff0992cc1c314f972d45fe19069ab38ce119551ce5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288d6d4b43d2",
+      "version_id": "d0fc6b80cf44ab08aff608b3e64d7f4695e9d60d550aa8ee7afe018ed165935c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161288ee5404531",
+      "version_id": "e8c28f6fe6d3aadeb2ac0222528bff1a4406b0efd2baa71f2be7b5207c3db3ee",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282f7ec572f7",
+      "version_id": "f000b8facdf5600a22c053d41ef337a5165be6ce5dce423fb6013b6cc08628f5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc6127779301612827c8936a8d",
+      "version_id": "8a3137066e9c6a004bac6da6239cac194988315dabbfc281ef1c26b7dfd1ee27",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161281f3d1c60aa",
+      "version_id": "3b482ae1bb81d1b4e8e06df77818263961591b3b574f7ab7ccc0cf00347ed4e6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282b23356e1a",
+      "version_id": "c0a72d4a4fce959e0e6aa8f2691198acafbc0427eff516133b96e5ea1f20457c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5bb617a3f0f0161ff7c13ad2fa4",
+      "version_id": "11c214fc4298910f555b12c37e0b3493a7c2ccb05e1c2b4c1affa6bb90980c8b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816ea719d7016eb0e323545339",
+      "version_id": "dcb5db641e90326903a0126494631fa9504f75fdd3db15228682a09ded84b7af",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128928ec4492d",
+      "version_id": "281df2348abe46d86c5f5c16ab7c4f0de461e49a99aea340c31d153ffa5b6197",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5b9617a3e490161c148ac9e0569",
+      "version_id": "58fc2eac80adb770785f2e020499965a5bef8fa90619f9f8545e114414b56d6f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc61277793016128909084472c",
+      "version_id": "db4eb0919eac64a644cff97105aa95682715baca575ff79e7b0f5666b9b49d45",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-4028abcc612777930161282af9de6dee",
+      "version_id": "a6ac1923108effadc3f03e8d49475f521fe81db15931ccadca1d8608d794634e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebfca16f15a2a",
+      "version_id": "6468bd2a60e919ef36ccf65ca2e07dab82c79dea90c7149900ce3abd9d6660f2",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ec07ff15e0034",
+      "version_id": "969d6038424794ceb710486c86ee3f92d7acb077b1d131fbba0caeebd2a050f5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ec06dec9d7c7b",
+      "version_id": "6430941996833f5b07bd221cf841e2e091f4d232ce1b95669885af47d0c952a9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816ecb2302016ecfd6273012e5",
+      "version_id": "a18eff0731f7071e041a83f30d073f1a5e8596885e4fde2e84cc9ad2addebf56",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816ecb2302016ed4c397b24226",
+      "version_id": "3a18773225b748b253edf31685f9339b2a7d7b565cce027c3b456d4fc4da7761",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816ecb2302016ed48cc64a3d61",
+      "version_id": "d4b77c96cf72e0fd8953910c55dc655cd1fa42126b81c9028f37b807ce0c2f5c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5ba64fa820601656aecbb620808",
+      "version_id": "95f22b5ab53cabb626f7c6b935f241bda2b2ec12f15db0dbbb805567254db9e8",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5ba681ce0d401688344f182191d",
+      "version_id": "a39ada374367386fe9ea9fd1ef6054c44af0201225f680d0ffb52ac1b202dd1d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5b9681cdbbd01684f0daf100b67",
+      "version_id": "e0d40f949b66c7f9cf8366ca39345101b616246d973c552e54012106f999f4bb",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5bb65c68cfd01679730f2961d80",
+      "version_id": "fa2e67bbb339bf85a50158d7744259b589ac6bf95bcf9f82b2de1a8444879615",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5ba681ce0d40168500364bb0bb7",
+      "version_id": "f24ac6f04d19a6b8570286b724af48515d5c7e02db27d1d43b43e0b99647f1a8",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebfe57ab26150",
+      "version_id": "e77d5a8ec9b48f029f5331ed236f8a38b34317f905b42b74276bd0e479bcb297",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebf5cf3514dca",
+      "version_id": "c30e64a9e48def62b78b87a1a2a0a51bc9ccdebb73d43286c4920325dd32cf9a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebfde3ab75f12",
+      "version_id": "92e5794b07080a8684f6c834fe7150f8563147ccaae3562ca406105e5f8441b7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ec0ea3471172e",
+      "version_id": "55af0a5be6f00cb83de9a9b9be9150bd3fe844e64c2d01638cee1c19649a067f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ec0efba4c1851",
+      "version_id": "cd07bd8eff2278c637efedd7132b78e58ad0731f09cf0a6c81419b9241307e33",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebb30ddc57d1e",
+      "version_id": "b26c0724d9735c5e1c14a36a76db6da3be6c04758b7c508f8ef4b11bf0226504",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-2c90e5ba6a291d8f016b4575badb1e08",
+      "version_id": "1171667dec41278b3294db46943ea64a081134d59e1b9a6ddb702dfabb9f48a0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5b96a292396016b457b5cc91dc6",
+      "version_id": "0b3095994f19129251460a68c78baef1672fc38282b8f791c6cf40ac79217d6d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ebad264c46bd7",
+      "version_id": "5b874d53e07df2ffa5394d309827589d21eb54eedd0b86e1deca1d1ccbefeb05",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5b96a292396016b9196f4872763",
+      "version_id": "548dbae1068c96f10d1181e3dfa6edd0d9c0f6255933175718a4729e906be90d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-2c90e5bb6a291f86016bdb2b50c22ffa",
+      "version_id": "80dc28bf78e2bfcb6c7267d97db416ae2dc57b7733747814299d7d356d2ad2cb",
+      "status": "excluded",
+      "reasons": [
+        "article_number_gap",
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816f65c379016f7a07e772240e",
+      "version_id": "3f57c7d34de031ef9329dec87c2ce9d984dbe9bb528f35257e9f4f172e163fdb",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808172b5f24f0172c57610620833",
+      "version_id": "cc7addf252fe59f56920513e31a9eef42b241997f10404ed139f92bf2d41fe7d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817fc0f0f0017fd50af097164f",
+      "version_id": "b47afcc772bce781659065f44c88ec4f5b3a9630f87c9cf89565d4cb8e0622a3",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081736bb19d0174344ce1a97df9",
+      "version_id": "51b93bf83fac81b07c6485b0ec907e724ba3d774ec15ac6865bbf0cc0862c546",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819b697220019b733a5d9e0782",
+      "version_id": "b7a9ac75a42b75319a0e9a4a6e79e99ec0e0f159e1dcbfcb7adfbc4e19fd9593",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816eb1afb8016ec49f16762298",
+      "version_id": "c35040be9321204779926b733605c0f07a30807123293f2115e91b0ae6ec97c2",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816fbc57c10171065ee3eb7740",
+      "version_id": "5b4d037aa6ad95ad75c4d7b06a31a7c1675feebc0a68aba160aa59dc35b56eb1",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816fbc57c101710674f39778ae",
+      "version_id": "c634d2e9266e6ffdc4b71cac9c220faecd170f72f015cacf2ed1c3cafd8e8c85",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816facb59c016fb289164c0bb9",
+      "version_id": "c93a9778bffb98e908d2b1fab5e41b75d052f93593b27c7d4d7c06b20173db98",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8080816fbc57c1016fcaeae7b917b8",
+      "version_id": "b9b6f0ae15c627f3f94d0d17e600a527772fcffc3e2864281bc23f174f6def6b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8080816fbc57c1016fcadeb6a31728",
+      "version_id": "a884a13c34830dd6c38fcbb1d7a91af5d268d8617150ebe98df7436e3f133be7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081713927d101718711c594629a",
+      "version_id": "6eb26ca932a58019bb359b51ba5562df59fb72651a0c0829a4bbad74ca245550",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808172b5fee801730f13063127e4",
+      "version_id": "9055e4f6deca7897a2830fcfeea9efae1a5f3417cc2e257899ca378638eade65",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081736bb19d01741063653960fa",
+      "version_id": "98da00a21d49985bc6c40e5873b7fb727da15bdbd2d730f6292565d50779e4a6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9030183f4b256b65276",
+      "version_id": "ed4bb67b030cd1a28236e8c2613a3f5bfbcc19ee0ceeac37139185976f582c11",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081736ba7420173d6459a5d2e8c",
+      "version_id": "3bb96fd9d90248a296a0e9c1e4d8b6fb40bbcf15a98803b008e027f3a7b47daa",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174915f36017494cbd7bf0187",
+      "version_id": "ffcc2a439283e8fd3bf0749ce9d75092d84f861cc21710265c3e83d085153e28",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174a08a160174bf44d58f1141",
+      "version_id": "745ecb31eab34fe4cab9cc23c73c26a15d3ce5e218578a7ea9e96a509f9c3422",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174a08a160174bf4111d71108",
+      "version_id": "e39ab37ec41adfe8ee11afb00218eca86fe67b1c8c3f41e66a940edf33117c85",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174a08a160174bf48e3b51160",
+      "version_id": "aa7fd6be4391bc18588e27e1bf60dc1bee78d2a9eb3e80bc62b2f5d9bd732557",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174a08a160174bf469e871153",
+      "version_id": "075d543ab6b98e66ceefa5ae57e9b1226deb3f79b69fcaaa09d5ad5b6c7f7780",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081736bb19d01744df69ec60d3e",
+      "version_id": "eaf1724853270cc6906bdc706e6590231dfa9f8d9de2784f9148e963eda0d69b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808174686e4f01747c19165d0b85",
+      "version_id": "57441a0812f15a50bb250cdb98bec41bb97f12c2e3f371aff29a49599ba37513",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081752b7d4301752ef78e87012e",
+      "version_id": "c4890e235d58b761efcba78511b87c8d4c3e897e453b78c28838062db407883d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081752b7d4301752efd16ec014a",
+      "version_id": "04f714ed0d787b73d384a5d1b1206d1f931846a32c27aeefe4fd57f13209a2ab",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd401752afaea0604d7",
+      "version_id": "433d906c55b07eafaa2a0c6eb45fc9bc12c4678a85de03415724532d9ad467c6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f1276019300d018134719",
+      "version_id": "3e2d4618ee4259f759c3598a7b95d0b76e994c6d800122d92eccf44cd9c38e25",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd401762b4aa9c34cdd",
+      "version_id": "ac6dead42ab9cd38ed462f54d53a1a2b4c341c656543ae8e0f1d936e782f2227",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081752b7d430176b1418d2c3bdb",
+      "version_id": "0e4cbcc7f296b1e1be0a1826842a6e0d5ed91a0048a5bdb8717128bc88dab5b9",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd40176b15150292eab",
+      "version_id": "602847a2229f1bdbe92d4a2a2f7d4947550191892252941ce0a7e3f49f0bdd5c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818191d62db001920ac8c62b249d",
+      "version_id": "b6f3448b1eec5b4bb6d7a09d8861569d07bb25965bc725a0f8922b9c79ce46aa",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808176d5cbce0176d66dc1e80192",
+      "version_id": "ca5728cbaa136c6dfa384f2f56fd1730ec7caf59d3a71d61dd1df09b1e22b996",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd40176b835f2ba3cd8",
+      "version_id": "33e5907402df88fc815be7ff8c2272004e47d404b05ec293dec7ac8b186ed5b4",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081777d0c940177cdb8638d4ff6",
+      "version_id": "e41e556cfec838124a39c55d51529d8e4849f38ee11912f5183348bbce8e4471",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd401768cfa583d0e06",
+      "version_id": "066b5c4bb5ad7feac0ee56a3ea12701cc731acd173b59228b0bb29b0d258d93f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808175265dd401763c62cf1956d9",
+      "version_id": "d8467ff11af8338156fc44ed41b1e6ec93a979e05ebaa385f8a6af1eeefc717f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808177e75f880178690326591c46",
+      "version_id": "51573862a5bb067a9b7750c065a55690be615487d915c2e013cf3c71a3347e29",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80808177e75f880178621986b30712",
+      "version_id": "ae4ebfb8d0e6bf136b93a85da3b93455409161d0c82d9f626572bf6b2f84dbad",
+      "status": "pending",
+      "reasons": [
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808181864a5d9101864a6709ac0025",
+      "version_id": "8a6cf10ffa3a2dfd787bfe9a9f1016121121a55ae29d5cec2e18bc8f02b04eca",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817f420ac8017f53fb38164394",
+      "version_id": "98d1af3c747debb1a87e97044ac02a040f5570110ba4f557c62095013729834f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817bbfc866017bc02340270461",
+      "version_id": "ec5c0b2e7616d3619ef79f0cf1d4aaed0292c151bb94d583a7d3f5414a8a1e88",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817b9fa115017bbda6e1a87d60",
+      "version_id": "b84003067062459b005d7facec025d3c8401441ca5c534cebffed10b572b3831",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817bc08c03017bc2e5e4f700c3",
+      "version_id": "281a40e1c3879d346f88608ce58441499647ad30087e80f884b6d1b4c6d020df",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817bc08894017bc2dcf21e0082",
+      "version_id": "e8e59ac4d500c61628a49d2317c5aba01b44e9960f5165c5b78df7a52e0366e7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818179faa812017a175ed6c710fd",
+      "version_id": "fbd34ffe09845b70e37ce5b58ebd71fcead701c8e81dc803a685f8fe1d72c33c",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817a332fe2017a369d7e63026a",
+      "version_id": "e42b88b71409a2779f08804a5597d39cbe12c02b05d2cfb66b0b09083d7ce44a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817a6bd42f017a7578f1a50846",
+      "version_id": "d33b04e5afa8b931b2ed8d677691384adbc62ad15f47cd2834e9874e2c54cfe7",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9030183c9d277db766c",
+      "version_id": "c7ea5da15b6a075a9842054cc4fc3becea2600f3b8ea68359f8b0b1bbd96d1b9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9f60183c9d4af8f719a",
+      "version_id": "036afdbd53818df563f2701537bd0be0255239038ce8540e748257575bdf1968",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818191d60d4101920ad7b1493c06",
+      "version_id": "dd52dd0d1ff8f537e88c00318c821f3e20ee7ceed09f6b7ceb91b4a66023c0a3",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817c92ddac017c96209d290419",
+      "version_id": "3ef0881b0a77ec60c0fbe17cf633e6785512479ffe2f6e2063a22e5c2ee42a15",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817b5e8945017b6178817c03f9",
+      "version_id": "9bd1951b5a77cd2580785529ed0abd274e7329528b02aefc3d4f7fc7abcbd226",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817bdd7fb7017be2f051fe3879",
+      "version_id": "604cf0ce8e9711a679616f840be3fb5ff49a282780df7357a233c01fe70173af",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817ca77b71017cbaa565ce1e7d",
+      "version_id": "4fefa276345a9f7a8e06c86530751cc9689e7793d38ecd7a2667764a7ec80606",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817bf35433017c210072971559",
+      "version_id": "a19410ef43401b4fdc825587c03a0eafe6cc0c1b1cdf076e85d99eaeafe212ba",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817cbae136017ccb205d9250bf",
+      "version_id": "417a25898fbe15ea7aa78da447002f7725586050014fc558576b6c6742100c13",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817cbae2b2017ccb22c4fc5aa3",
+      "version_id": "8a702feacf1bfe4be1acc9573def3068279271b40b50816995a44f1ada4b2f1f",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817cbadfae017ccb19eff15082",
+      "version_id": "5fac82410ec35e015db258137512f89da6eee0bdc6a79f1ee438de1f29d94e2a",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817cdd483f017cdde450800ba9",
+      "version_id": "4f5bcc9f48c4efa6f7f46d29548b0686ec95e16c001cc76f2a2eb0c1a1935d25",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817f3b9178017f4d7f6cfd1801",
+      "version_id": "711564c0543be068cd63108086fcbdc23603ed67e969d9d9beee021e88128aae",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9f60183c6418c216b6e",
+      "version_id": "2115dfeca872c355b2c2cee1934504b8fe63adef5eabf4fb6726d788c1a21a52",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817db1b755017dbd1085951f23",
+      "version_id": "e69527f62ae878c22be845777e292dcf9a88d1cf7857cbc52267c571fd59a8b9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817e008eb5017e0a1062c422de",
+      "version_id": "2d6bc32cc24189a15f1235f00f5fbcc9512c167d0fb8a3a98e1b4ab9e8c551f0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817e5817ac017e6ff705157c09",
+      "version_id": "49a57dea97b00d7cb72d6ca9e8c37d8231d5aa74f52095fa57a55af9e95ba3cd",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817e9b2546017ed8b6b9007ec9",
+      "version_id": "75fa62dcdd2ace987048101f0be3370d3dbad94ba016f14863dd66327536db56",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817e9b2546017efc520e274d7a",
+      "version_id": "0022e99a3948caf9c0982e6c5c8da9aaaa3bc604ef609aa86c38a3c86a3f9488",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817f214a63017f24b619d11d24",
+      "version_id": "6118a19f3ee6a67471284e409449fec474a2077be5d689c69a0ba23581a1f28d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817e9b236f017f005b55a117e9",
+      "version_id": "b4b232f6f7ab3f68ee9b1bf9f007d3265be78845c0c3fa478f4fe57c2b3cf984",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817fd9834101803bb874be56a4",
+      "version_id": "521667ab451190bbc29ebf40ad9ace1b3bd4871e8a5ea3228eb99e8ef6c9dee1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817fd9834101800322ee0f7598",
+      "version_id": "55a9c1a171ffbd708b1bc576c391dd77cac26b3e96ac165f9a5b243592082b9d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081817fd9862501800329c5e07dac",
+      "version_id": "eb8c4239aa71acc73d2679dde66307b7f1fca0d79d6529093ea5d1866ff579e5",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818073c95d0180922705505945",
+      "version_id": "dbf4e17e48538c4ead4a799ece6274fb89475bebff0053d15e036b9216426307",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181842c261c0184a8bd2b8d7a6f",
+      "version_id": "3cd1a64ae5f49fc2de534dc8416b78daaf90767fa6694d7800e37f9818caf661",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818190735063019125b7fad62cc2",
+      "version_id": "30e08cb319a4c3eb0846758d01f0ec204ead8f467733d9be27ee4e5f4a72c5cf",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364da140183b6b87f3a5b60",
+      "version_id": "977d437d6ce06bc44954bc6f8d1fbf6072f2b5a15c8e75b7317ac44249e2bd79",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818181d821ec0181f6a9c49d5e46",
+      "version_id": "80c5f207628f8d339d8eba25f90a89de63f7808325441984d79de01ac352d46b",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80818189b5c3300189d350909a4a16",
+      "version_id": "588243c05279b5aef903b5556c92863fe136371b41072d2fc8bc7f7422ee6531",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818160c35a0181615df5880a38",
+      "version_id": "0523a67ebe320ca6d59b5b70095fea3d19408d066a09189330b61fc08bfc8c30",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818181668bed0181709be70746c0",
+      "version_id": "e06db2f8ef605b0cdc8afa89f358e265fee68a8133def0fae87667f136693191",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9f6018369a86bc71072",
+      "version_id": "8af70d439170cbaa7a9a3e69ed0357af9fc4a91ba368bc88a2194f34fcab0493",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364da14018369a7cffb1c68",
+      "version_id": "4646092260c6b67995a60169e5dc88db31e0fa1edfe6dd2cab22f33c9d3516a0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818225750b01827c8deb1b0bfd",
+      "version_id": "99961b5a6e0b0f982ea68a7e7ba59512d3db4f2c8d694be2ff577bfd028784ca",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818225750b0182a0a3110d7ca3",
+      "version_id": "5c2c9a9f432ad1561a8bcf345f5fdae9d3c66df92d1876cdd53e3201d79276a3",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181822581440182680ce0eb55e1",
+      "version_id": "b9e5511e59cce514643d734ce2ab975d0aa0b980547362fc0179e70f0ab2eb97",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818182ee3ce70182f2d1b98a0ef2",
+      "version_id": "ad9061a8af8b5b9f123426a0ec52bcaad2e3ee8064f487b90db184bcb0b51321",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9030183d0a0f75334e5",
+      "version_id": "047f0cce395d7ed279db1555560583c7ceb4c309206516018ce6050a4a7378d9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181844230ec01846444a6357a38",
+      "version_id": "4ab5f426b6b6f011109845b8efca36607875799b79a164ebfcf9100eab791554",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181844230ec0184645801a17ae0",
+      "version_id": "a5764d8baf76ea836dea2f02d19b41f151e99d87026db441f71edd6ae8423384",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d90301838826085062b5",
+      "version_id": "f210a75dfcc766beb4e799c988a5fff09bb0a69400f205839fa64699c428b990",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9f60183b6d4cd700d7d",
+      "version_id": "309726d364fa507540d9bcf420c27681198f0156e6e1f93ba455047a2a656eee",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d903018407fa1c9b754f",
+      "version_id": "96228812c36ff0fc06875e7b28bcb0ca9149b73988508ab1e75b7c8424e57418",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181842c261c01842d5add4f064d",
+      "version_id": "07bee50b9d81f7ad334529509345766fc69ca7295627f68840e5dc35dee9c208",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181842c261c01842d4e953205e5",
+      "version_id": "995551ec46d76fc694d1c640dde4b41ae0ebff110bab20e7f15dc2672c0e89ea",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818364d9f6018408117609674d",
+      "version_id": "d6acceafa500db2c3bbcd2d1f08384d875b031d7276461eb6c77a758d4ec6890",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181844230ec01847ad060c233cb",
+      "version_id": "35abaf3c564b703d2e31a577305594317c75019b692815ef9888944ad58c49ac",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181844232f7018541f6ac170ee1",
+      "version_id": "5c4e974a0482f2b12d22e57c0fe272542e34194199803fdcf607587f6eb8d815",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181842c261c018533d819f73b9f",
+      "version_id": "c94c45eee4f2fb08cd9f728866296b8592f0129a04e32492a4f7236a4496038b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181844230ec0185528bca584f8c",
+      "version_id": "f1ad57847e9694275717d1faff8ea485efb8f904ffd5d7eed1a1340784e5c228",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808181844230ec018533c73cf31c10",
+      "version_id": "e7739a9fc87c1c8d06b1f52ae29a7a43b16730e988fcf4d2c4b029843ade02cf",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818188d322d501891eab954d230a",
+      "version_id": "0bd5764be11bff417e2016eee702c4c3fe02212853e9d18cb309d5234bee4ddb",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818186024e9601860fc1742e412c",
+      "version_id": "bd0764c0e68748756159ad415204c21e6f55dc766c11b8a2344cfdd0fd8cf6b6",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818185c453880185c8cad0fa12b0",
+      "version_id": "af4eab5221c2360c69718b76874b4966d74a0d4bf19b4f469ba2baef2cb189c7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181864a5e45018653e0c67f43bf",
+      "version_id": "8288adcd8ceb706ad62f3b2cf1395c1a2f6e48a544d7c7acefbf96b44f8c8a0e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181889567210188b7ecc606067d",
+      "version_id": "f69905cb57e800421a5885c11a7544631c329875aba896d29570a4ca133e1b66",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818187aa33300187bb03311b48a8",
+      "version_id": "7729eed0be52a62834e95632a72423081010af445df6792a21792ad3fd470891",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818187c29b500187c5bb30701280",
+      "version_id": "e4fbf0c29b9ea6bf389df8c4816b31f220e65dfc0944b18c46331bafc97179d1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818187aa33300187bc6bcbdf54dd",
+      "version_id": "1456b4ace687c4f4797f1c5ba9f748539bb82daa9410abc9d9689098d347cd76",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818187c2962001881ed638c43b42",
+      "version_id": "b266b39ed7c44ef7b0e436ad10a9a4653b68c7759359c7a9d751ba65d3c6db98",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818996dd3d0189a0b8e1bf0119",
+      "version_id": "fca7bd91158f98f4447359c717a127a4c703222db1c11e1fa4d655f8e267d574",
+      "status": "excluded",
+      "reasons": [
+        "upstream_historical"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818a1cb709018a2183aabf161b",
+      "version_id": "086828c4c443d4ba36d17cade34da7640ceed3d496b662bbc6483a1e227b2b95",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818a1cb546018a4e9a020d595d",
+      "version_id": "8ba7afb6454b38f6e0e82f30cd3d3393c5cbced59156272e7db136d511dcacf7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818189b5c330018a1b1376ce734f",
+      "version_id": "4576539a03f20649320025299b4683b7d6dea0868cdabbce02c173955a5ecf8f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818d1708e0018d305e52df6726",
+      "version_id": "3a9d1d90d8b3824cfc09d8845c4093e5ce201034f9891fa3ffc77c320b650e6f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818b287dfc018b50e301d94b58",
+      "version_id": "1abdf3cf9d63f3b3b440f9fd115dcbfdd886198d8bb290b87b7f8f65ef419f90",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24da9e018c328488b812a4",
+      "version_id": "b520419e4e642f706faf072455ac2cd0194fe6f96a34f54a20895c673925ffb5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818b287dfc018b37af5e6921de",
+      "version_id": "1c7260ce88f33af2fc8c03bfbe739c909ffa1d907f7f77faba3e4ff3b86d7f0a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818b288414018b663051931bc6",
+      "version_id": "7f6983498f79f8a4e3ba7ebda04c23b3800806f78af0914bef92467cc7c5e775",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24df58018c5d1e4fad31b8",
+      "version_id": "6b57faa8d1c73d2fba01ca040a8efeff20056bdaf8d1d0d02d35cbafb1f67d69",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24da9e018c803caafa4829",
+      "version_id": "8e2dff06675baf57ca3c476c679c8c8af9ae2a0957fe1408ca494e186e5a818b",
+      "status": "pending",
+      "reasons": [
+        "official_identity_mismatch"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818c24df58018cae74387a7c91",
+      "version_id": "e32bfd6c43267d3000d3fc109a57c6ee83becbf1abc43c1cb216a7934d592874",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24e05b018c80c03893104b",
+      "version_id": "fa84e858f3ab271fd5d4acec6d0ed8aad99897787c1305965c1aa096d0ffa1e3",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24da9e018c391bf8685a7a",
+      "version_id": "0aaac97ed231efbde82fdab6fe1eda84e401ad7b8f8ff0f1bef99d3802bab4d3",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818c24df58018c5d2b016632a8",
+      "version_id": "687736662b024190a154c4b28a472b783e31b44da9ee961242db4bc58af6703c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818d736ac1018dc41bd557678f",
+      "version_id": "2c3746a33678dfc6fbd945a835ee7040423fa6115072ae9c34fcbc6280ea8b93",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818e750aac018ef454e16a2d51",
+      "version_id": "bd4620704572b67973b6ff9f27e53e5f334b6252ae700f1ac5832df7b026e5a5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818e750bc6018ef5ac5f91340c",
+      "version_id": "840a7290b6ac9acad53be5d6026793c6ecdb49e04054d97f8a5c996e3c2d5319",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818e750aac018ecc5bf240255e",
+      "version_id": "d461a1334aee630cf7d7bfbd80b0e6e32920216bef8046906f77a1700fe51c9c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818e750aac018ee4bd34a45efe",
+      "version_id": "6c1250ee2bff47745344e26986ae92d6f898a335fb138b2ee2daa45d18452475",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181907351a5019149bd4d3a121b",
+      "version_id": "9617eec2f9d3f086b96151df02133fb9f39eb74389576a3ac46feb027159c828",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818f19d3bc018f93eb3f147161",
+      "version_id": "07e78e955113be7a0fca906c1e5663493e6f5996c71931b9f710e94d21370134",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819014ec3f019049a757cb6343",
+      "version_id": "47eac5cdcbddec8560115b3c990323b75e6e8a558beaaaa58ad1d9499b65c72e",
+      "status": "pending",
+      "reasons": [
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081819014ec3f0190258783963d9c",
+      "version_id": "fa2d7a1d4dac7ae100232552653dd14a1c1dd9ff4353f669f859a82faea29a18",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819014e99a01902f5716c50713",
+      "version_id": "6b24d9f08c1d9039615e0ab9cb92707c3ce71c3ee92b1219a0dfc143c526872b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081818fe2c6ba01900a75302d68dd",
+      "version_id": "cfe9e2966677dc0d5d707434d479d9bbe7060a7f5204d5d147075c394a556024",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181907350630190818aa4d01d3a",
+      "version_id": "ebea6898b8ef63bcc7afaa28af001f200413f3a2b7ddb29df064c7ebdc9999ef",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819014efb401905da058a954d9",
+      "version_id": "a595304feb035b7f90ccfd7f6ab74330ddcde0ff5968960f50bb5eb85e387d2b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181907351a50190b49fc6167983",
+      "version_id": "0f732a6c93fa07e9984b6a62c44d8de76e5d5047f4e9e6d332d04446597e9f23",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181907351a5019136090fa97733",
+      "version_id": "7b1cdf66df8067a8109dbe243baa355f82d06a3151a5c0d929b60b3f132c0840",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818192289187019275c78834096c",
+      "version_id": "e1f691db9e1a8a81b671df9607c81760d68b19f703110698d8a1287b21bd99fb",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819150444501915507419e07c1",
+      "version_id": "b8c48d975725ec1c06d6085e73d1c15e3c563e1acce406c588738dfd86554d45",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f127601929eb253566568",
+      "version_id": "fe469ec4259b7d44207d8fb455720b15e2a6674cf897ceff990888d4da6fa8a7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181923a4d0c019279ba0c5f5017",
+      "version_id": "191c4e9c723f9c069472fb1c76e53c96f26a979e5302be13a00429c99d567bed",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0931019347a4d6c67480",
+      "version_id": "3f33c5810745424c5cd493b41a00c2b14c0c340ff968ef19628baf08287f1813",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760192ace302a7004c",
+      "version_id": "b777be43d77a55a42073775d42cfbc5fb1dbd9bcc36e037bcbe485509d4a17f4",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b0192ade5628c623a",
+      "version_id": "477cdc2d68ad3fb4e66e15cc43583a37398a43ef0ea99eeafdfa098bcd5e0e4a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760192adbb74480560",
+      "version_id": "fe4cd096f4c6c2a664f5f879de076390cddd1d852d8f722c4f22362f2a1d6ed7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b01941f61ffdc6fde",
+      "version_id": "a964db4f2e8c0a249086b5ac3e60290ca1b312f12dafad1cd135568f30454239",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b01941f6140e26fce",
+      "version_id": "616d5988803c2b076954172b1257a3f2d66e42ca79e1c4069c58b79dc8ee09ae",
+      "status": "pending",
+      "reasons": [
+        "article_number_gap"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760193b882a384700a",
+      "version_id": "4d1c6333177bbf21e97a63a61d25a2d8074ec9730175234df4b780585b38ee2c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760193b881a1556ffc",
+      "version_id": "117d8e6ad867cfa140fb5ce087116dfd8dfa7460fcd062d8f51a7ec78e1e56fe",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b0193d3e2678f47b8",
+      "version_id": "c517bf330ad4b8975238214b628f55ffbb4af47140d592f6f045d8127269ae9c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b0193d2530cfc3cf7",
+      "version_id": "fbb2be5eaf8903884a8aec91306ecbda2a6eac54de0fa1a94c335768d88884dc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760193d2517b883bcc",
+      "version_id": "eed282c2512545093a85f060aee67e411db525b8d677b3a527d753e02349966d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b0193b8ac132c75cd",
+      "version_id": "8aa46b6bab1ab73381b78da221877cab435f4ee7d4bb4de07be4877ce3ab7252",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f127601944e3471db145f",
+      "version_id": "267d88fc2cd1fcb8b8b507e38b33af5d823a3a34939b8fea7fc9524691c9f4da",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f09310193f2640f913ace",
+      "version_id": "543a1214f2172f437f53746dff772c967dfa0e3176dd38f9d3afd4742534e0cc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f09310193f7c7c3d853bd",
+      "version_id": "b26eb1e8eb237e78baa7a25b9e0ece5e074017ee1087323a52bf43267a130089",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760193ec6834103779",
+      "version_id": "fe69980508b313a38c11a63f3f7a2ace13ad652f8f7d7a17fabf9fcae5f06d16",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760193bf345a8a13f0",
+      "version_id": "ff3424921e86a82f01ff0fa7be2803caa3c6b6c89ab55f503c7e49ab01602ce9",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b01941090209147d3",
+      "version_id": "c0f7f42c1fd1ba4803a9b7c50c2f551633b1df26075b91969d7d7b8ee088c896",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b019444db541d606f",
+      "version_id": "692051015403dee34eac549006b8a7a4f2cab481a73a002b9bd4fb3983ab473e",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0931019467958af20449",
+      "version_id": "62210ddbb362c8bc2fc85a026a0c6efbe735c0009ddb1380a0b2ae0f31a71771",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f09310194831e24d97a56",
+      "version_id": "a3daeebb69ced213bdc3cfde3491cc7652c00bdb03fab680162cfece90aeea5f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f127601964802c7d920fd",
+      "version_id": "54206e5a7813e1328000891c7e877f895aeff35dd02ce0cec147732dccd59c59",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b019614a1b28b54c8",
+      "version_id": "3899532865d855c0440c5f26295bf67a4e34a9532834041c8a3cefa6b664800f",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b019614a1fbd254cb",
+      "version_id": "8687f113335b89e76162be93e4ccb53c4ec303de2fe0d3ac58557c1baacb1155",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f1276019614a170082641",
+      "version_id": "da531bb6e3f9719f814f9c30217786d9b64903f08d13f4e5bba52a51173d4e34",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b01967b6ec6a447d5",
+      "version_id": "9057921f01a7b20a282cdc365a6b8a7fece0c42c3c0eb70b69d87e03d58b6d98",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f12760196a4bfed8a17f1",
+      "version_id": "384476ebfa9f1891fea0197803017458c2e563c0c386127514a45f0c42e62968",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818196802109019685863d821dab",
+      "version_id": "31cd63fbf4b9d3075b551dd3c1bfe767819d447fc1b337ac4992d635c6a8ea7c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181927f0e7b019666e45f114f68",
+      "version_id": "360af78e2097ba36fb45b30d790a002ad7468e7eabfcfa34afaefeedd99c72d4",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181971b86bf01975e8d591e7271",
+      "version_id": "8ce5c5071febd3862256eaff963fa18fd800cf53620d1f64952d029a6cf27d64",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181971b83ab01978cb844a3495e",
+      "version_id": "30e5883b2c65d728d6df9f7e1696a9220785a44066ca301ac70549521db3890d",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181971b83ab0197969709c85938",
+      "version_id": "5c18f6c13caba5c19e683d91ca0fb9dad12673aa631a3d326ddb478a10113cc0",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181971b89730197c3c9d09c0a94",
+      "version_id": "dbca8197cde1a04261ffe7dd5d57ee5f865d7ce51fad43f1f86dce0a9604d186",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181987864eb01987e3a49802dee",
+      "version_id": "b812658ab5f97fbd0ef0ad2820b485e2c04592f28944d6e0a9f14a88babe539b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181987864eb01987e403fd42eb1",
+      "version_id": "15a50d6de8ef7e71be666964b9e196df775a9feecf5b8f659d3b02a6f9866a18",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199614c1a01997e797d3d4f8d",
+      "version_id": "b49ea474e5cfad8ba8f09b7b8ef1e61c5b298fe4d04518c410f71b0601544b38",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72d6e019a4c2511b77eae",
+      "version_id": "5a2e19bd1d760b747d3bc8714e065c566c2cf10a40b419b2eaf39879157bc70a",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72d6e019a4c23dfa87e9c",
+      "version_id": "4cbbb915314a6097459338a2da86235e44b44b390ad034339b7695f533508f8c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72d6e019a2d6a13230ddc",
+      "version_id": "258ab1b6cead5b1fd5682eea3f0eb981e061a8165e6365be3d3888b46fb4976c",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72aa4019a4c254fea065a",
+      "version_id": "de89b19d764a5ac5246023105423142ffa6aa5f2ea39fb0d4926612a0f0b0190",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72c4f019a2865d6067a9b",
+      "version_id": "2c606d9cadebcde0055842df5baa72f715f4ed6dcf0bc2a73866aafda5f7cad1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff80818199e72c4f019a7b39db3f16da",
+      "version_id": "4ff5d6bf68e853faf457fcc299f33ef2ec12ec679776360f89e13675844bf5c1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819aedd63e019b0744ee2736ff",
+      "version_id": "156d904da1d41a64b47fcc4a3718f33cfff12c23e2a99cc2cfaaa7bb74e7b654",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819aedd63e019b43b47cd742bb",
+      "version_id": "e8ade8b2bdb5dbc5a92ab712ee672b09825b8b6ec328da71ca41b9f7fb1f4ebc",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819c46f9bb019cf4b722a64c5a",
+      "version_id": "a0e01ff19b7c15a4e54a0776a705a074b80ebb0dc6b6efc8ac2bd892e085dbf1",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819aedd63e019b11a90e10005c",
+      "version_id": "040b832dee534134519daed899e73b94f1320efb953e2170deed7b2ae8f6a518",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819aedd759019b48c9a7fb0ee5",
+      "version_id": "48ecb2df8d8293441ac872a74d1145b232771b89cff0cbdb3b91c9bdfd17d2a2",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819aedd63e019b4e0e73e90eb0",
+      "version_id": "50923f67ce089f56d76e1d446fec6922e7cd8505ef8fdc6a4f8d206fb04dfc97",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819b697249019bc4885b332ea9",
+      "version_id": "73991d1af4f3e3a017568bd956e041a60a767422929b3f70342a7053fe0cf6c2",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819bdff260019be4a9df5e2275",
+      "version_id": "4f28d07baee23051ad3f638230e04717094afb3e47aa3d09692ed4b27b77013b",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819bdff260019be8b748454259",
+      "version_id": "6a8beddd6d7789d173dcb9c2f9171f57ab455f265d4eb63f5f3f43ec76389be5",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819cf9f396019dad94578a1d80",
+      "version_id": "0cdb39f3e6b82069b7a6fd3e0906546bee6a58d860a627ea6338040b063d5198",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819cf9f396019d6b19f14317fe",
+      "version_id": "111fe0d4642d5522d19e5d2a334bad88af32e8c7ba6dc43adb5fe4064432b284",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819dba0be4019dd80dda2d51c5",
+      "version_id": "c0248ba9a6fca4bc1f84578afee067345630ad8512ec1508935882ed15c98813",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819e48b3aa019e872b82b24c4b",
+      "version_id": "1ba92423b51d8fb8a9e1fcc4150d03806eb45cc43ab6f12a1f044f37f7020426",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819e48b44c019eee46da3b019a",
+      "version_id": "3fb06afa75fc16a56decd7bec1ae9089b771fe0dace63267f11d225f8ce534ea",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819f12cdb7019f3aa108f1424c",
+      "version_id": "cb4d51578b1860394a97d01aa449e9f81f7d062da6d70f8efea6145aa0a7dd00",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819fad31e2019fdb23c0334d03",
+      "version_id": "d3592819cedcc2544b853da89826bed3aceac5e42d12087b8e67d0d3dbbb48e7",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54a6401a01377d55b15b2",
+      "version_id": "3e46ea6c9388206c7ed1f64b49bdb238d0ab76f4bad2cd23f1a111fdbbd2e044",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff541ea01a040cf1be0516e",
+      "version_id": "622af40d1272b44b706f0145f1e0336e2203d1e151e15205dac7a648c32d9b43",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819fad3f6e019fda3a1e1f4534",
+      "version_id": "2d9c1b56c1e861855ccf44f4666a771399e841f9a88088bb10a399c5b9805b50",
+      "status": "excluded",
+      "reasons": [
+        "upstream_future"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54a6401a05ac81da71244",
+      "version_id": "6a2196dad3a51c58936b000ab8cc01205aa7c1bc15b26ac82a4fba3102effec8",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54a6401a047538ed6334e",
+      "version_id": "984e990a96da3d7251cdc4646c11a47645348761f295755c0303a5f702d1ab71",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54a6401a040fd57680354",
+      "version_id": "59f804b1f2d1b5733908e6d8f2a6b0bb84131cc7be5374a2c63936b1414fcb59",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff8081819ff54ab801a12ded273151b4",
+      "version_id": "6e8e83e365684bf56018980a22b78279c914f09826a4a7af2469ee047e142d67",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808181a0bc9b0a01a1427009d651d9",
+      "version_id": "aae0607f3d2f3338de6eb2ea9fdaf6865b467ac4af932ba700728c62259fe7be",
+      "status": "excluded",
+      "reasons": [
+        "upstream_future"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-1991-46",
+      "version_id": "3cdef6ba15329461252cc7acb5ec671085600ffccb2812281adfba5d3dc3344c",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-1990-4",
+      "version_id": "214b3b7c2d62cd69e036cf16f8bc00051858858b46608dd991fdfec64c6a262b",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-1994-50",
+      "version_id": "f71aad50ec5bd39dd2355cbf502d3cce2ef0f22baa0513d89baf5ecb8fabd4d0",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-1995-309",
+      "version_id": "b686c04f9f12ff998a7f8b2c088dcf6465b01311a61458cc99c9f896c28e1c3f",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-2003-12",
+      "version_id": "f0453c95523cbacbc60b2083726154e18f9a4410683f88dcedf5808af857d7b1",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-2005-12",
+      "version_id": "24763d0d636d8c3e8ac8fb12649826747ce4cb5129e04d81b495694594588e13",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-2008-3",
+      "version_id": "f14c6e2d3c48ee77c7db0ef1a9c87f8d558858a60d3601b66916d0059eea5566",
+      "status": "excluded",
+      "reasons": [
+        "upstream_repealed"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-2021-56",
+      "version_id": "e23451f4951f778532bedb6c34bb58271dfdeac8be36beb06913386de2bacde7",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "moe-norm-2021-4",
+      "version_id": "6c5e51eacb50533d461b28053f8d77e5aaadb47f88e55fc262ee92aab22642d9",
+      "status": "pending",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "mohrss-norm-2025-2",
+      "version_id": "2dd21b7aebf9969ec999fa649b0b993c54699ed82e058f9ba770845b28231d87",
+      "status": "approved",
+      "reasons": []
+    },
+    {
+      "upstream_id": "flk-ff808081774c7a3d0177716a15d11e36",
+      "version_id": "ee4caa7aadb68b3830c7556d82250845aaa0cfe9d5f94ce24a1f02f7543b58f2",
+      "status": "pending",
+      "reasons": [
+        "official_not_current",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081777d07c501777f42ee4c01ed",
+      "version_id": "ee6c28fd04ec627993e0cb490605e52820b61b2d1977036cf551e980783690b7",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808081774c7a3d0177709de6391a4e",
+      "version_id": "3f00bb65c1a6cab99cca0c9f81020335f6132c40e8d8ede7764915db4925d814",
+      "status": "pending",
+      "reasons": [
+        "official_not_current",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff808181799df6140179b08345562ab8",
+      "version_id": "0e3a922a21c5d4f8b349a34d868b51f5dbbda8dd196fae37dff3e5b16da22a45",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80818179f5da5e0179f9f63fe40c01",
+      "version_id": "40f81a73527076cd57bf47e33e320c8afccc53380a98299420535903402df832",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817b6471a2017b658442350075",
+      "version_id": "2cbc08c911956cb8380bc457932a7d0482e53d3dac699c0de0fbf2aec3990134",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081817dea9c18017dec5e28530214",
+      "version_id": "98566d883dccabeee4cec028e5cf911ce75e54713da5185f5620b16969e706f5",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff8081818d6a4639018f1a7759c47964",
+      "version_id": "e1b0af990a5c15764d6566e02cdf22829887f3687aeb7a87ca02583bd2eefaa8",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-ff80818191db10440191eb2614320909",
+      "version_id": "5dc5baf858a1ebfdb5ea3e7ce2d48b368d26c3a07eb24cd8fc0602628632b4ba",
+      "status": "pending",
+      "reasons": [
+        "attachment_inside_article",
+        "official_not_current",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "upstream_id": "flk-f77b02f59d8e4b2e8299e4bf37f8862f",
+      "version_id": "14ffa22fa5f4676d3b84cfb3238f44f35b1861da6f02dafcd6a96ba192c3051f",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "flk-1d874d94d8844ab3b9cddf41b496bf66",
+      "version_id": "30acc32f624f3379aa8ecac82072f858bfd8a0d28b97a0087b18e05ee4158283",
+      "status": "pending",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "upstream_id": "official-holiday-20241110",
+      "version_id": "4a889a42a42af07776a72273f3cbfdabbec691c16dfc2e16fe419b2cfc1a5fd4",
+      "status": "approved",
+      "reasons": []
+    }
+  ],
+  "stage2_files": {
+    "provisions.db": "774d0c4ffbd2a1cdd42aa44f44789f24b6a541e0a304ac5767c492da21976b46",
+    "storage.json": "da2a346210c0b46e5e358ea46ea0227e1848a8ccaeb07f6fae673551f277c8f2",
+    "pilot_audit.json": "51230e6a99798bc0bce45e0af1b19b7155482d66f600e9eb09835bf66166d32c",
+    "embedding_usage.jsonl": "02cd8678c24ca45ec86c277f7a909d878d11c18b185463b14d81cb8cba0a3723"
+  }
+}

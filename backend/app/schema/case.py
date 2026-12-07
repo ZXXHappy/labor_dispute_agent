@@ -16,6 +16,13 @@ class ArticleResponse(BaseModel):
     pages: list[int]
     start_page: int | None = None
     end_page: int | None = None
+    law_id: str | None = None
+    provision_id: str | None = None
+    source_url: str | None = None
+    region_level: str | None = None
+    province: str | None = None
+    city: str | None = None
+    unit_kind: str | None = None
 
 
 class ArticleSourceResponse(BaseModel):

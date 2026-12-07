@@ -9,7 +9,7 @@ from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
 from .config import Settings
 from .database import Database
 from .service.cases import CaseRepository, CaseService
-from .service.knowledge import KnowledgeBase
+from .service.knowledge import V4KnowledgeBase
 from .service.workflow import Analyzer
 from .service.blocking import BlockingIO
 
@@ -21,17 +21,20 @@ async def services(settings: Settings | None = None):
     async with AsyncExitStack() as stack:
         stack.push_async_callback(workers.aclose)
         await workers.run(settings.validate)
-        knowledge = await workers.run(KnowledgeBase, settings)
+        knowledge = await workers.run(V4KnowledgeBase, settings)
         stack.push_async_callback(workers.run, knowledge.close)
-        database = await workers.run(Database, settings.case_db_path)
-        stack.push_async_callback(workers.run, database.engine.dispose)
+        database = Database(settings)
+        stack.push_async_callback(database.engine.dispose)
+        await database.initialize()
         repository = CaseRepository(database)
-        await workers.run(repository.recover_incomplete_turns)
-        saver = await stack.enter_async_context(AsyncSqliteSaver.from_conn_string(str(settings.case_db_path)))
+        settings.checkpoint_db_path.parent.mkdir(parents=True, exist_ok=True)
+        saver = await stack.enter_async_context(AsyncSqliteSaver.from_conn_string(str(settings.checkpoint_db_path)))
         await saver.setup()
         http_client = await stack.enter_async_context(httpx.AsyncClient())
         await knowledge.aopen(workers, http_client)
         stack.push_async_callback(knowledge.aclose)
+        await knowledge.check_ready()
+        await repository.recover_incomplete_turns()
         analyzer = Analyzer(settings, knowledge, checkpointer=saver, workers=workers)
         stack.push_async_callback(analyzer.aclose)
         cases = CaseService(repository, analyzer, workers)

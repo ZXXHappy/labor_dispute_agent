@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364da140183b6b87f3a5b60",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364da140183b6b87f3a5b60",
+      "ossFile": {
+        "ossWordPath": "prod/20220525/4e2ee5c4e1f447409159e98d32fb54cd.docx",
+        "ossWordOfdPath": "prod/20220525/4e2ee5c4e1f447409159e98d32fb54cd.ofd",
+        "ossWordOfdSize": 224963,
+        "ossPdfPath": "prod/20220525/638b6ec793c44322850c8daa817eae88.pdf",
+        "ossPdfOfdPath": "prod/20220525/638b6ec793c44322850c8daa817eae88.ofd",
+        "ossPdfOfdSize": 941170
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818364da140183b6b87f3a5b60",
+          "title": "贵州省安全生产条例",
+          "gbrq": "2022-05-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161288e012b445b",
+          "title": "贵州省安全生产条例",
+          "gbrq": "2017-11-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181847fae550184a880048f098e",
+          "title": "黔常备〔2022〕10号--《贵州省安全生产条例修正案》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fac050184a87f1a8509b5",
+          "title": "黔常备〔2022〕10号--《贵州省安全生产条例修正案》法规文本",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fb0410184a880143a096d",
+          "title": "黔常备〔2022〕10号--《贵州省安全生产条例修正案》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fb0410184a88034360972",
+          "title": "黔常备〔2022〕10号--关于《贵州省安全生产条例修正案（草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fac050184a88024ce09cb",
+          "title": "黔常备〔2022〕10号--贵州省人民代表大会法制委员会关于《贵州省安全生产条例修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵州省人民代表大会常务委员会",
+      "gbrq": "2022-05-25",
+      "sxrq": "2022-06-01",
+      "title": "贵州省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0a62ddf55f6f926db052297d64629f5a86b38ba176108ed597a77cb593b35dc6"
+}

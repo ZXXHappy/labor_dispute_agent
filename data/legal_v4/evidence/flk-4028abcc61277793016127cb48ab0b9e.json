@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127cb48ab0b9e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127cb48ab0b9e",
+      "ossFile": {
+        "ossWordPath": "prod/20101203/33c14848d2204480b2588182bdc81bb3.doc",
+        "ossWordOfdPath": "prod/20101203/33c14848d2204480b2588182bdc81bb3.ofd",
+        "ossWordOfdSize": 139493,
+        "ossPdfPath": "prod/20101203/26833b349227447eadf95cf5c533e418.pdf",
+        "ossPdfOfdPath": "prod/20101203/26833b349227447eadf95cf5c533e418.ofd",
+        "ossPdfOfdSize": 256397
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "宁夏回族自治区人大常务委员会",
+      "gbrq": "2010-12-03",
+      "sxrq": "2011-02-01",
+      "title": "宁夏回族自治区企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9476def411d29956fc5e057ef69adc632044e203ccdda374cdee180d752714e8"
+}

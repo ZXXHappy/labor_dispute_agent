@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128232a126534",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128232a126534",
+      "ossFile": {
+        "ossWordPath": "prod/20161212/9e116f16f5b74793b7df179a59cb0ee5.docx",
+        "ossWordOfdPath": "prod/20161212/9e116f16f5b74793b7df179a59cb0ee5.ofd",
+        "ossWordOfdSize": 112004,
+        "ossPdfPath": "prod/20161212/29cfe74d3d69439dbdeba3492cc0a5ed.pdf",
+        "ossPdfOfdPath": "prod/20161212/29cfe74d3d69439dbdeba3492cc0a5ed.ofd",
+        "ossPdfOfdSize": 2529985
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "沈阳市人民代表大会常务委员会",
+      "gbrq": "2016-12-12",
+      "sxrq": null,
+      "title": "沈阳市劳动争议调解条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4f05bd21ae82f24db1fea375595d020bf8c83dd7852d5182f2db9fd513713729"
+}

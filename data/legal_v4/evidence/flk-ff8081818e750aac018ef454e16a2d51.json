@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818e750aac018ef454e16a2d51",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818e750aac018ef454e16a2d51",
+      "ossFile": {
+        "ossWordPath": "prod/20240319/1158afae17414ce0925e93afbf234f4c.docx",
+        "ossWordOfdPath": "prod/20240319/1158afae17414ce0925e93afbf234f4c.ofd",
+        "ossWordOfdSize": 205537,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a4639018ef9d24ba95f73",
+          "title": "青海省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018ef9d260136036",
+          "title": "关于《青海省安全生产条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018ef9d2873a5f7c",
+          "title": "青海省人大法制委员会关于《青海省安全生产条例（草案修改稿）》修改情况的汇报（书面）",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018ef9d2730c603a",
+          "title": "青海省人大法制委员会关于《青海省安全生产条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018ef9d29b3c5f7d",
+          "title": "青海省人大社会建设委员会关于《青海省安全生产条例（草案）》的审议意见（书面）",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "青海省人民代表大会常务委员会",
+      "gbrq": "2024-03-19",
+      "sxrq": "2024-05-01",
+      "title": "青海省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "79ff29c1248ec4cf7ea269e925ea69f7c7e4ff485329b777c81127a33a0e53c5"
+}

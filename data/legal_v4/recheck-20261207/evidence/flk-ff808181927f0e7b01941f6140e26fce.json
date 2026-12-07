@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b01941f6140e26fce",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b01941f6140e26fce",
+      "ossFile": {
+        "ossWordPath": "prod/20241127/25dd3f998a8149d7a9fca11111ccec14.docx",
+        "ossWordOfdPath": "prod/20241127/25dd3f998a8149d7a9fca11111ccec14.ofd",
+        "ossWordOfdSize": 145360,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b01941f6140e26fce",
+          "title": "吉林省劳动合同条例",
+          "gbrq": "2024-11-27",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161288ee19d452d",
+          "title": "吉林省劳动合同条例",
+          "gbrq": "2017-03-24",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081819440697201948d062c2f4156",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819440697201948d05a69b4146",
+          "title": "吉林省人民代表大会常务委员会关于修改和废止《吉林省无线电管理条例》等9部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01948d0602f40f0b",
+          "title": "草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01948d05eeaa0f07",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2024-11-27",
+      "sxrq": "2024-11-27",
+      "title": "吉林省劳动合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9ab68e346260c17b196aabaa88f53d8879ccdcd68aa2c0a7c59d9fce84e00b10"
+}

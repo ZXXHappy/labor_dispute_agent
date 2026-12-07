@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24da9e018c803caafa4829",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24da9e018c803caafa4829",
+      "ossFile": {
+        "ossWordPath": "prod/20231124/ca44e28ef9234bb5b642e89add35e57d.docx",
+        "ossWordOfdPath": "prod/20231124/ca44e28ef9234bb5b642e89add35e57d.ofd",
+        "ossWordOfdSize": 192074,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818c24da9e018c803caafa4829",
+          "title": "广西壮族自治区劳动人事争议调解仲裁条例 ",
+          "gbrq": "2023-11-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff80818179faa812017a175ed6c710fd",
+          "title": "广西壮族自治区劳动人事争议调解仲裁条例",
+          "gbrq": "2021-05-26",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c9108eb018d5a1b2d422ead",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b018e5b184e6d245a",
+          "title": "广西壮族自治区人民代表大会常务委员会关于修改《广西壮族自治区物业管理条例》等四件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018d5a1b241a4fc5",
+          "title": "自治区人民政府关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018d5a1b1b995220",
+          "title": "自治区人大法制委员会关于《关于修改〈广西壮族自治区物业管理条例〉等四件地方性法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广西壮族自治区人大常务委员会",
+      "gbrq": "2023-11-24",
+      "sxrq": "2023-11-24",
+      "title": "广西壮族自治区劳动人事争议调解仲裁条例 ",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f7f1bc210cf86c30a38d3dbe868324821c77375d97db2513d36a449c4869f7c6"
+}

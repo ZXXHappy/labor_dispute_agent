@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612823b5c565d9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612823b5c565d9",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/2a5b5a8ad4dd4ea5b38e77361d933281.docx",
+        "ossWordOfdPath": "prod/19700101/2a5b5a8ad4dd4ea5b38e77361d933281.ofd",
+        "ossWordOfdSize": 110678,
+        "ossPdfPath": "prod/19700101/02a6acf3c31e4aa18f24793028128de7.pdf",
+        "ossPdfOfdPath": "prod/19700101/02a6acf3c31e4aa18f24793028128de7.ofd",
+        "ossPdfOfdSize": 15944687
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "四川省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "四川省集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e11870948349d24eaf215d80b25940116a9a6ee5213e320cd8239009c6306884"
+}

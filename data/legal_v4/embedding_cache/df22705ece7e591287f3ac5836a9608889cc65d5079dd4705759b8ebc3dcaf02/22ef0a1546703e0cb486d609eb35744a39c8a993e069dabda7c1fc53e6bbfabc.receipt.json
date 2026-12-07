@@ -1,0 +1,16 @@
+{
+  "usage": [
+    {
+      "texts": 2,
+      "usage": {
+        "total_tokens": 1019
+      },
+      "request_id": "584811b7-79d6-9aa5-9f76-0ea0206f19a3"
+    }
+  ],
+  "seconds": 0.38667680002981797,
+  "chunk_ids": [
+    "76f1af5287d8a36eea36afa917d1373739a9553ffc226a2a0fc53a3d2eca1974",
+    "e87a45cb505969657774279d5cb58a73027dd1bd935d2b4213782deca28d3743"
+  ]
+}

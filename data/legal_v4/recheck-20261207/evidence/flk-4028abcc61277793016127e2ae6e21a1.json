@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e2ae6e21a1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e2ae6e21a1",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/eab065feb86243abb06bc6d4135ed06f.docx",
+        "ossWordOfdPath": "prod/19700101/eab065feb86243abb06bc6d4135ed06f.ofd",
+        "ossWordOfdSize": 120298,
+        "ossPdfPath": "prod/19700101/2c858e94b85e4a909ec9a1ad4c13a6c3.pdf",
+        "ossPdfOfdPath": "prod/19700101/2c858e94b85e4a909ec9a1ad4c13a6c3.ofd",
+        "ossPdfOfdSize": 7184969
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "西安市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "西安市外商投资企业和私人投资企业工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "3ad1063fd4b8f2379fbc4b20515f017183c3cb4785efac1c48b82d720478540c"
+}

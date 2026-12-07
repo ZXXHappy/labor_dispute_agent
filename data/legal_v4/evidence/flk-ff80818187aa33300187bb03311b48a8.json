@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818187aa33300187bb03311b48a8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818187aa33300187bb03311b48a8",
+      "ossFile": {
+        "ossWordPath": "prod/20230330/123ba83a0f824efcbf34f3a8bc647988.docx",
+        "ossWordOfdPath": "prod/20230330/123ba83a0f824efcbf34f3a8bc647988.ofd",
+        "ossWordOfdSize": 221064,
+        "ossPdfPath": "prod/20230330/62045e3a9f5f49839fd92d84f6358bf3.PDF",
+        "ossPdfOfdPath": "prod/20230330/62045e3a9f5f49839fd92d84f6358bf3.ofd",
+        "ossPdfOfdSize": 12499504
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818187aa33300187bb03311b48a8",
+          "title": "江苏省安全生产条例",
+          "gbrq": "2023-03-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127c790a2086a",
+          "title": "江苏省安全生产条例",
+          "gbrq": "2016-07-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818187217f6e0187c7d2b8dd4274",
+          "title": "江苏省安全生产条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818187aa32f90187c7d2ed9e07ba",
+          "title": "江苏省安全生产条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181865ee3360187c7d2c87378e0",
+          "title": "江苏省安全生产条例审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818187217f6e0187c7d2dd0a4278",
+          "title": "江苏省安全生产条例审议意见报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2023-03-30",
+      "sxrq": "2023-07-01",
+      "title": "江苏省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "7e6decc0a4060ee7f81a12b95467aef2fd7273c07ed66876146f64fed84a68bf"
+}

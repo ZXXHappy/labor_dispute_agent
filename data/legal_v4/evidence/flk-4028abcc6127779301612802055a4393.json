@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612802055a4393",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612802055a4393",
+      "ossFile": {
+        "ossWordPath": "prod/20091130/130a9e27a48742248fce965ee2749808.docx",
+        "ossWordOfdPath": "prod/20091130/130a9e27a48742248fce965ee2749808.ofd",
+        "ossWordOfdSize": 146522,
+        "ossPdfPath": "prod/20091130/e628d2b9b3ea4c9fae175452762800cc.pdf",
+        "ossPdfOfdPath": "prod/20091130/e628d2b9b3ea4c9fae175452762800cc.ofd",
+        "ossPdfOfdSize": 6189367
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2009-11-30",
+      "sxrq": null,
+      "title": "海南省集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f7f5e25634411fea31f3f030c9e37216d37ae5008ba4cdbe684dde833084c49c"
+}

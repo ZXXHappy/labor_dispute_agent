@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181907351a5019136090fa97733",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181907351a5019136090fa97733",
+      "ossFile": {
+        "ossWordPath": "prod/20240725/60728cf51dfb46f6bcd0e66ec4c30826.docx",
+        "ossWordOfdPath": "prod/20240725/60728cf51dfb46f6bcd0e66ec4c30826.ofd",
+        "ossWordOfdSize": 157208,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181907351a5019136090fa97733",
+          "title": "内蒙古自治区实施《中华人民共和国工会法》办法",
+          "gbrq": "2024-07-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161284ffa500fc6",
+          "title": "内蒙古自治区实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-08-02",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818d6a46390191c50b0ade751b",
+          "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第三十八号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a46390191c50b20de751e",
+          "title": "关于《内蒙古自治区实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b0191c50b4cd876d0",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区实施〈中华人民共和国工会法〉办法（修订草案修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818f197cf00191c50b377c7e76",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《内蒙古自治区实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2024-07-25",
+      "sxrq": "2024-09-01",
+      "title": "内蒙古自治区实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "59dab8f184a92bf0ab2df21da966e536327cedeba68975bdfae42d51a121326e"
+}

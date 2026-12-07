@@ -1,0 +1,33 @@
+{
+  "deleted_test_collection": "labor_law_v4_1024",
+  "deleted_test_files": [
+    "provisions.db",
+    "storage.json",
+    "pilot_audit.json"
+  ],
+  "preserved_receipts": "Original embedding_usage.jsonl and .receipt.json retained as superseded pilot accounting evidence; old vector arrays removed.",
+  "runtime_collection": "labor_law_v3_1024",
+  "remaining_collections": [
+    "timeout_demo_9d960a0398054ade9f26330de6b1781f",
+    "labor_law_v3_1024",
+    "timeout_demo_5c0f726b32f44c099b75a9336fc8a9f9"
+  ],
+  "deleted_superseded_test_vector_files": [
+    {
+      "file": "embedding_cache/df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02/22ef0a1546703e0cb486d609eb35744a39c8a993e069dabda7c1fc53e6bbfabc.npy",
+      "sha256": "745635f25dbc8a5ae1f304a0fbc29a6b71f7b9bee4dff24f59d39548186ab9a5"
+    },
+    {
+      "file": "embedding_cache/df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02/667cf65349a7a31521c9f58aeccc4e521e0342f5fbbd3ae4d0ca22d3d7d9c8c3.npy",
+      "sha256": "fe8855d2915671e208fede91dd6a15719ae464e7b515540384c2446eb39eb548"
+    },
+    {
+      "file": "embedding_cache/df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02/6b177c374d578d97687452f6f3cefe7b68e4068ac1383ca9fde7d9c4c7b8d762.npy",
+      "sha256": "ea1f27ed7f8cc187846b765d23f15a5f653e8680c4200710da6992fa83e89dca"
+    },
+    {
+      "file": "embedding_cache/df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02/a83b0cb72c51b9c32074797c86f83d8611623c47fcf9c9d8d7bae3533ac8e1d7.npy",
+      "sha256": "5b3a80e8e072bcd7a953b5e328f8ab88d8684df7e173a642fbb75609a965f339"
+    }
+  ]
+}

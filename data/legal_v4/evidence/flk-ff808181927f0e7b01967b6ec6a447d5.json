@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b01967b6ec6a447d5",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b01967b6ec6a447d5",
+      "ossFile": {
+        "ossWordPath": "prod/20250327/8ff64bb6ffbd49beb275fbb1715bcb8b.docx",
+        "ossWordOfdPath": "prod/20250327/8ff64bb6ffbd49beb275fbb1715bcb8b.ofd",
+        "ossWordOfdSize": 153572,
+        "ossPdfPath": "prod/20250327/516f48bf7c8d42f580aabe29a6a36080.PDF",
+        "ossPdfOfdPath": "prod/20250327/516f48bf7c8d42f580aabe29a6a36080.ofd",
+        "ossPdfOfdSize": 5810767
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818196673770019806f982ba7fb3",
+          "title": "江苏省人力资源市场条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818196673770019806f9c24b7fbb",
+          "title": "江苏省人力资源市场条例说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b4019806f99803791c",
+          "title": "江苏省人力资源市场条例审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818196673770019806f9ad2e7fb8",
+          "title": "江苏省人力资源市场条例审议意见报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2025-03-27",
+      "sxrq": "2025-05-01",
+      "title": "江苏省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "13077babff0fb9a42438fb54dcf0f15d85d7b04a9665596bc84b19f7d2e3e2b5"
+}

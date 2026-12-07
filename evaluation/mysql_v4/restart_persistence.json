@@ -1,0 +1,7 @@
+{
+  "before_and_after_equal": true,
+  "count": 881,
+  "sha256": "91cff50eb8b6d537161e0ad976a49fbe56658428ab119dde2e87bb6e9fa4531d",
+  "mysql_container_recreated": true,
+  "named_volume_preserved": true
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161283c39577ba8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161283c39577ba8",
+      "ossFile": {
+        "ossWordPath": "prod/20130115/c4be46b942ae40c0b6d1990acbd4d08e.docx",
+        "ossWordOfdPath": "prod/20130115/c4be46b942ae40c0b6d1990acbd4d08e.ofd",
+        "ossWordOfdSize": 161643,
+        "ossPdfPath": "prod/20130115/5e8327c7a69e4f02bf61b1ce1e8af929.PDF",
+        "ossPdfOfdPath": "prod/20130115/5e8327c7a69e4f02bf61b1ce1e8af929.ofd",
+        "ossPdfOfdSize": 3140490
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江苏省人民代表大会常务委员会",
+      "gbrq": "2013-01-15",
+      "sxrq": null,
+      "title": "江苏省劳动合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "bc9ec90a1052a41fb7e5727163edcaf46e2b0f32ab6c37a3c0d7c23794ad99b0"
+}

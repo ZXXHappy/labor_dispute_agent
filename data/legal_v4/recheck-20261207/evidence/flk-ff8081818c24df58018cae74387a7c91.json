@@ -1,0 +1,95 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24df58018cae74387a7c91",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24df58018cae74387a7c91",
+      "ossFile": {
+        "ossWordPath": "prod/20231124/3fe09455fd7848f1b2810b977a9bbbe6.docx",
+        "ossWordOfdPath": "prod/20231124/3fe09455fd7848f1b2810b977a9bbbe6.ofd",
+        "ossWordOfdSize": 103703,
+        "ossPdfPath": "prod/20231124/81aa95e32c954adfb9f242d4578a9828.pdf",
+        "ossPdfOfdPath": "prod/20231124/81aa95e32c954adfb9f242d4578a9828.ofd",
+        "ossPdfOfdSize": 746927
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818c24df58018cae74387a7c91",
+          "title": "抚顺市职工劳动权益保障条例",
+          "gbrq": "2023-11-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127fb6b593c55",
+          "title": "抚顺市职工劳动权益保障条例",
+          "gbrq": "2006-12-01",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce0ed018cafbb3c412ccb",
+          "title": "抚顺市职工劳动权益保障条例公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018cb06f02672d81",
+          "title": "抚顺市人大常委会关于修改《抚顺市职工劳动权益保障条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018cafbb221b2cd7",
+          "title": "抚顺市人大常委会关于修改《抚顺市职工劳动权益保障条例》的决定批准决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018cafbb2e882cdd",
+          "title": "关于《抚顺市职工劳动权益保障条例（修正案草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018cafbb2bb92cc4",
+          "title": "抚顺市人大法制委员会关于《抚顺市人大社会委员会关于提请审议〈关于《抚顺市职工劳动权益保障条例（修正案草案）〉的议案》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018cafbb3f4009ad",
+          "title": "抚顺市人大常委会关于修改《抚顺市职工劳动权益保障条例》的决定审查情况的说明 ",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "抚顺市人民代表大会常务委员会",
+      "gbrq": "2023-11-24",
+      "sxrq": "2023-11-24",
+      "title": "抚顺市职工劳动权益保障条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8b665d94e4e1e9e88cd44c49cc22349443666fc3268c2a26871843184f5a90ac"
+}

@@ -37,6 +37,7 @@ class FailingAnalyzer:
 
 async def test_case_not_found_is_the_only_case_404(client, tmp_path, blocking_io):
     repository = CaseRepository(Database(tmp_path / "cases.sqlite3"))
+    await repository.database.initialize()
     app.dependency_overrides[get_case_service] = lambda: CaseService(repository, object(), workers=blocking_io)
 
     missing_turn = (await client.post("/api/case-turns", json={"case_id": "missing", "message": "补充信息"}))
@@ -46,8 +47,9 @@ async def test_case_not_found_is_the_only_case_404(client, tmp_path, blocking_io
 
 
 async def test_workflow_key_error_is_internal_and_redacted(client, tmp_path, caplog, blocking_io, analyzer_factory):
-    settings = Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3")
-    repository = CaseRepository(Database(settings.case_db_path))
+    settings = Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3")
+    repository = CaseRepository(Database(settings.checkpoint_db_path))
+    await repository.database.initialize()
     analyzer = await analyzer_factory(settings, object())
 
     async def run_turn(_case_id, _message, **kwargs):
@@ -95,7 +97,7 @@ async def test_upstream_timeout_is_504(client, caplog, failure):
 
 
 async def test_llm_error_propagates_through_langgraph_to_http_handler(client, tmp_path, analyzer_factory):
-    settings = Settings(api_key="test-key", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3")
     analyzer = await analyzer_factory(settings, object())
 
     class FailingModel:
@@ -114,9 +116,10 @@ async def test_llm_error_propagates_through_langgraph_to_http_handler(client, tm
 
 async def test_database_error_is_500(client, tmp_path, caplog, blocking_io):
     database = Database(tmp_path / "cases.sqlite3")
+    await database.initialize()
     repository = CaseRepository(database)
-    with database.engine.begin() as connection:
-        connection.exec_driver_sql("DROP TABLE cases")
+    async with database.engine.begin() as connection:
+        await connection.exec_driver_sql("DROP TABLE cases")
     app.dependency_overrides[get_case_service] = lambda: CaseService(repository, object(), workers=blocking_io)
 
     with caplog.at_level(logging.ERROR, logger="backend.app.exceptions"):

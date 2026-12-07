@@ -1,0 +1,42 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181799df6140179b08345562ab8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181799df6140179b08345562ab8",
+      "ossFile": {
+        "ossWordPath": "prod/20201229/cf04d16dd43f4cb09bb060b08a285875.docx",
+        "ossWordOfdPath": "prod/20201229/cf04d16dd43f4cb09bb060b08a285875.ofd",
+        "ossWordOfdSize": 325200,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818179a8c7550179c04cd1742e68",
+          "title": "法释〔2020〕17号公告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "修改、废止的决定",
+      "zdjgName": "最高人民法院",
+      "gbrq": "2020-12-29",
+      "sxrq": "2021-01-01",
+      "title": "最高人民法院关于修改《最高人民法院关于在民事审判工作中适用〈中华人民共和国工会法〉若干问题的解释》等二十七件民事类司法解释的决定",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f0cfce2a1955b52f8a74ca6ed1775eee1a6ec2f8315fcf342e230281e1723680"
+}

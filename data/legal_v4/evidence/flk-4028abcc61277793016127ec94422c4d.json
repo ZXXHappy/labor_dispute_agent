@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127ec94422c4d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127ec94422c4d",
+      "ossFile": {
+        "ossWordPath": "prod/20061228/6208031f1b7d45b88437a6b484627650.docx",
+        "ossWordOfdPath": "prod/20061228/6208031f1b7d45b88437a6b484627650.ofd",
+        "ossWordOfdSize": 87727,
+        "ossPdfPath": "prod/20061228/0aa62b2da31645bf8ccf93e813bccd04.pdf",
+        "ossPdfOfdPath": "prod/20061228/0aa62b2da31645bf8ccf93e813bccd04.ofd",
+        "ossPdfOfdSize": 1911386
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "杭州市人民代表大会常务委员会",
+      "gbrq": "2006-12-28",
+      "sxrq": null,
+      "title": "杭州市工会劳动法律监督条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f710a7043da0b014f70dcfcbb3ef05b895e774deacf0871e87621f3f28a8ad68"
+}

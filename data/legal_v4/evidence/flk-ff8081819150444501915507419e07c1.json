@@ -1,0 +1,58 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819150444501915507419e07c1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819150444501915507419e07c1",
+      "ossFile": {
+        "ossWordPath": "prod/20240731/df51f95d7aee48ed9b6268b11cf4f19e.docx",
+        "ossWordOfdPath": "prod/20240731/df51f95d7aee48ed9b6268b11cf4f19e.ofd",
+        "ossWordOfdSize": 137843,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b0193049ce2756283",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193049cbcbc627c",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193049ccfd3627f",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广东省人民代表大会常务委员会",
+      "gbrq": "2024-07-31",
+      "sxrq": "2024-09-01",
+      "title": "广东省促进港澳青年在粤港澳大湾区内地九市就业创业条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8881621c3f4a8815ec1d69728fc214bdf21cd5fe72c03348275583a53b8febd3"
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181842c261c0184a8bd2b8d7a6f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181842c261c0184a8bd2b8d7a6f",
+      "ossFile": {
+        "ossWordPath": "prod/20220524/7a9a18222fb14d058ecbfb433ac46f2d.docx",
+        "ossWordOfdPath": "prod/20220524/7a9a18222fb14d058ecbfb433ac46f2d.ofd",
+        "ossWordOfdSize": 163983,
+        "ossPdfPath": "prod/20220524/601771a6d0ef4ec48debda09e45f13bb.pdf",
+        "ossPdfOfdPath": "prod/20220524/601771a6d0ef4ec48debda09e45f13bb.ofd",
+        "ossPdfOfdSize": 746505
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181842c261c0184a8bd2b8d7a6f",
+          "title": "上海市工会条例",
+          "gbrq": "2022-05-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161285bed7b1b3d",
+          "title": "上海市工会条例",
+          "gbrq": "2010-09-17",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818184cc7b200184f0202f18063b",
+          "title": "上海市人民代表大会常务委员会公告〔十五届〕第一百一十一号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7b200184f01f88a9062b",
+          "title": "上海市人民代表大会常务委员会关于修改《上海市工会条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc78660184f01f9d0b063b",
+          "title": "上海市人民代表大会常务委员会关于修改《上海市工会条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc7d4d0184f02040840645",
+          "title": "关于《上海市工会条例修正案（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818184cc78660184f020552c064c",
+          "title": "上海市人民代表大会法制委员会关于《上海市工会条例修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "上海市人民代表大会常务委员会",
+      "gbrq": "2022-05-24",
+      "sxrq": "2022-06-01",
+      "title": "上海市工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "f0a789413613e1aa0bb1f0959e9cc6d131e08bc81ce4ef3808df133d1d51783a"
+}

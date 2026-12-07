@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181907350630190818aa4d01d3a",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181907350630190818aa4d01d3a",
+      "ossFile": {
+        "ossWordPath": "prod/20240531/bacd84a4c8484dbbada289ed5d127c91.docx",
+        "ossWordOfdPath": "prod/20240531/bacd84a4c8484dbbada289ed5d127c91.ofd",
+        "ossWordOfdSize": 209755,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181907350630190818aa4d01d3a",
+          "title": "安徽省安全生产条例",
+          "gbrq": "2024-05-31",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161288ade114194",
+          "title": "安徽省安全生产条例",
+          "gbrq": "2017-10-09",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127c9180b09ef",
+          "title": "安徽省安全生产条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b019353009a012215",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193530084f02213",
+          "title": "关于《安徽省安全生产条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0193530070642211",
+          "title": "关于《安徽省安全生产条例（修订草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a019353005b13226f",
+          "title": "关于《安徽省安全生产条例（修订草案）》审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "安徽省人民代表大会常务委员会",
+      "gbrq": "2024-05-31",
+      "sxrq": "2024-07-01",
+      "title": "安徽省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "273353e930f886b3d6155b8f53000f848301175d24fe916e3cf352ea878a0dab"
+}

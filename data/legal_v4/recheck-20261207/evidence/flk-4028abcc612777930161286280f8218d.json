@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161286280f8218d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161286280f8218d",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/a1b0e0d8ea8b4d37acdb5fe558c5ba0d.docx",
+        "ossWordOfdPath": "prod/19700101/a1b0e0d8ea8b4d37acdb5fe558c5ba0d.ofd",
+        "ossWordOfdSize": 102160,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "福建省企业职工合法权益保障条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "7be0b87cd5a765dea2777e72fa40c5517bf71c87ecb63acefdeeb10340c097a6"
+}

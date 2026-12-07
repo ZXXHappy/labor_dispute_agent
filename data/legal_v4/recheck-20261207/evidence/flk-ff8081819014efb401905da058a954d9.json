@@ -1,0 +1,58 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819014efb401905da058a954d9",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819014efb401905da058a954d9",
+      "ossFile": {
+        "ossWordPath": "prod/20240531/ec309790e8ad49959a451fedd86426b7.docx",
+        "ossWordOfdPath": "prod/20240531/ec309790e8ad49959a451fedd86426b7.ofd",
+        "ossWordOfdSize": 203645,
+        "ossPdfPath": "prod/20240531/9d41acd836d447cea35d51121abd4738.pdf",
+        "ossPdfOfdPath": "prod/20240531/9d41acd836d447cea35d51121abd4738.ofd",
+        "ossPdfOfdSize": 3524987
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff80818191d66d8d019227e7b8451969",
+          "title": "浙江省就业促进条例（公告）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b0191981a102b641f",
+          "title": "浙江省就业促进条例（草案说明）",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a424b0191981a0961641c",
+          "title": "浙江省就业促进条例（审议结果报告）",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2024-05-31",
+      "sxrq": "2024-07-01",
+      "title": "浙江省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "1ce65b65dc58c1774ac2c5c807281f5d5205c443919e00bb91f3f21b3b1fa866"
+}

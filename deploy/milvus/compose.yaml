@@ -1,6 +1,36 @@
 # Based on Milvus' official Windows Docker Compose deployment.
 name: labor-dispute-milvus
 services:
+  mysql:
+    image: mysql:8.4@sha256:dda33f32f0a2dce4cdbf3ffc3ea4db2a99d8f3fa4f22ad41986995f5b9fa46e5
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+      MYSQL_DATABASE: ${LEGAL_MYSQL_DATABASE:-legal_knowledge}
+      MYSQL_USER: ${LEGAL_MYSQL_USER:?Set LEGAL_MYSQL_USER in .env}
+      MYSQL_PASSWORD: ${LEGAL_MYSQL_PASSWORD:?Set LEGAL_MYSQL_PASSWORD in .env}
+      BUSINESS_MYSQL_DATABASE: ${BUSINESS_MYSQL_DATABASE:-labor_business}
+      BUSINESS_MYSQL_USER: ${BUSINESS_MYSQL_USER:?Set BUSINESS_MYSQL_USER in .env}
+      BUSINESS_MYSQL_PASSWORD: ${BUSINESS_MYSQL_PASSWORD:?Set BUSINESS_MYSQL_PASSWORD in .env}
+      MYSQL_TEST_DATABASE: ${LEGAL_MYSQL_TEST_DATABASE:-legal_knowledge_test}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_as_cs
+      - --default-storage-engine=InnoDB
+      - --innodb-buffer-pool-size=256M
+      - --max-connections=100
+      - --max-allowed-packet=16M
+      - --skip-name-resolve
+    ports: ['127.0.0.1:${LEGAL_MYSQL_PORT:-13306}:3306']
+    volumes:
+      - mysql:/var/lib/mysql
+      - ../mysql/init-test-db.sh:/docker-entrypoint-initdb.d/20-test-db.sh:ro
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$$MYSQL_USER" "$$MYSQL_DATABASE" -e "SELECT 1" >/dev/null 2>&1']
+      interval: 10s
+      timeout: 5s
+      start_period: 60s
+      retries: 20
   etcd:
     image: quay.io/coreos/etcd:v3.5.25
     environment:
@@ -47,6 +77,7 @@ services:
       start_period: 90s
       retries: 10
 volumes:
+  mysql:
   etcd:
   minio:
   milvus:

@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181971b86bf01975e8d591e7271",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181971b86bf01975e8d591e7271",
+      "ossFile": {
+        "ossWordPath": "prod/20250528/c3a220a1214a44eb96c312d901d22d9a.docx",
+        "ossWordOfdPath": "prod/20250528/c3a220a1214a44eb96c312d901d22d9a.ofd",
+        "ossWordOfdSize": 169110,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181971b86bf01975e8d591e7271",
+          "title": "陕西省实施《中华人民共和国工会法》办法",
+          "gbrq": "2025-05-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc6127779301612836433c761d",
+          "title": "陕西省实施《中华人民共和国工会法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818196673770019777948ab12d82",
+          "title": "《陕西省实施〈中华人民共和国工会法〉办法》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181966737700197779475322d7f",
+          "title": "《陕西省实施〈中华人民共和国工会法〉办法》草案说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818196673770019777945c462d7a",
+          "title": "《陕西省实施〈中华人民共和国工会法〉办法》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181971552b401977794461326a1",
+          "title": "《陕西省实施〈中华人民共和国工会法〉办法》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2025-05-28",
+      "sxrq": "2025-07-01",
+      "title": "陕西省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "42e199a3af5230fb00abbdc7c7cbec24c2b106b52a1ed1d187a4a124bef7ca12"
+}

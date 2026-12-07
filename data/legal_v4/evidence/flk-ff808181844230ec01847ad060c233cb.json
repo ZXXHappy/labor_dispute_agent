@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181844230ec01847ad060c233cb",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181844230ec01847ad060c233cb",
+      "ossFile": {
+        "ossWordPath": "prod/20220930/2386d1eea5414af6939ad68d0cf87985.docx",
+        "ossWordOfdPath": "prod/20220930/2386d1eea5414af6939ad68d0cf87985.ofd",
+        "ossWordOfdSize": 165992,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181847fac0501849e8cb02e05b2",
+          "title": "河南省第十三届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fae5501849e8c8d8b0579",
+          "title": "关于《河南省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fac0501849e8c7df105a8",
+          "title": "关于《河南省人力资源市场条例（草案）》审议修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181847fb04101849e8c6940058f",
+          "title": "关于《河南省人力资源市场条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2022-09-30",
+      "sxrq": "2023-01-01",
+      "title": "河南省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "55de78381d9ae857dc5a2d3ddb4f8619fe82a182cd8f80cd352c77062fd8a635"
+}

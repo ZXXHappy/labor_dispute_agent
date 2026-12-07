@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128150b7455b8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128150b7455b8",
+      "ossFile": {
+        "ossWordPath": "prod/19981130/a99c4a1434e04a73a4d7aa03ee8386f5.doc",
+        "ossWordOfdPath": "prod/19981130/a99c4a1434e04a73a4d7aa03ee8386f5.ofd",
+        "ossWordOfdSize": 98315,
+        "ossPdfPath": "prod/19981130/e6c656256b4748aba717e44474f396ec.pdf",
+        "ossPdfOfdPath": "prod/19981130/e6c656256b4748aba717e44474f396ec.ofd",
+        "ossPdfOfdSize": 164634
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "1998-11-30",
+      "sxrq": "1999-01-01",
+      "title": "山西省企业集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "aad4986131d98b69c713a961aeda822625c7b27ae8dc097674207b22534156f7"
+}

@@ -1,0 +1,135 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817f214a63017f24b619d11d24",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817f214a63017f24b619d11d24",
+      "ossFile": {
+        "ossWordPath": "prod/20220121/6b6fd01c4936430696777355c71612f0.docx",
+        "ossWordOfdPath": "prod/20220121/6b6fd01c4936430696777355c71612f0.ofd",
+        "ossWordOfdSize": 148395,
+        "ossPdfPath": "prod/20220121/f9d4c84c29e843238fe7a221ad7d48ee.pdf",
+        "ossPdfOfdPath": "prod/20220121/f9d4c84c29e843238fe7a221ad7d48ee.ofd",
+        "ossPdfOfdSize": 3724215
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817f214a63017f24b619d11d24",
+          "title": "青岛市劳动保障监察条例",
+          "gbrq": "2022-01-21",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127ea300b29a5",
+          "title": "青岛市劳动保障监察条例",
+          "gbrq": "2011-09-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817f25e032017f39cf275606a0",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f25e032017f39ce2eac069e",
+          "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181865ee3360186d551796323c8",
+          "title": "青岛市人民代表大会常务委员会关于修改《青岛市民用建筑节能条例》等四件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072c99017f39de381a230f",
+          "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定》的决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072c99017f39de3761230e",
+          "title": "山东省人民代表大会常务委员会关于批准《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定》的决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072a2e017f39dc3f3e194b",
+          "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》《关于废止〈青岛市住房公积金管理实施办法〉的议案》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072a2e017f39dc63c5194c",
+          "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》《关于废止〈青岛市住房公积金管理实施办法〉的议案》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072a2e017f39df067a195a",
+          "title": "关于《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072c99017f39df07e42313",
+          "title": "关于《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f072c99017f39e0d3ca2314",
+          "title": "关于《青岛市人民代表大会常务委员会关于修改〈青岛市民用建筑节能条例〉等四件地方性法规的决定（草案）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817f25e032017f39dd4d6706a6",
+          "title": "关于《〈青岛市民用建筑节能条例〉等五件地方性法规修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "青岛市人民代表大会常务委员会",
+      "gbrq": "2022-01-21",
+      "sxrq": "2022-01-21",
+      "title": "青岛市劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "81a3488cb5573e92f1ef110b45ec4bf1b532521c945e0297a8dcee829c03e416"
+}

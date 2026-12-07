@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f127601964802c7d920fd",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f127601964802c7d920fd",
+      "ossFile": {
+        "ossWordPath": "prod/20250320/25a13c4ee93941c4befd19a13e843d95.docx",
+        "ossWordOfdPath": "prod/20250320/25a13c4ee93941c4befd19a13e843d95.ofd",
+        "ossWordOfdSize": 157207,
+        "ossPdfPath": "prod/20250320/177bc7924cff4b1abaaae23952fe8b93.pdf",
+        "ossPdfOfdPath": "prod/20250320/177bc7924cff4b1abaaae23952fe8b93.ofd",
+        "ossPdfOfdSize": 3507784
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f127601964802c7d920fd",
+          "title": "山东省实施《中华人民共和国工会法》办法",
+          "gbrq": "2025-03-20",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161283f39da7eb4",
+          "title": "山东省实施《中华人民共和国工会法》办法",
+          "gbrq": "2003-11-28",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff80818195b110130196669a0058314e",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1101301966699da1e3146",
+          "title": "关于《山东省实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818195b1101301966699c5e53142",
+          "title": "山东省人大法制委员会关于《山东省实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山东省人民代表大会常务委员会",
+      "gbrq": "2025-03-20",
+      "sxrq": "2025-05-01",
+      "title": "山东省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c60bd11fd939c7c71e6e144667d3d3cf4754d3112cc9568122e8e472d9734d78"
+}

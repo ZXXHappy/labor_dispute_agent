@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818c24e05b018c80c03893104b",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818c24e05b018c80c03893104b",
+      "ossFile": {
+        "ossWordPath": "prod/20231129/010031d14ebf4986b7f257cea52732bf.docx",
+        "ossWordOfdPath": "prod/20231129/010031d14ebf4986b7f257cea52732bf.ofd",
+        "ossWordOfdSize": 165186,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818c24e05b018c80c03893104b",
+          "title": "西藏自治区实施《中华人民共和国工会法》办法",
+          "gbrq": "2023-11-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816ea719d7016eac3085bc24e8",
+          "title": "西藏自治区实施《中华人民共和国工会法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818c3ce0ed018d35a1134b013c",
+          "title": "西藏自治区人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018d35a107215f1f",
+          "title": "关于《西藏自治区实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018d35a104810135",
+          "title": "西藏自治区人民代表大会法制委员会关于《西藏自治区实施〈中华人民共和国工会法〉办法（修订草案）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce31f018d35a0fd590288",
+          "title": "西藏自治区人民代表大会法制委员关于《西藏自治区实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c9108eb018d35a115ea5f25",
+          "title": "西藏自治区人民代表大会社会建设委员会关于提请审议《西藏自治区实施〈中华人民共和国工会法〉办法（修订草案）》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "西藏自治区人民代表大会常务委员会",
+      "gbrq": "2023-11-29",
+      "sxrq": "2024-02-01",
+      "title": "西藏自治区实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "90830935d4f1d1a03e88b1bd7546c6ffa971c46584a2432341e6fabd356c7ed5"
+}

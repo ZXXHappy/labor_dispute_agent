@@ -1,0 +1,99 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f09310193f2640f913ace",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f09310193f2640f913ace",
+      "ossFile": {
+        "ossWordPath": "prod/20241129/1344cb9f8f0b4b02ac839c51da870e54.docx",
+        "ossWordOfdPath": "prod/20241129/1344cb9f8f0b4b02ac839c51da870e54.ofd",
+        "ossWordOfdSize": 151129,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f09310193f2640f913ace",
+          "title": "湖南省劳动保障监察条例",
+          "gbrq": "2024-11-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff80818181d821ec0181f6a9c49d5e46",
+          "title": "湖南省劳动保障监察条例",
+          "gbrq": "2022-05-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "ff8081817b9fa115017bbda6e1a87d60",
+          "title": "湖南省劳动保障监察条例",
+          "gbrq": "2021-03-31",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016128644c83233f",
+          "title": "湖南省劳动保障监察条例",
+          "gbrq": "2012-03-31",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "33ca23781d6941069d9794d189df796e",
+          "title": "湖南省第十四届人民代表大会常务委员会公告(第40号)",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "4628798d43d24d1686a915259a796d6a",
+          "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "6e2ec059f85545e8935bf665738e58c6",
+          "title": "湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "c7ce107d14e24b86a6be72b1e0e3e818",
+          "title": "关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "79212fe36dd0454e9abd6f2d604d99b2",
+          "title": "湖南省人民代表大会法制委员会关于《湖南省人民代表大会常务委员会关于废止、修改部分地方性法规的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2024-11-29",
+      "sxrq": "2024-11-29",
+      "title": "湖南省劳动保障监察条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "b9c2f8e8e449905180d5d11231fc568f775bef048b9e35d2461782a47311d6ab"
+}

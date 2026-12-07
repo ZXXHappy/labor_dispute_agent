@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161288a196040db",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161288a196040db",
+      "ossFile": {
+        "ossWordPath": "prod/20160330/d12b2b2e61614706a7cdf539064f70f5.docx",
+        "ossWordOfdPath": "prod/20160330/d12b2b2e61614706a7cdf539064f70f5.ofd",
+        "ossWordOfdSize": 161483,
+        "ossPdfPath": "prod/20160330/445f8d920a394c6cb008b8c8bd289f0f.pdf",
+        "ossPdfOfdPath": "prod/20160330/445f8d920a394c6cb008b8c8bd289f0f.ofd",
+        "ossPdfOfdSize": 7464683
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山东省人民代表大会常务委员会",
+      "gbrq": "2016-03-30",
+      "sxrq": null,
+      "title": "山东省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e3dcd664707108ad9fbd5abf573090789dc9c51268a68a1cb1816b6024f6add3"
+}

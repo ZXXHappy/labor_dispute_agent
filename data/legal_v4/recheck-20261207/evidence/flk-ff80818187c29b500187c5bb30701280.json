@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818187c29b500187c5bb30701280",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818187c29b500187c5bb30701280",
+      "ossFile": {
+        "ossWordPath": "prod/20230330/b04b6c92a7b4410ebb0cb58126d92a50.docx",
+        "ossWordOfdPath": "prod/20230330/b04b6c92a7b4410ebb0cb58126d92a50.ofd",
+        "ossWordOfdSize": 213973,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818187c29b500187c5bb30701280",
+          "title": "河南省安全生产条例",
+          "gbrq": "2023-03-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "2c90e5bb6a291f86016bbaa3ada12d50",
+          "title": "河南省安全生产条例",
+          "gbrq": "2019-06-06",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818808eb22018898c2b5f53d33",
+          "title": "河南省第十四届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808eb22018898c1ff093d20",
+          "title": "河南省人民代表大会常务委员会关于修改《河南省安全生产条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808ea8d018898c28f693e67",
+          "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省安全生产条例〉的决定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818808ed55018898c27cd63d8c",
+          "title": "关于《河南省人民代表大会常务委员会关于修改〈河南省安全生产条例〉的决定（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2023-03-30",
+      "sxrq": "2023-03-30",
+      "title": "河南省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "57d56b1102672a635569191d4e2f0900a9b22a24a6509c103c31cb6c9c510931"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161285e9b3a1dd0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161285e9b3a1dd0",
+      "ossFile": {
+        "ossWordPath": "prod/20070330/8b92f57f3b904c2188d2809267453be4.doc",
+        "ossWordOfdPath": "prod/20070330/8b92f57f3b904c2188d2809267453be4.ofd",
+        "ossWordOfdSize": 141403,
+        "ossPdfPath": "prod/20070330/8dbf7f8f7afc4cf4989875d988668ce4.pdf",
+        "ossPdfOfdPath": "prod/20070330/8dbf7f8f7afc4cf4989875d988668ce4.ofd",
+        "ossPdfOfdSize": 150040
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2007-03-30",
+      "sxrq": null,
+      "title": "山西省农民工权益保护条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0bb3409fb0771caf877c3b9d989f3157d0d763526284d1f813f202db1c8edb82"
+}

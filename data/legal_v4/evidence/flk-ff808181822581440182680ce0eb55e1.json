@@ -1,0 +1,71 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181822581440182680ce0eb55e1",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181822581440182680ce0eb55e1",
+      "ossFile": {
+        "ossWordPath": "prod/20220729/c78ac9548f854c34a90587dab1283a22.doc",
+        "ossWordOfdPath": "prod/20220729/c78ac9548f854c34a90587dab1283a22.ofd",
+        "ossWordOfdSize": 122459,
+        "ossPdfPath": "prod/20220729/d48134aeac3e49e4bd4ca86dd9677fbe.pdf",
+        "ossPdfOfdPath": "prod/20220729/d48134aeac3e49e4bd4ca86dd9677fbe.ofd",
+        "ossPdfOfdSize": 1553106
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181822581440182680ce0eb55e1",
+          "title": "浙江省失业保险条例",
+          "gbrq": "2022-07-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127f721113798",
+          "title": "浙江省失业保险条例",
+          "gbrq": "2003-09-04",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181835fb114018363fdb68602e4",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省失业保险条例》的决定（公告）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb114018363fd52ee02d4",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省失业保险条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb114018363fd9dbc02de",
+          "title": "浙江省人民代表大会常务委员会关于修改《浙江省失业保险条例》的决定（草案说明）",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2022-07-29",
+      "sxrq": "2022-08-01",
+      "title": "浙江省失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d05efc5238e4cc2074825a97ad666f1944815cf975763a13da1d0ed79df398a9"
+}

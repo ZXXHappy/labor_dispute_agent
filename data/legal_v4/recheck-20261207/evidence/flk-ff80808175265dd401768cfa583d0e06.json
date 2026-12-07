@@ -1,0 +1,98 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808175265dd401768cfa583d0e06",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808175265dd401768cfa583d0e06",
+      "ossFile": {
+        "ossWordPath": "prod/20201127/4bab336b74594c6c984d0e2fd05b9e6b.doc",
+        "ossWordOfdPath": "prod/20201127/4bab336b74594c6c984d0e2fd05b9e6b.ofd",
+        "ossWordOfdSize": 138327,
+        "ossPdfPath": "prod/20201127/fa34ae8fb066486299b1635d1f612763.pdf",
+        "ossPdfOfdPath": "prod/20201127/fa34ae8fb066486299b1635d1f612763.ofd",
+        "ossPdfOfdSize": 3871199
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081818234ccb5018248e40e0d092d",
+          "title": "湖北省人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818214c2ea018248e4885328eb",
+          "title": "关于《湖北省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818214c2ea018248e49aea28ee",
+          "title": "关于《湖北省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818214c2ea018248e46df628e8",
+          "title": "湖北省人民代表大会法制委员会关于《湖北省人力资源市场条例（草案二审稿）》修改情况的说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818214c2ea018248e4314b28e5",
+          "title": "湖北省人民代表大会社会建设委员会关于《湖北省人力资源市场条例（草案）》的审议意见",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818234ccb5018248e4542c0931",
+          "title": "湖北省人民代表大会法制委员会关于《湖北省人力资源市场条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818234ccb5018248e4ac7b093b",
+          "title": "湖北省人民政府关于提请审议《湖北省人力资源市场条例（草案）》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818214c2ea018248e4bf7028f4",
+          "title": "湖北省人民政府关于提请审议《湖北省人力资源市场条例（草案）》的议案",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖北省人民代表大会常务委员会",
+      "gbrq": "2020-11-27",
+      "sxrq": "2021-03-01",
+      "title": "湖北省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "233fa14d735b999353c9fffc39a78dc94996c493c8f2d194526420129bba217f"
+}

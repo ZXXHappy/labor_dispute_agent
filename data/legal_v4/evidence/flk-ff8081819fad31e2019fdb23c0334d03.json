@@ -1,0 +1,101 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819fad31e2019fdb23c0334d03",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819fad31e2019fdb23c0334d03",
+      "ossFile": {
+        "ossWordPath": "prod/20260729/91f634a16a894e47874bfee4eb317df8.docx",
+        "ossWordOfdPath": "prod/20260729/91f634a16a894e47874bfee4eb317df8.ofd",
+        "ossWordOfdSize": 117069,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819fad31e2019fdb23c0334d03",
+          "title": "海南省城镇从业人员生育保险条例",
+          "gbrq": "2026-07-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817fd9862501800329c5e07dac",
+          "title": "海南省城镇从业人员生育保险条例",
+          "gbrq": "2022-03-25",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161286a08b5289a",
+          "title": "海南省城镇从业人员生育保险条例",
+          "gbrq": "2011-09-28",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "9124d9fd19bd435aa91e57b8f556a0c7",
+          "title": "公告（海南省人民代表大会常务委员会关于修改《海南省城镇从业人员生育保险条例》的决定）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "cbd80a983859482cbf44c8573d5688a1",
+          "title": "海南省人民代表大会常务委员会关于修改《海南省城镇从业人员生育保险条例》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "2a2e606b03914f65acb5e8ebd2f27537",
+          "title": "关于《海南省城镇从业人员生育保险条例（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "06187bf2395f4486b1eab6025af258dc",
+          "title": "海南省人大法制委员会关于《海南省人民代表大会常务委员会关于修改〈海南省城镇从业人员生育保险条例〉的决定（草案）》修改意见的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ba0ad07387e1480493dfae3fd286143b",
+          "title": "海南省人大法制委员会关于《海南省城镇从业人员生育保险条例（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "62a76d4ea37f4048be550fb3424298ba",
+          "title": "海南省人大社会建设委员会关于《海南省城镇从业人员生育保险条例（修正草案）》的审查意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2026-07-29",
+      "sxrq": "2026-07-29",
+      "title": "海南省城镇从业人员生育保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "0e2f834efbe9c7535a5f89eb5a7efbc1f34506c29031dae6f157e332dfc3bd4d"
+}

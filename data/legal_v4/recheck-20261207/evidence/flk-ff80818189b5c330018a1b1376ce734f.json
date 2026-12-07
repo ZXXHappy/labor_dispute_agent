@@ -1,0 +1,91 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818189b5c330018a1b1376ce734f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818189b5c330018a1b1376ce734f",
+      "ossFile": {
+        "ossWordPath": "prod/20230731/0bb2db2d104d42a8ac68895744f24817.docx",
+        "ossWordOfdPath": "prod/20230731/0bb2db2d104d42a8ac68895744f24817.ofd",
+        "ossWordOfdSize": 132772,
+        "ossPdfPath": "prod/20230731/93bf70a918f24c65af62cfe2ba7a452c.pdf",
+        "ossPdfOfdPath": "prod/20230731/93bf70a918f24c65af62cfe2ba7a452c.ofd",
+        "ossPdfOfdSize": 713494
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818189b5c330018a1b1376ce734f",
+          "title": "辽宁省实施《中华人民共和国工会法》规定",
+          "gbrq": "2023-07-31",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff80808176d5cbce0176d66dc1e80192",
+          "title": "辽宁省实施《中华人民共和国工会法》规定",
+          "gbrq": "2020-11-25",
+          "highLight": false
+        },
+        {
+          "bbbs": "ff8080816fbc57c10171065ee3eb7740",
+          "title": "辽宁省实施《中华人民共和国工会法》规定",
+          "gbrq": "2019-09-27",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc612777930161286eef4a2d1f",
+          "title": "辽宁省实施《中华人民共和国工会法》规定",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818a21dc13018b5bf5ce281418",
+          "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818c3ce0ed018c57e4822007a2",
+          "title": "辽宁省人民代表大会常务委员会关于修改《辽宁省节约能源条例》等七部地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018b5bf5a9ba14de",
+          "title": "关于《辽宁省娱乐饮食服务场所治安管理条例》等七部地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21dc13018b5bf595321410",
+          "title": "关于修改《辽宁省节约能源条例》等七部地方性法规修正案（草案）审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": "2023-07-31",
+      "sxrq": "2023-07-31",
+      "title": "辽宁省实施《中华人民共和国工会法》规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "2b1c5bc010833124de2895e05a6ff8b1bb2a4bc3274838c0470d0c5ceb79f2e7"
+}

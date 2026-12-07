@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612846fc8c0618",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612846fc8c0618",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/35b2fd8d222d49039281d62aaa98ff20.docx",
+        "ossWordOfdPath": "prod/19700101/35b2fd8d222d49039281d62aaa98ff20.ofd",
+        "ossWordOfdSize": 113251,
+        "ossPdfPath": "prod/19700101/f0a4b90257e2425d81e80a9bb3a793a8.pdf",
+        "ossPdfOfdPath": "prod/19700101/f0a4b90257e2425d81e80a9bb3a793a8.ofd",
+        "ossPdfOfdSize": 1411975
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "云南省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "云南省劳动就业条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6efacaea80b6dbe8853df51484659a1d1c1a019f243b7c570de85d37a823e5e5"
+}

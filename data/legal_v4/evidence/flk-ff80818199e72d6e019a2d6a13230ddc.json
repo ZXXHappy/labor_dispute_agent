@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818199e72d6e019a2d6a13230ddc",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818199e72d6e019a2d6a13230ddc",
+      "ossFile": {
+        "ossWordPath": "prod/20250930/c3a23b425879418991ae841c24dec144.docx",
+        "ossWordOfdPath": "prod/20250930/c3a23b425879418991ae841c24dec144.ofd",
+        "ossWordOfdSize": 103687,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818199e72d6e019a2d6a13230ddc",
+          "title": "内蒙古自治区公司职工董事职工监事条例",
+          "gbrq": "2025-09-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127e029451f17",
+          "title": "内蒙古自治区公司职工董事职工监事条例",
+          "gbrq": "2006-09-29",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081819a4dd06d019a57f8337c0b3c",
+          "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第七十一号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57f7fffc0b04",
+          "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公司职工董事职工监事条例》等4件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57f828330b30",
+          "title": "关于《〈内蒙古自治区公司职工董事职工监事条例〉等4件地方性法规(修正草案)》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57f822f90b2a",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区公司职工董事职工监事条例〉等4件地方性法规（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2025-09-30",
+      "sxrq": "2025-12-01",
+      "title": "内蒙古自治区公司职工董事职工监事条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "de54a86467112a658b6b38b1da84b22f5fd33bb76e453047edc66372d9938553"
+}

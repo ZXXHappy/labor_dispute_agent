@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127c708ff07df",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127c708ff07df",
+      "ossFile": {
+        "ossWordPath": "prod/20020526/584fe2fbe2fd4ac0b765f5897c6a251c.docx",
+        "ossWordOfdPath": "prod/20020526/584fe2fbe2fd4ac0b765f5897c6a251c.ofd",
+        "ossWordOfdSize": 102877,
+        "ossPdfPath": "prod/20020526/dbd630a934c945db95079f85d2af448d.pdf",
+        "ossPdfOfdPath": "prod/20020526/dbd630a934c945db95079f85d2af448d.ofd",
+        "ossPdfOfdSize": 171868
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵州省人民代表大会常务委员会",
+      "gbrq": "2002-05-26",
+      "sxrq": null,
+      "title": "贵州省企业集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "819d0e3b6f2e8c2d6cd7d1c9679346ae2768e46ebfa18a537a9eb36fcbee6490"
+}

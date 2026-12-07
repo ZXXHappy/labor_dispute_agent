@@ -1,0 +1,38 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818179f5da5e0179f9f63fe40c01",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818179f5da5e0179f9f63fe40c01",
+      "ossFile": {
+        "ossWordPath": "prod/20210610/be9e361b1b584be4ab48af13c698dc8c.docx",
+        "ossWordOfdPath": "prod/20210610/be9e361b1b584be4ab48af13c698dc8c.ofd",
+        "ossWordOfdSize": 166045,
+        "ossPdfPath": "prod/20210610/5042938dbb03417b9de78603080175a0.pdf",
+        "ossPdfOfdPath": "prod/20210610/5042938dbb03417b9de78603080175a0.ofd",
+        "ossPdfOfdSize": 883433
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": [
+        {
+          "bbbs": "2c909fdd678bf17901678bf76e990735",
+          "title": "中华人民共和国安全生产法"
+        }
+      ],
+      "flxz": "修改、废止的决定",
+      "zdjgName": "全国人民代表大会常务委员会",
+      "gbrq": "2021-06-10",
+      "sxrq": "2021-09-01",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国安全生产法》的决定",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9ca6773417eff20e7afdf591c6fce1ecbeb3106f2a5c5cc943a109632c0333e8"
+}

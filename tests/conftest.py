@@ -12,6 +12,20 @@ from backend.app.service.knowledge import KnowledgeBase
 from backend.app.service.workflow import Analyzer
 
 
+@pytest.fixture(autouse=True)
+async def close_business_engines(monkeypatch):
+    from backend.app.database import Database
+    created = []
+    original = Database.__init__
+    def tracked(self, *args, **kwargs):
+        original(self, *args, **kwargs)
+        created.append(self.engine)
+    monkeypatch.setattr(Database, "__init__", tracked)
+    yield
+    for engine in created:
+        await engine.dispose()
+
+
 @pytest.fixture
 async def blocking_io():
     pool = BlockingIO(4)
@@ -25,8 +39,8 @@ async def blocking_io():
 async def analyzer_factory(blocking_io):
     async with AsyncExitStack() as stack:
         async def create(settings, knowledge, mcp_client=None):
-            settings.case_db_path.parent.mkdir(parents=True, exist_ok=True)
-            saver = await stack.enter_async_context(AsyncSqliteSaver.from_conn_string(str(settings.case_db_path)))
+            settings.checkpoint_db_path.parent.mkdir(parents=True, exist_ok=True)
+            saver = await stack.enter_async_context(AsyncSqliteSaver.from_conn_string(str(settings.checkpoint_db_path)))
             await saver.setup()
             if isinstance(knowledge, KnowledgeBase):
                 http = await stack.enter_async_context(httpx.AsyncClient())

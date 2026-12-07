@@ -1,0 +1,156 @@
+{
+  "unknown": {
+    "actual_scopes": [
+      [
+        "national",
+        "",
+        ""
+      ]
+    ],
+    "entities": 642,
+    "expected_scopes_exact": true
+  },
+  "province": {
+    "actual_scopes": [
+      [
+        "national",
+        "",
+        ""
+      ],
+      [
+        "provincial",
+        "广东省",
+        ""
+      ]
+    ],
+    "entities": 710,
+    "expected_scopes_exact": true
+  },
+  "shenzhen": {
+    "actual_scopes": [
+      [
+        "municipal",
+        "广东省",
+        "深圳市"
+      ],
+      [
+        "national",
+        "",
+        ""
+      ],
+      [
+        "provincial",
+        "广东省",
+        ""
+      ]
+    ],
+    "entities": 770,
+    "expected_scopes_exact": true
+  },
+  "guangzhou": {
+    "actual_scopes": [
+      [
+        "municipal",
+        "广东省",
+        "广州市"
+      ],
+      [
+        "national",
+        "",
+        ""
+      ],
+      [
+        "provincial",
+        "广东省",
+        ""
+      ]
+    ],
+    "entities": 745,
+    "expected_scopes_exact": true
+  },
+  "real_dense_and_bm25": {
+    "dense_ids": [
+      "ca91d9724b8479d6325cc527016fb3d8c5a4fe38bd3de20e0d9b0e451f8bd1f0",
+      "12b19e383fe9cddc6fdef26dd694e3d2f0cef90318b969ae498e21a97252a152",
+      "8ade67f5bbcf06082305afafd2f5322b71c6bb4148746c6d6f2bf483dd96a2ba",
+      "c8c7b934c560e272e682135dab3757090790e35235d0f530594eb025d2d11ab6",
+      "fd207c7f430098d8ed852b842fb1e2bb510df24d0ee02ad87fb58f8512c4f246",
+      "8152b2285af9550e917a13c9b760539ba2c3af2ab826d7564bd9be6f3da21fd1",
+      "06c9101356c01d072ec273eaec0508e34b2e959bab094064f8f8cf59e478db34",
+      "81c381bc78e4f18ae60c795046b9cafd42b6910a7dc24dd0b1c704dff61592eb",
+      "66b96d434b14b3943f59c14a4fc8644e86da7d0c824586c35d8702688a2784af",
+      "5fe34cb4266749f4b519eacef0bcfeafc30bfdca328b54ce1012a457d28f0b49"
+    ],
+    "bm25_ids": [
+      "ca91d9724b8479d6325cc527016fb3d8c5a4fe38bd3de20e0d9b0e451f8bd1f0",
+      "c8c7b934c560e272e682135dab3757090790e35235d0f530594eb025d2d11ab6",
+      "12b19e383fe9cddc6fdef26dd694e3d2f0cef90318b969ae498e21a97252a152",
+      "ea62f34b72441362e9c7e0d89ff22c96773c9920ac942cac4faac00bc410e8a4",
+      "6804a34539f752910edd6901b300f8571ef93a14694d997de2fdb82f1f163f87",
+      "5d490c1f54fab7de3ebeb473cd4666cedce851a1723c5ff1f9e3e78f4df68f03",
+      "88d156e49563fd0675c7d5fec839db34d12a6674eb6ef6e56b8b8733d8d9740c",
+      "97d3474c08ae249caea5b4c522b93758b1f03744d258a75078a38edcebd53564",
+      "4b058792b5aacf90bf61c058be102c7ab8f193a93b921654ed17fc9f69c0a87b",
+      "06c9101356c01d072ec273eaec0508e34b2e959bab094064f8f8cf59e478db34"
+    ]
+  },
+  "real_rerank_failure_fallback": {
+    "child_candidates": 40,
+    "rrf_ids": [
+      "ca91d9724b8479d6325cc527016fb3d8c5a4fe38bd3de20e0d9b0e451f8bd1f0",
+      "12b19e383fe9cddc6fdef26dd694e3d2f0cef90318b969ae498e21a97252a152",
+      "c8c7b934c560e272e682135dab3757090790e35235d0f530594eb025d2d11ab6",
+      "06c9101356c01d072ec273eaec0508e34b2e959bab094064f8f8cf59e478db34",
+      "88d156e49563fd0675c7d5fec839db34d12a6674eb6ef6e56b8b8733d8d9740c",
+      "8152b2285af9550e917a13c9b760539ba2c3af2ab826d7564bd9be6f3da21fd1",
+      "aed912b54554a16a8df4612eac5a553edc50852ed1aa714cb047ea5d5ae36fd8",
+      "86d5d458a59d3137b7961e6b3eee2477d86a8d6a26094d7d64e19f9384696dd9",
+      "774341a9f584dac6a23514d443708b5dabc997880eaade295bef076acc531e4f",
+      "c5434722f8e0b1a15fdbb6c92c5eb50a6704043ad0d257edd873e3c0b727ffb5",
+      "8ade67f5bbcf06082305afafd2f5322b71c6bb4148746c6d6f2bf483dd96a2ba",
+      "ea62f34b72441362e9c7e0d89ff22c96773c9920ac942cac4faac00bc410e8a4",
+      "6804a34539f752910edd6901b300f8571ef93a14694d997de2fdb82f1f163f87",
+      "fd207c7f430098d8ed852b842fb1e2bb510df24d0ee02ad87fb58f8512c4f246",
+      "5d490c1f54fab7de3ebeb473cd4666cedce851a1723c5ff1f9e3e78f4df68f03",
+      "81c381bc78e4f18ae60c795046b9cafd42b6910a7dc24dd0b1c704dff61592eb",
+      "97d3474c08ae249caea5b4c522b93758b1f03744d258a75078a38edcebd53564",
+      "4b058792b5aacf90bf61c058be102c7ab8f193a93b921654ed17fc9f69c0a87b",
+      "66b96d434b14b3943f59c14a4fc8644e86da7d0c824586c35d8702688a2784af",
+      "5fe34cb4266749f4b519eacef0bcfeafc30bfdca328b54ce1012a457d28f0b49",
+      "382376bb45c33bb9ce55894f1180ad7843640d3fd4b2cd53a6d83977fef60339",
+      "9a4008bc8f78cf1fb2a20dbe4a6c552088d97fe659361a3615816829ba44ec92",
+      "80d5ef89a65768925a9ffdee43793c0e6c28f413dae65c88f2e04d7c416c9fc7",
+      "58c3be25de20ce4d91c0bcba77b500ca70a43f9b0b64baede0163bce84378f45",
+      "0e4f3cbd251661b51368618ed0ca69f592b954dc5cb8e849b1f949df5ef87920",
+      "cd66b26b420d65ffa0f43db96e85760cabd2370e477ff619d890511dd0a3da27",
+      "f19bd0e885c5d1d70561704c1236bbd549cd84d760b77a974d7e277d6ff1e0e3",
+      "03e944c48fb579adf56294ad7f1ca23e05e661407711568aa267f0fd0cb3c839",
+      "163a4e6b75390a23ca3c6174fc7c03aa738b2852fcee936a11ef5d48d13c203d",
+      "37c29e8386e26488d19a6aadfd41650a1be2b3b439e204fa3338e3a50f5491d4",
+      "4cb04791c9e4f2859a17291e12103e16a56363ad43f2f35ca5daabed3331bac4",
+      "e88296bdeedc5c7394694f7ae54da46aae216ea7e7e4006cd76fdb7697c635ac",
+      "01093a3d2a103eec0694ed4c513034b9a5f1b7a8aec867771822149eae5917b1",
+      "a901c36883e67d312a8c3048860b642b45fb49062e989717361d5694ed7bfee8",
+      "6a7f9b562e5f518919983bd7f6789231a02d0de1b7df625eec7e8242c9b25bbd",
+      "d7c27ffbd59cea424f5cf721f1835f8afe9cdd6fd84f4be61f04fdafb841c739",
+      "8c5d7d94ac5ab0dbbdb854d295a3786287f185274e970b0ff3dc679bc04d7126",
+      "b63f2d3568d77f78e4fe39bc733302b31508b7145f846298475a42dadb20fac2",
+      "48e80bf877b0a9a86f1919ec77e169edf607ac9cfe3b1367e52cd5aaacf52b37",
+      "f4ed733700f70c6f2d22c85fd08238cbb1d87c62499475e0f86f4f9b501330ba"
+    ],
+    "rerank_indexes": null,
+    "fallback_reason": "timeout",
+    "parent_candidates": 38,
+    "latency_ms": 1162.7
+  },
+  "async_restart_recovery": {
+    "parents": [
+      "eb1f5ab680e425806dcc8805c59e69051f08c8e9804dff5e00f9d9f70deefcac",
+      "824b2dfca5695516adfdf19984d9553c51e8d2b4a0a872974029e22484ad74b5",
+      "042c07a01094b6049801326839b4093b5cd3a070ae5ea4a70be5c610b5bbb05c",
+      "408bacd358a766a82b03008d3a17bc29d373523cb9f0b6abcfb48cdeb2a965d8",
+      "6f2dc67c0a076960ccdd08be0ae1e4f1874f981535578bfeccbd5667d3ddafd1"
+    ],
+    "passed": true
+  }
+}

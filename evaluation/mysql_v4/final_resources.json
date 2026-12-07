@@ -1,0 +1,32 @@
+{
+  "case_database_unchanged": true,
+  "case_counts": {
+    "cases": 11,
+    "case_turns": 5,
+    "case_commits": 4,
+    "checkpoints": 205
+  },
+  "v3_text_unchanged": true,
+  "v3_entities": 276,
+  "runtime_collection": "labor_law_v3_1024",
+  "collections": [
+    "labor_law_v3_1024",
+    "labor_law_v4_1024",
+    "timeout_demo_5c0f726b32f44c099b75a9336fc8a9f9",
+    "timeout_demo_9d960a0398054ade9f26330de6b1781f"
+  ],
+  "mysql_grants": [
+    "GRANT USAGE ON *.* TO `legal_app`@`%`",
+    "GRANT ALL PRIVILEGES ON `legal\\_knowledge`.* TO `legal_app`@`%`",
+    "GRANT ALL PRIVILEGES ON `legal\\_knowledge\\_test`.* TO `legal_app`@`%`"
+  ],
+  "mysql_schema": "CREATE TABLE `legal_provisions` (\n  `provision_id` char(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,\n  `law_id` varchar(128) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,\n  `generation` char(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,\n  `text` text COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `text_sha256` char(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,\n  `law_name` varchar(256) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `short_title` varchar(256) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `article_number` varchar(40) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `number_key` varchar(40) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `unit_kind` varchar(32) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `locator` varchar(128) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `label` varchar(128) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `chapter` varchar(512) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `section` varchar(512) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `law_type` varchar(64) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `region_level` varchar(16) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `province` varchar(64) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `city` varchar(64) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `source_url` varchar(2048) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `source_file` varchar(256) COLLATE utf8mb4_0900_as_cs NOT NULL,\n  `article_index` int NOT NULL,\n  `extra` json NOT NULL,\n  PRIMARY KEY (`provision_id`),\n  KEY `ix_legal_law` (`law_id`),\n  KEY `ix_legal_exact_article` (`law_name`,`number_key`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_as_cs",
+  "mysql_resources": {
+    "DATA_LENGTH": 32178176,
+    "INDEX_LENGTH": 9535488,
+    "TABLE_ROWS": 17496
+  },
+  "mysql_test_table_empty": true,
+  "dense_vector_raw_bytes_estimate": 78794752,
+  "index_disk_bytes": "not available from describe_index; not inferred from raw vectors"
+}

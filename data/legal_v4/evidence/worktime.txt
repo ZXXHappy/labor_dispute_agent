@@ -1,0 +1,368 @@
+
+
+
+    
+    
+    
+    国家行政法规库
+    
+    
+    
+
+
+
+
+    
+        
+       		
+           	
+       	
+        
+             
+            
+                
+                首页
+            
+        
+    
+
+
+    
+        首页 > 正文阅读
+        
+            
+                
+                    
+                        
+                            
+                            
+                            
+                        
+                        
+                    
+                    
+                        
+                        
+                        
+                            
+                            下载Word
+                        
+                        
+                            
+                            下载PDF
+                        
+                    
+                
+                
+                    
+                        
+                    
+                    扫码下载
+                
+            
+            
+                国务院关于职工工作时间的规定
+                
+                    
+                        
+                        历史沿革
+                    
+                    收起 
+                
+                
+                    
+                    	
+	                        
+	                        	
+	                        		1994-02-03
+	                        	
+	                        		1995-03-25
+	                        	
+	                        
+	                        
+	                            
+		                            
+		                        		 
+		                        		 	国务院关于职工工作时间的规定
+	                                	 
+		                        	
+		                        		 
+		                        		 	国务院关于职工工作时间的规定
+	                                	 
+		                        	
+	                            
+	                        
+                        
+                        
+                    
+                
+                
+                	
+  
+ 国务院关于职工工作时间的规定
+  
+ (1994年2月3日中华人民共和国国务院令第146号发布　根据1995年3月25日《国务院关于修改〈国务院关于职工工作时间的规定〉的决定》修订)
+  
+ 第一条　为了合理安排职工的工作和休息时间，维护职工的休息权利，调动职工的积极性，促进社会主义现代化建设事业的发展，根据宪法有关规定，制定本规定。
+ 第二条　本规定适用于在中华人民共和国境内的国家机关、社会团体、企业事业单位以及其他组织的职工。
+ 第三条　职工每日工作8小时，每周工作40小时。
+ 第四条　在特殊条件下从事劳动和有特殊情况，需要适当缩短工作时间的，按照国家有关规定执行。
+ 第五条　因工作性质或者生产特点的限制，不能实行每日工作8小时、每周工作40小时标准工时制度的，按照国家有关规定，可以实行其他工作和休息办法。
+ 第六条　任何单位和个人不得擅自延长职工工作时间。因特殊情况和紧急任务确需延长工作时间的，按照国家有关规定执行。
+ 第七条　国家机关、事业单位实行统一的工作时间，星期六和星期日为周休息日。
+ 企业和不能实行前款规定的统一工作时间的事业单位，可以根据实际情况灵活安排周休息日。
+ 第八条　本规定由劳动部、人事部负责解释；实施办法由劳动部、人事部制定。
+ 第九条　本规定自1995年5月1日起施行。1995年5月1日施行有困难的企业、事业单位，可以适当延期；但是，事业单位最迟应当自1996年1月1日起施行，企业最迟应当自1997年5月1日起施行。
+ 
+  
+   
+ 
+
+                
+            
+        
+    
+
+
+    返回
+    顶部
+
+
+
+
+  footer {
+    height: 138px;
+    background-color: rgb(32, 41, 48);
+    color: #ffffff;
+    line-height: 24px;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+
+  footer .footer-content {
+    display: flex;
+  }
+
+  footer .footer-content .footer-icon {
+    margin-right: 20px;
+  }
+
+  footer .footer-content .footer-zfzc {
+    margin-left: 20px;
+  }
+
+
+  
+    
+      
+    
+
+    
+
+      
+        中华人民共和国司法部 版权所有
+        
+          
+        
+
+        京ICP备0505517
+      
+      司法部信息中心 运维保障 Copyright © 2017 All Rights Reserved
+    
+    
+      
+    
+  
+
+
+
+
+
+if(window._zcms_stat)_zcms_stat("SiteID=122&Dest=https://xzfg.moj.gov.cn/stat/dealer");
+
+
+
+
+
+
+
+	//第三方iframe嵌入
+	$(function () {
+	    if (window != window.parent) {    
+	        const targetDomains = [
+	            'https://www.gov.cn',                          
+	            'http://big5.www.gov.cn/gate/big5/www.gov.cn/' 
+	        ];
+	
+	        const currentPageHeight = $(document.body).outerHeight();
+	
+	        targetDomains.forEach(domain => {
+	            window.parent.postMessage(
+	                { height: currentPageHeight },  
+	                domain                           
+	            );
+	        });
+	
+	        $('#footer').hide();
+	    }
+	});
+
+	Date.prototype.Format = function (fmt) { //author: meizz 
+	    var o = {
+	        "M+": this.getMonth() + 1, //月份 
+	        "d+": this.getDate(), //日 
+	        "h+": this.getHours(), //小时 
+	        "m+": this.getMinutes(), //分 
+	        "s+": this.getSeconds(), //秒 
+	        "q+": Math.floor((this.getMonth() + 3) / 3), //季度 
+	        "S": this.getMilliseconds() //毫秒 
+	    };
+	    if (/(y+)/.test(fmt)) fmt = fmt.replace(RegExp.$1, (this.getFullYear() + "").substr(4 - RegExp.$1.length));
+	    for (var k in o)
+	        if (new RegExp("(" + k + ")").test(fmt)) fmt = fmt.replace(RegExp.$1, (RegExp.$1.length == 1) ? (o[k]) : (("00" + o[k]).substr(("" + o[k]).length)));
+	    return fmt;
+	}
+
+    showTime()
+    function showTime() {
+        $('.time').html((new Date()).Format("yyyy年MM月dd日  hh:mm:ss"))
+        setTimeout(function () {showTime()}, 1000)
+    }
+    $('.toggle-right').on('click', function () {
+        if ($('.fold-con').is(':visible')) {
+            $(this).find('span').html('展开')
+            $(this).addClass('on')
+            $('.fold-con').slideUp()
+        } else {
+            $(this).find('span').html('收起')
+            $(this).removeClass('on')
+            $('.fold-con').slideDown()
+        }
+    })
+    // 字体++ --
+    const $speech = $('.content-text .text-bottom');
+    const fontSizeRatio = $speech.css('--fontSizeRatio');
+
+    let ratio = 1
+    let seep = 0.1
+
+    const MAX_COUNT = 2
+    const initalRatio = ratio
+
+    function validateRatio(val) {
+        const max = initalRatio + MAX_COUNT
+        const min = initalRatio - MAX_COUNT
+        return Math.max(min, Math.min(max, val))
+    }
+
+    $('.bnt-icon').on("click", function () {
+        if (this.id == 'bnt-add') {
+            ratio += 1
+        } else if (this.id == 'bnt-cut') {
+            ratio -= 1
+        }
+
+        ratio = validateRatio(ratio)
+
+        $speech.css('--fontSizeRatio', fontSizeRatio * (ratio * seep + 1));
+
+    })
+    // 返回顶部
+    var $top = $('.top-click')
+    var $footer = $('footer').height() + $('.top-click').height()
+    var $header = $('.header-background').height()
+
+    $top.hide();
+    $(window).bind('scroll', function () {
+        if ($(window).scrollTop() <= 300) {
+            $top.hide();
+        } else {
+            $top.show();
+        }
+        if ($(document).scrollTop() >= $(document).height() - $(window).height()) {
+            $top.css('bottom', $footer)
+        }
+
+        // if ($(window).scrollTop() >= $header) {
+        //     $('main .content-text .float,main .content-text .text-top').addClass('on')
+        // } else {
+        //     $('main .content-text .float,main .content-text .text-top').removeClass('on')
+        // }
+    });
+    $top.bind("click", function () {
+        $('html, body').animate({
+            scrollTop: 0
+        }, 300);
+    });
+
+    var isSearch = !$('.resultValue').val()
+
+    $('.search-input').keypress(function(e){
+        if(e.keyCode === 13) {
+            if (isSearch || $('.resultValue').val() != $(".search-input").val()) {
+                isSearch = true
+            }
+            if (isSearch) {
+                //  搜索工作
+                search()
+            } else {
+                // 下一个检索位置
+                nextClick()
+            }
+        }
+    })
+
+    function search() {
+    	var query = $(".search-input").val();
+    	if(query == ''){
+            message({
+                 type:'warn',
+                 text:'请输入检索词!',
+                 offset:200
+                })
+    		// alert("请输入检索词");
+    	}else{
+    		window.location.href= "https://xzfg.moj.gov.cn/front/law/detail?LawID=629&Query=" + query;
+    	}
+    }
+    // 点击定位
+    var n = 0;
+    var len = $('span[id]').length;
+    $('.a-bnt-unknown1').click(function () {
+        $('.hit-span').removeClass('hit-span')
+        if (n <= 0) {
+            return
+        }
+        n--
+        if (n <= 0) {
+            $(".current").html(n);
+            return
+        }
+        $("html,body").animate({
+            scrollTop : $('#hit' + n).offset().top - 75
+        }, 100);
+        $(".current").html(n);
+        $('#hit' + n).addClass('hit-span')
+    })
+
+    $('.a-bnt-unknown2').click(function () {
+        nextClick()
+    })
+
+    function nextClick() {
+        $('.hit-span').removeClass('hit-span')
+        if (n >= len) {
+            n = 0
+        }
+        n++
+        $("html,body").animate({
+            scrollTop : $('#hit' + n).offset().top - 75
+        }, 100);
+        $(".current").html(n);
+        $('#hit' + n).addClass('hit-span')
+    }
+    
+

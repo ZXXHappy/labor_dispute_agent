@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d9f6018408117609674d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d9f6018408117609674d",
+      "ossFile": {
+        "ossWordPath": "prod/20220929/8407b2e9d33b4461b70c97bbff08ca60.doc",
+        "ossWordOfdPath": "prod/20220929/8407b2e9d33b4461b70c97bbff08ca60.ofd",
+        "ossWordOfdSize": 139327,
+        "ossPdfPath": "prod/20220929/4b26552485fc4b3ca224476d2527b440.pdf",
+        "ossPdfOfdPath": "prod/20220929/4b26552485fc4b3ca224476d2527b440.ofd",
+        "ossPdfOfdSize": 7968567
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818364d9f6018408117609674d",
+          "title": "唐山市职工工资集体协商条例",
+          "gbrq": "2022-09-29",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161281ccd255dff",
+          "title": "唐山市职工工资集体协商条例",
+          "gbrq": "2013-05-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818454d1d4018460c55a990fc1",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818454d1d4018460c3fd760fa8",
+          "title": "修改决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818459fb0c018460c51c7b0b1f",
+          "title": "批准决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818454d1d4018460c53b710fbc",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818459fb0c018460c52c2a0b22",
+          "title": "审查报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "唐山市人民代表大会常务委员会",
+      "gbrq": "2022-09-29",
+      "sxrq": "2022-09-29",
+      "title": "唐山市职工工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "5b996e91f1d57c63cf5c4d4db5e4fe81e0fd7f93ed82317151bf57a594c503f9"
+}

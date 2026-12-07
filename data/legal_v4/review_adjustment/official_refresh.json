@@ -1,0 +1,574 @@
+{
+  "attempted": 445,
+  "success": 330,
+  "failed": 115,
+  "changes": [],
+  "approved_refresh_blocked": [
+    "flk-2c90e5bb617a3f0f0161f3ff361f1ab2",
+    "flk-4028abcc61277793016127c4e48a05b8",
+    "flk-4028abcc61277793016127c7c2830899",
+    "flk-4028abcc61277793016127c8d43609ab",
+    "flk-4028abcc61277793016127cb48ab0b9e",
+    "flk-4028abcc61277793016127cdc7180dcb",
+    "flk-4028abcc61277793016127d6862b157e",
+    "flk-4028abcc61277793016127d80d381704",
+    "flk-4028abcc61277793016127dc9fc81b69",
+    "flk-4028abcc61277793016127dd403c1c06",
+    "flk-4028abcc61277793016127deee671dc0",
+    "flk-4028abcc61277793016127df31ed1e0b",
+    "flk-4028abcc61277793016127e291b12181",
+    "flk-4028abcc61277793016127e3f2eb22f8",
+    "flk-4028abcc61277793016127e7b65b26e6",
+    "flk-4028abcc61277793016127e7e1f62716",
+    "flk-4028abcc61277793016127eb90c72b37",
+    "flk-4028abcc61277793016127ec05092bb6",
+    "flk-4028abcc61277793016127ec4e222c05",
+    "flk-4028abcc61277793016127eee2f52eb3",
+    "flk-4028abcc61277793016127f3b71c33b7",
+    "flk-4028abcc61277793016127f796d4381d",
+    "flk-4028abcc61277793016127fac6903ba1",
+    "flk-4028abcc61277793016127fbf4b83ce8",
+    "flk-4028abcc61277793016127ff47034084",
+    "flk-4028abcc6127779301612800cc6a4233",
+    "flk-4028abcc6127779301612802a194443f",
+    "flk-4028abcc6127779301612804bf6e465e",
+    "flk-4028abcc6127779301612804f0f04699",
+    "flk-4028abcc612777930161280510c446b9",
+    "flk-4028abcc6127779301612806044747b2",
+    "flk-4028abcc612777930161280625b847d2",
+    "flk-4028abcc612777930161280871a14a6c",
+    "flk-4028abcc612777930161280aa1814be0",
+    "flk-4028abcc61277793016128121bc952a7",
+    "flk-4028abcc61277793016128188817593e",
+    "flk-4028abcc6127779301612822c18264bc",
+    "flk-4028abcc6127779301612837cf697754",
+    "flk-4028abcc612777930161283929d078a1",
+    "flk-4028abcc612777930161283c39577ba8",
+    "flk-4028abcc6127779301612841dd9a015f",
+    "flk-4028abcc61277793016128441e040393",
+    "flk-4028abcc6127779301612845bb5c04fa",
+    "flk-4028abcc6127779301612845ef770522",
+    "flk-4028abcc6127779301612847d0b106e1",
+    "flk-4028abcc6127779301612850f71c10b6",
+    "flk-4028abcc61277793016128587b7e17cf",
+    "flk-4028abcc6127779301612858e8361848",
+    "flk-4028abcc6127779301612859e7641948",
+    "flk-4028abcc612777930161285bdb791b29",
+    "flk-4028abcc6127779301612862ca1421d6",
+    "flk-4028abcc612777930161286bb1392a26",
+    "flk-4028abcc6127779301612876d2a934be",
+    "flk-4028abcc612777930161287a3e8536fc",
+    "flk-4028abcc6127779301612885c91b3d89",
+    "flk-4028abcc612777930161288a039940ca",
+    "flk-4028abcc612777930161288a196040db",
+    "flk-ff8080816eea6bee016ef89a2ae42ea5",
+    "flk-ff8080816eea6bee016ef8a56b812ef3",
+    "flk-ff808181927f09310194831e24d97a56",
+    "flk-ff808181927f0e7b019614a1b28b54c8",
+    "flk-ff808181927f0e7b019614a1fbd254cb",
+    "flk-ff808181927f0e7b019666e45f114f68",
+    "flk-ff808181927f0e7b01967b6ec6a447d5",
+    "flk-ff808181927f1276019614a170082641",
+    "flk-ff808181927f127601964802c7d920fd",
+    "flk-ff808181927f12760196a4bfed8a17f1",
+    "flk-ff80818196802109019685863d821dab",
+    "flk-ff808181971b83ab01978cb844a3495e",
+    "flk-ff808181971b83ab0197969709c85938",
+    "flk-ff808181971b86bf01975e8d591e7271",
+    "flk-ff808181971b89730197c3c9d09c0a94",
+    "flk-ff808181987864eb01987e3a49802dee",
+    "flk-ff808181987864eb01987e403fd42eb1",
+    "flk-ff80818199614c1a01997e797d3d4f8d",
+    "flk-ff80818199e72aa4019a4c254fea065a",
+    "flk-ff80818199e72c4f019a2865d6067a9b",
+    "flk-ff80818199e72c4f019a7b39db3f16da",
+    "flk-ff80818199e72d6e019a2d6a13230ddc",
+    "flk-ff80818199e72d6e019a4c23dfa87e9c",
+    "flk-ff80818199e72d6e019a4c2511b77eae",
+    "flk-ff8081819aedd63e019b0744ee2736ff",
+    "flk-ff8081819aedd63e019b11a90e10005c",
+    "flk-ff8081819aedd63e019b43b47cd742bb",
+    "flk-ff8081819aedd63e019b4e0e73e90eb0",
+    "flk-ff8081819aedd759019b48c9a7fb0ee5",
+    "flk-ff8081819b697249019bc4885b332ea9",
+    "flk-ff8081819bdff260019be4a9df5e2275",
+    "flk-ff8081819bdff260019be8b748454259",
+    "flk-ff8081819c46f9bb019cf4b722a64c5a",
+    "flk-ff8081819cf9f396019d6b19f14317fe",
+    "flk-ff8081819cf9f396019dad94578a1d80",
+    "flk-ff8081819dba0be4019dd80dda2d51c5",
+    "flk-ff8081819e48b3aa019e872b82b24c4b",
+    "flk-ff8081819e48b44c019eee46da3b019a",
+    "flk-ff8081819f12cdb7019f3aa108f1424c",
+    "flk-ff8081819fad31e2019fdb23c0334d03",
+    "flk-ff8081819ff541ea01a040cf1be0516e",
+    "flk-ff8081819ff54a6401a01377d55b15b2",
+    "flk-ff8081819ff54a6401a040fd57680354",
+    "flk-ff8081819ff54a6401a047538ed6334e",
+    "flk-ff8081819ff54a6401a05ac81da71244",
+    "flk-ff8081819ff54ab801a12ded273151b4"
+  ],
+  "failures": [
+    {
+      "law_id": "flk-1d874d94d8844ab3b9cddf41b496bf66",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-2c90e5bb617a3f0f0161f3ff361f1ab2",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c4e48a05b8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c7c2830899",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c8d43609ab",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127cb48ab0b9e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127cdc7180dcb",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d6862b157e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d80d381704",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dc9fc81b69",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dd403c1c06",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127deee671dc0",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127df31ed1e0b",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e291b12181",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e3f2eb22f8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e7b65b26e6",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e7e1f62716",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eb90c72b37",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec05092bb6",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec4e222c05",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eee2f52eb3",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f3b71c33b7",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f796d4381d",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127fac6903ba1",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127fbf4b83ce8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ff47034084",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612800cc6a4233",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802a194443f",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612804bf6e465e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612804f0f04699",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280510c446b9",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612806044747b2",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280625b847d2",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280871a14a6c",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280aa1814be0",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128121bc952a7",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128188817593e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612822c18264bc",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612837cf697754",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283929d078a1",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283c39577ba8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612841dd9a015f",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128441e040393",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612845bb5c04fa",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612845ef770522",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612847d0b106e1",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612850f71c10b6",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128587b7e17cf",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612858e8361848",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612859e7641948",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161285bdb791b29",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612862ca1421d6",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161286bb1392a26",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128717f7f2f93",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612876d2a934be",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161287a3e8536fc",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612885c91b3d89",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161288a039940ca",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-4028abcc612777930161288a196040db",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-f77b02f59d8e4b2e8299e4bf37f8862f",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8080816eea6bee016ef89a2ae42ea5",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8080816eea6bee016ef8a56b812ef3",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808081774c7a3d0177709de6391a4e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808081774c7a3d0177716a15d11e36",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808081777d07c501777f42ee4c01ed",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181799df6140179b08345562ab8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818179f5da5e0179f9f63fe40c01",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081817b6471a2017b658442350075",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081817dea9c18017dec5e28530214",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081818d6a4639018f1a7759c47964",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818191db10440191eb2614320909",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f09310194831e24d97a56",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f0e7b019614a1b28b54c8",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f0e7b019614a1fbd254cb",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f0e7b019666e45f114f68",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f0e7b01967b6ec6a447d5",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f1276019614a170082641",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f127601964802c7d920fd",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181927f12760196a4bfed8a17f1",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818196802109019685863d821dab",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181971b83ab01978cb844a3495e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181971b83ab0197969709c85938",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181971b86bf01975e8d591e7271",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181971b89730197c3c9d09c0a94",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181987864eb01987e3a49802dee",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff808181987864eb01987e403fd42eb1",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199614c1a01997e797d3d4f8d",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72aa4019a4c254fea065a",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72c4f019a2865d6067a9b",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72c4f019a7b39db3f16da",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72d6e019a2d6a13230ddc",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72d6e019a4c23dfa87e9c",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff80818199e72d6e019a4c2511b77eae",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819aedd63e019b0744ee2736ff",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819aedd63e019b11a90e10005c",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819aedd63e019b43b47cd742bb",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819aedd63e019b4e0e73e90eb0",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819aedd759019b48c9a7fb0ee5",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819b697249019bc4885b332ea9",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819bdff260019be4a9df5e2275",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819bdff260019be8b748454259",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819c46f9bb019cf4b722a64c5a",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819cf9f396019d6b19f14317fe",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819cf9f396019dad94578a1d80",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819dba0be4019dd80dda2d51c5",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819e48b3aa019e872b82b24c4b",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819e48b44c019eee46da3b019a",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819f12cdb7019f3aa108f1424c",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819fad31e2019fdb23c0334d03",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff541ea01a040cf1be0516e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff54a6401a01377d55b15b2",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff54a6401a040fd57680354",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff54a6401a047538ed6334e",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff54a6401a05ac81da71244",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "law_id": "flk-ff8081819ff54ab801a12ded273151b4",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "note": "same-day source evidence retained when fresh API is blocked; no failed HTTP challenge is used as a current-status certificate"
+}

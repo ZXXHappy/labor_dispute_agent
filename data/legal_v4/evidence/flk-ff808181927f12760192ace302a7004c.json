@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f12760192ace302a7004c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f12760192ace302a7004c",
+      "ossFile": {
+        "ossWordPath": "prod/20240929/52a182585dfa40c2a791b9a2ea102037.docx",
+        "ossWordOfdPath": "prod/20240929/52a182585dfa40c2a791b9a2ea102037.ofd",
+        "ossWordOfdSize": 160713,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b2d1a0192e6cd91244c82",
+          "title": "河南省第十四届人民代表大会常务委员会公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192e6cd6aa24c7c",
+          "title": "关于《河南省工会条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192e6cd57074bc8",
+          "title": "关于《河南省工会条例（修订草案）》审议修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192e6cd439c4c76",
+          "title": "关于《河南省工会条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2024-09-29",
+      "sxrq": "2025-01-01",
+      "title": "河南省工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9cc757ddb0b2fd4b894542b025844221250eadad761b9df1f9c3fb44230b382c"
+}

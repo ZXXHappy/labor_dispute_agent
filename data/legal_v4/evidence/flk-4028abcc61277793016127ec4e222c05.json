@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127ec4e222c05",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127ec4e222c05",
+      "ossFile": {
+        "ossWordPath": "prod/20140411/66536137e35242b8ade25d4099ce41c2.docx",
+        "ossWordOfdPath": "prod/20140411/66536137e35242b8ade25d4099ce41c2.ofd",
+        "ossWordOfdSize": 130329,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "杭州市人民代表大会常务委员会",
+      "gbrq": "2014-04-11",
+      "sxrq": null,
+      "title": "杭州市企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "cddfda805640e83c47cc501cbd6d88afb278dfac09d19184101bb08a0160519f"
+}

@@ -1,0 +1,25 @@
+{
+  "state": {
+    "generation": "df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02",
+    "collection": "labor_law_v4_1024",
+    "dimension": 1024,
+    "model": "text-embedding-v3",
+    "status": "pilot_accepted",
+    "parents": 19,
+    "chunks": 22,
+    "last_run": {
+      "api_requests": 4,
+      "api_tokens": 3650,
+      "new_chunks": 22,
+      "seconds": 4.82
+    }
+  },
+  "schema_description": "{\"dimension\": 1024, \"generation\": \"df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02\", \"model\": \"text-embedding-v3\", \"schema\": 4}",
+  "sqlite_counts": [
+    [
+      "legal-v4:df22705ece7e591287f3ac5836a9608889cc65d5079dd4705759b8ebc3dcaf02",
+      19
+    ]
+  ],
+  "reason": "Old version_id pilot invalidated by law_id migration; no formal dataset was loaded."
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817fd9834101800322ee0f7598",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817fd9834101800322ee0f7598",
+      "ossFile": {
+        "ossWordPath": "prod/20220325/1d83c9c168dd4ddb8160005a08c8e635.doc",
+        "ossWordOfdPath": "prod/20220325/1d83c9c168dd4ddb8160005a08c8e635.ofd",
+        "ossWordOfdSize": 151772,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817fd9834101800322ee0f7598",
+          "title": "海南省城镇从业人员基本医疗保险条例",
+          "gbrq": "2022-03-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161286458f12349",
+          "title": "海南省城镇从业人员基本医疗保险条例",
+          "gbrq": "2011-09-28",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817fe932640180269676001074",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fe93264018026966e621073",
+          "title": "修改决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fe93264018026967d011078",
+          "title": "起草说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fe935710180269685b2104b",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817fe2df95018026968f4a16d1",
+          "title": "一审意见",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "海南省人民代表大会常务委员会",
+      "gbrq": "2022-03-25",
+      "sxrq": "2022-03-25",
+      "title": "海南省城镇从业人员基本医疗保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "62d0152763561678d6afeeb3e0073085d999337b8bdca9983fc9e468f6b5cbeb"
+}

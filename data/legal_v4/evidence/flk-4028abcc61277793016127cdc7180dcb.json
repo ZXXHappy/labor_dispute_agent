@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127cdc7180dcb",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127cdc7180dcb",
+      "ossFile": {
+        "ossWordPath": "prod/20110324/34fb0f4d361f404ba734369d6e257b7f.docx",
+        "ossWordOfdPath": "prod/20110324/34fb0f4d361f404ba734369d6e257b7f.ofd",
+        "ossWordOfdSize": 134488,
+        "ossPdfPath": "prod/20110324/36da542971db40289bec54fc929d2876.PDF",
+        "ossPdfOfdPath": "prod/20110324/36da542971db40289bec54fc929d2876.ofd",
+        "ossPdfOfdSize": 2051769
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "无锡市人民代表大会常务委员会",
+      "gbrq": "2011-03-24",
+      "sxrq": "2011-06-01",
+      "title": "无锡市企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "51bf66dfea12502a6de504bf70642b6514899f300abcf6941b711b015075b9db"
+}

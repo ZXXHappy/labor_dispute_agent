@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161286c599e2ac3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161286c599e2ac3",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/e834b6c06444459f88c52a35c88f941c.docx",
+        "ossWordOfdPath": "prod/19700101/e834b6c06444459f88c52a35c88f941c.ofd",
+        "ossWordOfdSize": 152524,
+        "ossPdfPath": "prod/19700101/1a143a5b9ec4455682b146ffa0c47b5a.pdf",
+        "ossPdfOfdPath": "prod/19700101/1a143a5b9ec4455682b146ffa0c47b5a.ofd",
+        "ossPdfOfdSize": 3369321
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "江西省人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "江西省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "35e92a1d41e74eaf0c7603fbf29e11b5650fe5086055e305f2432f9ca53fea46"
+}

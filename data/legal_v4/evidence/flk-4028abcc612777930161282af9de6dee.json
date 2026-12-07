@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc612777930161282af9de6dee",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc612777930161282af9de6dee",
+      "ossFile": {
+        "ossWordPath": "prod/20171204/76174dec25884fa4bbf6abb782d4bcac.docx",
+        "ossWordOfdPath": "prod/20171204/76174dec25884fa4bbf6abb782d4bcac.ofd",
+        "ossWordOfdSize": 121553,
+        "ossPdfPath": "prod/20171204/df9d30d86fee4ac9b6dfab301b48fd22.PDF",
+        "ossPdfOfdPath": "prod/20171204/df9d30d86fee4ac9b6dfab301b48fd22.ofd",
+        "ossPdfOfdSize": 3897519
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2017-12-04",
+      "sxrq": "2018-01-01",
+      "title": "河南省职业培训条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "577283928aa63846a7b361a23d234b107baf44c97dc345eef9c6d3b9f1d32ad9"
+}

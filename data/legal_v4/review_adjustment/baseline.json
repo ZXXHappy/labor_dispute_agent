@@ -1,0 +1,2379 @@
+{
+  "original_pending_count": 246,
+  "pending": [
+    {
+      "law_id": "flk-ff8080816f135f46016f212ea20a17f8",
+      "title": "中华人民共和国职业病防治法",
+      "reasons": [
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081817a66b816017a7956b7db0ad4",
+      "title": "中华人民共和国安全生产法",
+      "reasons": [
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3e9784016f41f740360220",
+      "title": "国务院关于处理国家机关工作人员退职、退休时计算工作年限的暂行规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "gov-1978-anzhi",
+      "title": "关于安置老弱病残干部的暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "law_id": "gov-1978-tuixiu",
+      "title": "国务院关于工人退休、退职的暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "law_id": "gov-1981-tanqin",
+      "title": "国务院关于职工探亲待遇的规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40ef434b0c3e",
+      "title": "国务院关于高级专家离休退休若干问题的暂行规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f411a44f7173d",
+      "title": "国务院关于高级专家退休问题的补充规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f4153bc772240",
+      "title": "中华人民共和国尘肺病防治条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3e9784016f4201bf5d028c",
+      "title": "关于工资总额组成的规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3e9784016f424fe00c04e5",
+      "title": "劳动就业服务企业管理规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40fd4631102f",
+      "title": "国有企业富余职工安置规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40f8971f0ef3",
+      "title": "失业保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f4120931218db",
+      "title": "国务院关于特大安全事故行政责任追究的规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40a1b7230583",
+      "title": "禁止使用童工规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40ea51880ae9",
+      "title": "建设工程安全生产管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f41114fec14e9",
+      "title": "劳动保障监察条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3e98bd016f41eb2b4a01cc",
+      "title": "残疾人就业条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3e98bd016f41f5b268023f",
+      "title": "生产安全事故报告和调查处理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40d306b705f3",
+      "title": "特种设备安全监察条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f410f1ed51451",
+      "title": "女职工劳动保护特别规定",
+      "reasons": [
+        "attachment_inside_article",
+        "unconfirmed_effective",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f4087cdcc03d9",
+      "title": "危险化学品安全管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f4125dd7719de",
+      "title": "事业单位人事管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40ee9ee50c0f",
+      "title": "安全生产许可证条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f412e35e31b74",
+      "title": "全国社会保障基金条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f414082e71ee1",
+      "title": "人力资源市场暂行条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff8080816f3cbb3c016f40f97d360f29",
+      "title": "社会保险费征缴暂行条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-402881e46000e279016001a56615086f",
+      "title": "最高人民法院关于审理劳动争议案件诉讼当事人问题的批复",
+      "reasons": [
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-431605",
+      "title": "技工学校工作规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431518",
+      "title": "国有企业工资总额同经济效益挂钩规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431515",
+      "title": "职业技能鉴定规定",
+      "reasons": [
+        "article_number_gap",
+        "duplicate_article_number",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431549",
+      "title": "职业资格证书规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431551",
+      "title": "专业技术资格评定试行办法",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-431555",
+      "title": "企业经济性裁减人员规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431554",
+      "title": "劳动监察员管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431560",
+      "title": "未成年工特殊保护规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431564",
+      "title": "职业资格证书制度暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431565",
+      "title": "国家机关、事业单位贯彻《国务院关于职工工作时间的规定》的实施办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431568",
+      "title": "违反《劳动法》有关劳动合同规定的赔偿办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431569",
+      "title": "社会保险审计暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431655",
+      "title": "外国人在中国就业管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431572",
+      "title": "劳动行政处罚听证程序规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431573",
+      "title": "劳动就业服务企业产权界定规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431574",
+      "title": "技工学校教育督导评估暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431575",
+      "title": "社会保险费征缴监督检查办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431576",
+      "title": "中华技能大奖和全国技术能手评选表彰管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-520462",
+      "title": "失业保险金申领发放办法",
+      "reasons": [
+        "article_number_gap",
+        "attachment_inside_article",
+        "duplicate_article_number",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-431577",
+      "title": "工资集体协商试行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431805",
+      "title": "人才市场管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431803",
+      "title": "外商投资职业介绍机构设立管理暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431584",
+      "title": "社会保险稽核办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431806",
+      "title": "外商投资人才中介机构管理暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431585",
+      "title": "因工死亡职工供养亲属范围规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431588",
+      "title": "集体合同规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431646",
+      "title": "企业年金基金管理机构资格认定暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431590",
+      "title": "关于实施《劳动保障监察条例》若干规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431591",
+      "title": "事业单位公开招聘人员暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431651",
+      "title": "中外合作职业技能培训办学管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431757",
+      "title": "就业服务与就业管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431593",
+      "title": "关于《中外合资人才中介机构管理暂行规定》的补充规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431594",
+      "title": "机关事业单位工作人员带薪年休假实施办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431596",
+      "title": "企业职工带薪年休假实施办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431597",
+      "title": "社会保险业务档案管理规定（试行）",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-431606",
+      "title": "工伤认定办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431608",
+      "title": "部分行业企业工伤保险费缴纳办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431607",
+      "title": "非法用工单位伤亡人员一次性赔偿办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431643",
+      "title": "企业年金基金管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431614",
+      "title": "实施《中华人民共和国社会保险法》若干规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431609",
+      "title": "社会保险个人权益记录管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431766",
+      "title": "社会保险基金先行支付暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431615",
+      "title": "在中国境内就业的外国人参加社会保险暂行办法",
+      "reasons": [
+        "attachment_inside_article",
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-431626",
+      "title": "企业劳动争议协商调解规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431634",
+      "title": "劳务派遣行政许可实施办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431639",
+      "title": "劳务派遣暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431647",
+      "title": "专业技术人员继续教育规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431765",
+      "title": "工伤保险辅助器具配置管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431652",
+      "title": "重大劳动保障违法行为社会公布办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431653",
+      "title": "专业技术人员资格考试违纪违规行为处理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431661",
+      "title": "劳动人事争议仲裁办案规则",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431665",
+      "title": "劳动人事争议仲裁组织规则",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431750",
+      "title": "事业单位公开招聘违纪违规行为处理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431752",
+      "title": "企业年金办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431768",
+      "title": "职称评审管理暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431769",
+      "title": "香港澳门台湾居民在内地（大陆）参加社会保险暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431807",
+      "title": "网络招聘服务管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-431810",
+      "title": "拖欠农民工工资失信联合惩戒对象名单管理暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-436454",
+      "title": "社会保险基金行政监督办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-494177",
+      "title": "社会保险基金监督举报工作管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-502242",
+      "title": "人力资源服务机构管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-542492",
+      "title": "劳动能力鉴定管理办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-576849",
+      "title": "超龄劳动者基本权益保障暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ddc4c21c8c",
+      "title": "山东省人大常委会关于对符合享受特殊贡献待遇条件的干部、工人提高退休费的执行意见",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f48ae434a7",
+      "title": "山东省关于执行《国务院关于职工探亲待遇的规定》实施细则",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d48c8d1399",
+      "title": "郑州市实施《中华人民共和国工会法》办法",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e56ce32479",
+      "title": "广西壮族自治区外商投资企业工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f26a4b323c",
+      "title": "长春经济技术开发区劳动管理规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612804298045c5",
+      "title": "河北省在职职工教育条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161286280f8218d",
+      "title": "福建省企业职工合法权益保障条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d86a0e1763",
+      "title": "陕西省城镇企业职工基本养老保险条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dc5d9c1b26",
+      "title": "河南省企业集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161281594985656",
+      "title": "山西省私营企业工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612823b5c565d9",
+      "title": "四川省集体合同条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612805207446c9",
+      "title": "福建省保障企业职工民主参与权利规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f406eb3412",
+      "title": "广东省工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-2c90e5b96c128b4c016d70d7a80a2d3f",
+      "title": "新疆维吾尔自治区非公有制企业工会条例",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128252cf96785",
+      "title": "四川省失业保险条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128641e392311",
+      "title": "辽宁省失业保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e39f7922a9",
+      "title": "洛阳市企业职工民主权利保障条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d9bce318a3",
+      "title": "云南省集体合同条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802378e43ce",
+      "title": "福州市私营企业工会若干规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec28ac2bdf",
+      "title": "上海市劳动合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c708ff07df",
+      "title": "贵州省企业集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127fa0f8b3ad0",
+      "title": "大连市劳动和社会保险监察条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e40a542314",
+      "title": "云南省职业技能鉴定管理条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161285c7f741bc0",
+      "title": "上海市职业病防治条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-2c90e5b96c128b4c016d712751092d4a",
+      "title": "新疆维吾尔自治区实施《中华人民共和国工会法》办法",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128631cca2229",
+      "title": "福建省外商投资企业工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612853b3a21349",
+      "title": "福建省私营企业工会若干规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f7ace83831",
+      "title": "沈阳市住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d7e17916d8",
+      "title": "昆明市工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128895a724039",
+      "title": "山东省职业病防治条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127df1e481df4",
+      "title": "河南省住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802ad46444c",
+      "title": "湖北省劳动和社会保障监察条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f46947347f",
+      "title": "包头市劳动者工资保障条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280fb00b501e",
+      "title": "武汉市工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e83423276d",
+      "title": "云南省职工劳动权益保障条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-2c90e5b96214c5010163910cb5113c93",
+      "title": "宁夏回族自治区劳动合同条例",
+      "reasons": [
+        "official_identity_mismatch",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128037d53452f",
+      "title": "厦门市企业工资支付条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f396423395",
+      "title": "山西省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-2c90e5ba65c68cf70167aaad7de22016",
+      "title": "北京市集体合同条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127efb55a2f83",
+      "title": "上海市住房公积金管理若干规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802089a4397",
+      "title": "沈阳市工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eb12472aa2",
+      "title": "济南市工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128266c2968f5",
+      "title": "江西省职业技能考核鉴定管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e2ae6e21a1",
+      "title": "西安市外商投资企业和私人投资企业工会条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eefd192ecf",
+      "title": "江西省职工代表大会条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dac31419a5",
+      "title": "南京市住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161281385e75417",
+      "title": "太原市住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280d7b384ded",
+      "title": "宁波市工会劳动保障法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec94422c4d",
+      "title": "杭州市工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e1173f1ff9",
+      "title": "西安市住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c80e8208ee",
+      "title": "云南省职工代表大会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161285e9b3a1dd0",
+      "title": "山西省农民工权益保护条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612817192657b0",
+      "title": "湖南省职工代表大会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c8163d08f6",
+      "title": "河南省企业职工民主权利保障条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128155b025615",
+      "title": "南昌市住房公积金管理条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161285c144f1b60",
+      "title": "浙江省职工基本养老保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283f851c7f01",
+      "title": "深圳市实施《中华人民共和国工会法》办法",
+      "reasons": [
+        "unconfirmed_effective",
+        "unresolved_related_amendment"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161281dab745ef4",
+      "title": "四川省职工代表大会条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802180543aa",
+      "title": "大连市住房公积金管理若干规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ce9c300e8a",
+      "title": "贵州省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128156477561f",
+      "title": "南昌市工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280056e541a6",
+      "title": "青海省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161284001357f7d",
+      "title": "济南市职业技能鉴定管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161282049af61dc",
+      "title": "长沙市住房公积金管理条例",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612801f1614380",
+      "title": "西藏自治区职工代表大会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127cc68530cb8",
+      "title": "贵州省就业促进条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e10a581feb",
+      "title": "广东省实施《中华人民共和国就业促进法》办法",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128093f6b4b28",
+      "title": "河北省实施《中华人民共和国就业促进法》办法",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612802055a4393",
+      "title": "海南省集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c6d81807aa",
+      "title": "内蒙古自治区劳动保障监察条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f45ee83476",
+      "title": "浙江省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f0f9ab30be",
+      "title": "济南市企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612846fc8c0618",
+      "title": "云南省劳动就业条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c415c804fa",
+      "title": "天津市企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161287697f93483",
+      "title": "河北省劳动和社会保障监察条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612840a4e10026",
+      "title": "河南省劳动保障监察条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283d0a177c81",
+      "title": "河南省职业病防治条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612866c70f258d",
+      "title": "辽宁省劳动监察条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283d6d9c7ce9",
+      "title": "安徽省劳动保护条例",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161286c599e2ac3",
+      "title": "江西省实施《中华人民共和国工会法》办法",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612859e7641948",
+      "title": "浙江省集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e7b65b26e6",
+      "title": "云南省企业工会条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280625b847d2",
+      "title": "福建省企业集体协商和集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127deee671dc0",
+      "title": "合肥市工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128121bc952a7",
+      "title": "甘肃省集体合同条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127fbf4b83ce8",
+      "title": "鞍山市劳动争议调解条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d6862b157e",
+      "title": "贵州省工伤保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128188817593e",
+      "title": "湖南省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161286bb1392a26",
+      "title": "重庆市失业保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612876d2a934be",
+      "title": "重庆市工会条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280871a14a6c",
+      "title": "北京市就业援助规定",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612804f0f04699",
+      "title": "武汉市工会审计条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dd403c1c06",
+      "title": "云南省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612850f71c10b6",
+      "title": "云南省社会保险费征缴条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161287a3e8536fc",
+      "title": "福建省城镇企业职工基本养老保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612822c18264bc",
+      "title": "成都市就业促进条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e7e1f62716",
+      "title": "陕西省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f3b71c33b7",
+      "title": "广西壮族自治区企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d80d381704",
+      "title": "郑州市劳动用工条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e291b12181",
+      "title": "山西省就业促进条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283c39577ba8",
+      "title": "江苏省劳动合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c7c2830899",
+      "title": "贵州省劳动保障监察条例",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161288a039940ca",
+      "title": "山东省劳动合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612804bf6e465e",
+      "title": "江西省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127fac6903ba1",
+      "title": "沈阳市职业卫生监督管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec05092bb6",
+      "title": "河南省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ec4e222c05",
+      "title": "杭州市企业工资集体协商条例",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612800cc6a4233",
+      "title": "青海省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612837cf697754",
+      "title": "广东省企业集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612862ca1421d6",
+      "title": "辽宁省就业促进条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280aa1814be0",
+      "title": "贵州省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eee2f52eb3",
+      "title": "沈阳市集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612841dd9a015f",
+      "title": "广东省社会养老保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161280510c446b9",
+      "title": "海南省企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612847d0b106e1",
+      "title": "陕西省劳动监察条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128717f7f2f93",
+      "title": "山西省职工劳动权益保障条例",
+      "reasons": [
+        "official_not_current",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161285bdb791b29",
+      "title": "上海市集体合同条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127c8d43609ab",
+      "title": "山东省人力资源市场条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127ff47034084",
+      "title": "山西省女职工劳动保护条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612806044747b2",
+      "title": "辽宁省企业工资集体协商条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127eb90c72b37",
+      "title": "淄博市企业民主管理条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127e3f2eb22f8",
+      "title": "内蒙古自治区城镇基本医疗保险条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128587b7e17cf",
+      "title": "广州市劳动关系三方协商规定",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161283929d078a1",
+      "title": "宁夏回族自治区创业与就业促进条例",
+      "reasons": [
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc612777930161288a196040db",
+      "title": "山东省就业促进条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127dc9fc81b69",
+      "title": "云南省工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc6127779301612845ef770522",
+      "title": "宁夏回族自治区劳动保障监察条例",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127f796d4381d",
+      "title": "浙江省工会劳动法律监督条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128552fd01498",
+      "title": "重庆市集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128455f0504ad",
+      "title": "陕西省企业集体合同条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016127d1185310c1",
+      "title": "山东省企业工资集体协商条例",
+      "reasons": [
+        "article_number_gap",
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-4028abcc61277793016128232a126534",
+      "title": "沈阳市劳动争议调解条例",
+      "reasons": [
+        "unconfirmed_effective"
+      ]
+    },
+    {
+      "law_id": "flk-ff80808177e75f880178621986b30712",
+      "title": "武汉住房公积金管理条例",
+      "reasons": [
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081818c24da9e018c803caafa4829",
+      "title": "广西壮族自治区劳动人事争议调解仲裁条例",
+      "reasons": [
+        "official_identity_mismatch"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081819014ec3f019049a757cb6343",
+      "title": "海南经济特区安全生产条例",
+      "reasons": [
+        "unknown_local_scope"
+      ]
+    },
+    {
+      "law_id": "flk-ff808181927f0e7b01941f6140e26fce",
+      "title": "吉林省劳动合同条例",
+      "reasons": [
+        "article_number_gap"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-1991-46",
+      "title": "城镇集体所有制企业工资同经济效益挂钩办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-1990-4",
+      "title": "企事业单位评聘专业技术职务若干问题暂行规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-1994-50",
+      "title": "机关、事业单位工人技术等级岗位考核暂行办法",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-1995-309",
+      "title": "关于贯彻执行《中华人民共和国劳动法》若干问题的意见",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-2003-12",
+      "title": "关于非全日制用工若干问题的意见",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated",
+        "unresolved_partial_effect"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-2005-12",
+      "title": "关于确立劳动关系有关事项的通知",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "mohrss-norm-2021-56",
+      "title": "关于维护新就业形态劳动者劳动保障权益的指导意见",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "moe-norm-2021-4",
+      "title": "职业学校学生实习管理规定",
+      "reasons": [
+        "official_effect_unconfirmed",
+        "unconfirmed_effective",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-ff808081774c7a3d0177716a15d11e36",
+      "title": "全国人民代表大会常务委员会关于授权国务院对职工退休退职办法进行部分修改和补充的决定",
+      "reasons": [
+        "official_not_current",
+        "unconfirmed_promulgated"
+      ]
+    },
+    {
+      "law_id": "flk-ff808081777d07c501777f42ee4c01ed",
+      "title": "全国人民代表大会常务委员会关于废止有关劳动教养法律规定的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff808081774c7a3d0177709de6391a4e",
+      "title": "全国人民代表大会常务委员会关于授权国务院在河北省邯郸市等十二个试点城市行政区域暂时调整适用《中华人民共和国社会保险法》有关规定的决定（失效）",
+      "reasons": [
+        "official_not_current",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "flk-ff808181799df6140179b08345562ab8",
+      "title": "最高人民法院关于修改《最高人民法院关于在民事审判工作中适用〈中华人民共和国工会法〉若干问题的解释》等二十七件民事类司法解释的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff80818179f5da5e0179f9f63fe40c01",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国安全生产法》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081817b6471a2017b658442350075",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国人口与计划生育法》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081817dea9c18017dec5e28530214",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国工会法》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff8081818d6a4639018f1a7759c47964",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国农业技术推广法》、《中华人民共和国未成年人保护法》、《中华人民共和国生物安全法》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-ff80818191db10440191eb2614320909",
+      "title": "全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定",
+      "reasons": [
+        "attachment_inside_article",
+        "official_not_current",
+        "unreviewed_attachment"
+      ]
+    },
+    {
+      "law_id": "flk-f77b02f59d8e4b2e8299e4bf37f8862f",
+      "title": "国务院关于修改《全国年节及纪念日放假办法》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    },
+    {
+      "law_id": "flk-1d874d94d8844ab3b9cddf41b496bf66",
+      "title": "国务院关于修改《住房公积金管理条例》的决定",
+      "reasons": [
+        "official_not_current"
+      ]
+    }
+  ],
+  "approved_law_ids": [
+    "flk-2c909fdd678bf17901678bf5a6740055",
+    "flk-2c909fdd678bf17901678bf5acd40087",
+    "flk-2c909fdd678bf17901678bf64f28039d",
+    "flk-2c909fdd678bf17901678bf6b19e04f1",
+    "flk-2c909fdd678bf17901678bf74d7106b3",
+    "flk-2c909fdd678bf17901678bf74ede06c7",
+    "flk-2c909fdd678bf17901678bf7b34f07df",
+    "flk-2c909fdd678bf17901678bf8313d098d",
+    "flk-ff8080816f135f46016f1d134c88132b",
+    "flk-ff8080816f135f46016f20f16ee11737",
+    "flk-ff8080816f135f46016f210989b9179a",
+    "flk-ff8080816f135f46016f20f4bf851746",
+    "flk-ff8080816f135f46016f21740ae61b10",
+    "flk-ff80808175265dd40175d58c08410310",
+    "flk-ff8081817ba965c4017bb8921d13077a",
+    "flk-ff8081817f072a2e017f0ae1a7f600f0",
+    "flk-ff808181802d2853018044c7370108c6",
+    "flk-ff808181841257210184281512de0eec",
+    "flk-ff8081818f197cf001905e567af635a0",
+    "flk-2933e1a00644487bbd43d0960cb01931",
+    "flk-ff8080816f3cbb3c016f41260ca619e7",
+    "flk-ff8080816f3e9784016f423752750349",
+    "flk-ff8080816f3e98bd016f420b9b460371",
+    "flk-ff8080816f3cbb3c016f40927caf049c",
+    "flk-ff8080816f3cbb3c016f40d5bc0f0659",
+    "flk-ff8080816f3cbb3c016f4143a1591f56",
+    "flk-ff808081774c7a3d01776c41674315b2",
+    "flk-ff808081777d07c50177be8941b04084",
+    "flk-ff8081818a1cb709018a6dbc91b6301d",
+    "flk-ff8081818d736ac1018dcfa3fda42e0d",
+    "flk-ff8081819c230ff2019c2d0fcc20642c",
+    "flk-ff8081819f12cdb7019f20e2bce8514c",
+    "flk-ff8081819ff54a6401a01df735565134",
+    "flk-402881e45ffbbe41015ffc12ce2404b5",
+    "flk-402881e45ffff9500160007c95e0078b",
+    "flk-402881e45ffbbe41015ffc450153086b",
+    "flk-402881e45ffff95001600072f47d0686",
+    "flk-402881e45ffbbe41015ffc9927c51085",
+    "flk-402881e45ffff95001600055c01c0494",
+    "flk-402881e45ffb0c10015ffb372f4c014f",
+    "flk-402881e45ffb5c4c015ffb805bcf034c",
+    "flk-ff808181799df4000179b0a7f8d31899",
+    "flk-ff80808177e75f88017800739d621b12",
+    "flk-ff80818198a7eafa0199329bcc11687f",
+    "mohrss-431556",
+    "mohrss-431557",
+    "mohrss-431561",
+    "mohrss-431587",
+    "flk-4028abcc61277793016127c7054207db",
+    "flk-4028abcc6127779301612818bb01597a",
+    "flk-4028abcc61277793016128150b7455b8",
+    "flk-4028abcc61277793016127d1a4d61140",
+    "flk-ff8081819a7c98d2019a99c82ffc4c9a",
+    "flk-4028abcc61277793016127db59af1a3b",
+    "flk-4028abcc612777930161281657425718",
+    "flk-4028abcc61277793016127dfd6b21eba",
+    "flk-4028abcc61277793016127fd1c383e21",
+    "flk-4028abcc61277793016127caf9c00b59",
+    "flk-4028abcc61277793016127cfaede0f86",
+    "flk-ff8081817c79349c017c9284c22344a8",
+    "flk-4028abcc612777930161283d41657cbb",
+    "flk-ff8080816eea6bee016ef8b0c3ee2f14",
+    "flk-ff8080816eea6bee016ef8a56b812ef3",
+    "flk-ff8080816eea6bee016ef89a2ae42ea5",
+    "flk-4028abcc61277793016127c4e48a05b8",
+    "flk-4028abcc61277793016127cb48ab0b9e",
+    "flk-4028abcc61277793016127cdc7180dcb",
+    "flk-4028abcc6127779301612885c91b3d89",
+    "flk-4028abcc61277793016127df31ed1e0b",
+    "flk-2c90e5bb617a3f0f0161f3ff361f1ab2",
+    "flk-4028abcc6127779301612858e8361848",
+    "flk-4028abcc6127779301612802a194443f",
+    "flk-4028abcc61277793016128441e040393",
+    "flk-4028abcc6127779301612845bb5c04fa",
+    "flk-2c90e5b9617a3e490161c13deb920534",
+    "flk-2c90e5b96214c5010162f59548b02599",
+    "flk-4028abcc612777930161288d6d4b43d2",
+    "flk-4028abcc612777930161282f7ec572f7",
+    "flk-4028abcc6127779301612827c8936a8d",
+    "flk-4028abcc612777930161281f3d1c60aa",
+    "flk-2c90e5bb617a3f0f0161ff7c13ad2fa4",
+    "flk-4028abcc61277793016128928ec4492d",
+    "flk-2c90e5b9617a3e490161c148ac9e0569",
+    "flk-4028abcc61277793016128909084472c",
+    "flk-4028abcc612777930161282af9de6dee",
+    "flk-ff8080816eb1afb8016ec06dec9d7c7b",
+    "flk-ff8080816ecb2302016ecfd6273012e5",
+    "flk-ff8080816ecb2302016ed4c397b24226",
+    "flk-ff8080816ecb2302016ed48cc64a3d61",
+    "flk-2c90e5ba64fa820601656aecbb620808",
+    "flk-2c90e5ba681ce0d401688344f182191d",
+    "flk-2c90e5b9681cdbbd01684f0daf100b67",
+    "flk-2c90e5ba681ce0d40168500364bb0bb7",
+    "flk-ff8080816eb1afb8016ebf5cf3514dca",
+    "flk-ff8080816eb1afb8016ebfde3ab75f12",
+    "flk-2c90e5ba6a291d8f016b4575badb1e08",
+    "flk-2c90e5b96a292396016b457b5cc91dc6",
+    "flk-ff8080816eb1afb8016ebad264c46bd7",
+    "flk-2c90e5b96a292396016b9196f4872763",
+    "flk-ff8080816f65c379016f7a07e772240e",
+    "flk-ff80808172b5f24f0172c57610620833",
+    "flk-ff8081817fc0f0f0017fd50af097164f",
+    "flk-ff808081736bb19d0174344ce1a97df9",
+    "flk-ff8080816eb1afb8016ec49f16762298",
+    "flk-ff8080816fbc57c101710674f39778ae",
+    "flk-ff8080816fbc57c1016fcaeae7b917b8",
+    "flk-ff8080816fbc57c1016fcadeb6a31728",
+    "flk-ff808081713927d101718711c594629a",
+    "flk-ff80808172b5fee801730f13063127e4",
+    "flk-ff808081736bb19d01741063653960fa",
+    "flk-ff808081736ba7420173d6459a5d2e8c",
+    "flk-ff80808174915f36017494cbd7bf0187",
+    "flk-ff80808174a08a160174bf44d58f1141",
+    "flk-ff80808174a08a160174bf4111d71108",
+    "flk-ff80808174a08a160174bf48e3b51160",
+    "flk-ff808081736bb19d01744df69ec60d3e",
+    "flk-ff80808174686e4f01747c19165d0b85",
+    "flk-ff808081752b7d4301752ef78e87012e",
+    "flk-ff808081752b7d4301752efd16ec014a",
+    "flk-ff80808175265dd401752afaea0604d7",
+    "flk-ff808181927f1276019300d018134719",
+    "flk-ff80808175265dd401762b4aa9c34cdd",
+    "flk-ff80808175265dd40176b15150292eab",
+    "flk-ff80818191d62db001920ac8c62b249d",
+    "flk-ff80808175265dd40176b835f2ba3cd8",
+    "flk-ff808081777d0c940177cdb8638d4ff6",
+    "flk-ff80808175265dd401768cfa583d0e06",
+    "flk-ff80808175265dd401763c62cf1956d9",
+    "flk-ff80808177e75f880178690326591c46",
+    "flk-ff808181864a5d9101864a6709ac0025",
+    "flk-ff8081817bc08c03017bc2e5e4f700c3",
+    "flk-ff8081817bc08894017bc2dcf21e0082",
+    "flk-ff8081818364d9030183c9d277db766c",
+    "flk-ff8081818364d9f60183c9d4af8f719a",
+    "flk-ff80818191d60d4101920ad7b1493c06",
+    "flk-ff8081817c92ddac017c96209d290419",
+    "flk-ff8081817b5e8945017b6178817c03f9",
+    "flk-ff8081817bdd7fb7017be2f051fe3879",
+    "flk-ff8081817bf35433017c210072971559",
+    "flk-ff8081817cdd483f017cdde450800ba9",
+    "flk-ff8081817f3b9178017f4d7f6cfd1801",
+    "flk-ff8081817db1b755017dbd1085951f23",
+    "flk-ff8081817e008eb5017e0a1062c422de",
+    "flk-ff8081817e5817ac017e6ff705157c09",
+    "flk-ff8081817e9b2546017ed8b6b9007ec9",
+    "flk-ff8081817e9b2546017efc520e274d7a",
+    "flk-ff8081817f214a63017f24b619d11d24",
+    "flk-ff8081817e9b236f017f005b55a117e9",
+    "flk-ff8081817fd9834101803bb874be56a4",
+    "flk-ff8081817fd9834101800322ee0f7598",
+    "flk-ff8081818073c95d0180922705505945",
+    "flk-ff808181842c261c0184a8bd2b8d7a6f",
+    "flk-ff80818190735063019125b7fad62cc2",
+    "flk-ff8081818364da140183b6b87f3a5b60",
+    "flk-ff80818189b5c3300189d350909a4a16",
+    "flk-ff8081818160c35a0181615df5880a38",
+    "flk-ff8081818364d9f6018369a86bc71072",
+    "flk-ff8081818364da14018369a7cffb1c68",
+    "flk-ff8081818225750b01827c8deb1b0bfd",
+    "flk-ff8081818225750b0182a0a3110d7ca3",
+    "flk-ff808181822581440182680ce0eb55e1",
+    "flk-ff8081818364d9030183d0a0f75334e5",
+    "flk-ff808181844230ec01846444a6357a38",
+    "flk-ff808181844230ec0184645801a17ae0",
+    "flk-ff8081818364d90301838826085062b5",
+    "flk-ff8081818364d9f60183b6d4cd700d7d",
+    "flk-ff8081818364d903018407fa1c9b754f",
+    "flk-ff808181842c261c01842d5add4f064d",
+    "flk-ff808181842c261c01842d4e953205e5",
+    "flk-ff8081818364d9f6018408117609674d",
+    "flk-ff808181844230ec01847ad060c233cb",
+    "flk-ff808181844232f7018541f6ac170ee1",
+    "flk-ff808181842c261c018533d819f73b9f",
+    "flk-ff808181844230ec018533c73cf31c10",
+    "flk-ff80818188d322d501891eab954d230a",
+    "flk-ff80818186024e9601860fc1742e412c",
+    "flk-ff80818185c453880185c8cad0fa12b0",
+    "flk-ff808181864a5e45018653e0c67f43bf",
+    "flk-ff808181889567210188b7ecc606067d",
+    "flk-ff80818187aa33300187bb03311b48a8",
+    "flk-ff80818187c29b500187c5bb30701280",
+    "flk-ff80818187aa33300187bc6bcbdf54dd",
+    "flk-ff80818187c2962001881ed638c43b42",
+    "flk-ff8081818a1cb709018a2183aabf161b",
+    "flk-ff8081818a1cb546018a4e9a020d595d",
+    "flk-ff80818189b5c330018a1b1376ce734f",
+    "flk-ff8081818d1708e0018d305e52df6726",
+    "flk-ff8081818b287dfc018b50e301d94b58",
+    "flk-ff8081818c24da9e018c328488b812a4",
+    "flk-ff8081818b287dfc018b37af5e6921de",
+    "flk-ff8081818b288414018b663051931bc6",
+    "flk-ff8081818c24df58018c5d1e4fad31b8",
+    "flk-ff8081818c24df58018cae74387a7c91",
+    "flk-ff8081818c24e05b018c80c03893104b",
+    "flk-ff8081818c24da9e018c391bf8685a7a",
+    "flk-ff8081818c24df58018c5d2b016632a8",
+    "flk-ff8081818d736ac1018dc41bd557678f",
+    "flk-ff8081818e750aac018ef454e16a2d51",
+    "flk-ff8081818e750bc6018ef5ac5f91340c",
+    "flk-ff8081818e750aac018ecc5bf240255e",
+    "flk-ff8081818e750aac018ee4bd34a45efe",
+    "flk-ff808181907351a5019149bd4d3a121b",
+    "flk-ff8081818f19d3bc018f93eb3f147161",
+    "flk-ff8081819014ec3f0190258783963d9c",
+    "flk-ff8081819014e99a01902f5716c50713",
+    "flk-ff8081818fe2c6ba01900a75302d68dd",
+    "flk-ff808181907350630190818aa4d01d3a",
+    "flk-ff8081819014efb401905da058a954d9",
+    "flk-ff808181907351a50190b49fc6167983",
+    "flk-ff808181907351a5019136090fa97733",
+    "flk-ff80818192289187019275c78834096c",
+    "flk-ff8081819150444501915507419e07c1",
+    "flk-ff808181927f127601929eb253566568",
+    "flk-ff808181923a4d0c019279ba0c5f5017",
+    "flk-ff808181927f0931019347a4d6c67480",
+    "flk-ff808181927f12760192ace302a7004c",
+    "flk-ff808181927f0e7b0192ade5628c623a",
+    "flk-ff808181927f12760192adbb74480560",
+    "flk-ff808181927f0e7b01941f61ffdc6fde",
+    "flk-ff808181927f12760193b882a384700a",
+    "flk-ff808181927f12760193b881a1556ffc",
+    "flk-ff808181927f0e7b0193d3e2678f47b8",
+    "flk-ff808181927f0e7b0193d2530cfc3cf7",
+    "flk-ff808181927f12760193d2517b883bcc",
+    "flk-ff808181927f0e7b0193b8ac132c75cd",
+    "flk-ff808181927f127601944e3471db145f",
+    "flk-ff808181927f09310193f2640f913ace",
+    "flk-ff808181927f09310193f7c7c3d853bd",
+    "flk-ff808181927f12760193ec6834103779",
+    "flk-ff808181927f12760193bf345a8a13f0",
+    "flk-ff808181927f0e7b01941090209147d3",
+    "flk-ff808181927f0e7b019444db541d606f",
+    "flk-ff808181927f0931019467958af20449",
+    "flk-ff808181927f09310194831e24d97a56",
+    "flk-ff808181927f127601964802c7d920fd",
+    "flk-ff808181927f0e7b019614a1b28b54c8",
+    "flk-ff808181927f0e7b019614a1fbd254cb",
+    "flk-ff808181927f1276019614a170082641",
+    "flk-ff808181927f0e7b01967b6ec6a447d5",
+    "flk-ff808181927f12760196a4bfed8a17f1",
+    "flk-ff80818196802109019685863d821dab",
+    "flk-ff808181927f0e7b019666e45f114f68",
+    "flk-ff808181971b86bf01975e8d591e7271",
+    "flk-ff808181971b83ab01978cb844a3495e",
+    "flk-ff808181971b83ab0197969709c85938",
+    "flk-ff808181971b89730197c3c9d09c0a94",
+    "flk-ff808181987864eb01987e3a49802dee",
+    "flk-ff808181987864eb01987e403fd42eb1",
+    "flk-ff80818199614c1a01997e797d3d4f8d",
+    "flk-ff80818199e72d6e019a4c2511b77eae",
+    "flk-ff80818199e72d6e019a4c23dfa87e9c",
+    "flk-ff80818199e72d6e019a2d6a13230ddc",
+    "flk-ff80818199e72aa4019a4c254fea065a",
+    "flk-ff80818199e72c4f019a2865d6067a9b",
+    "flk-ff80818199e72c4f019a7b39db3f16da",
+    "flk-ff8081819aedd63e019b0744ee2736ff",
+    "flk-ff8081819aedd63e019b43b47cd742bb",
+    "flk-ff8081819c46f9bb019cf4b722a64c5a",
+    "flk-ff8081819aedd63e019b11a90e10005c",
+    "flk-ff8081819aedd759019b48c9a7fb0ee5",
+    "flk-ff8081819aedd63e019b4e0e73e90eb0",
+    "flk-ff8081819b697249019bc4885b332ea9",
+    "flk-ff8081819bdff260019be4a9df5e2275",
+    "flk-ff8081819bdff260019be8b748454259",
+    "flk-ff8081819cf9f396019dad94578a1d80",
+    "flk-ff8081819cf9f396019d6b19f14317fe",
+    "flk-ff8081819dba0be4019dd80dda2d51c5",
+    "flk-ff8081819e48b3aa019e872b82b24c4b",
+    "flk-ff8081819e48b44c019eee46da3b019a",
+    "flk-ff8081819f12cdb7019f3aa108f1424c",
+    "flk-ff8081819fad31e2019fdb23c0334d03",
+    "flk-ff8081819ff54a6401a01377d55b15b2",
+    "flk-ff8081819ff541ea01a040cf1be0516e",
+    "flk-ff8081819ff54a6401a05ac81da71244",
+    "flk-ff8081819ff54a6401a047538ed6334e",
+    "flk-ff8081819ff54a6401a040fd57680354",
+    "flk-ff8081819ff54ab801a12ded273151b4",
+    "mohrss-norm-2025-2",
+    "official-holiday-20241110"
+  ],
+  "date_only_law_ids": [
+    "flk-ff8080816f3e9784016f41f740360220",
+    "flk-ff8080816f3cbb3c016f40ef434b0c3e",
+    "flk-ff8080816f3cbb3c016f411a44f7173d",
+    "flk-ff8080816f3cbb3c016f4153bc772240",
+    "flk-ff8080816f3e9784016f4201bf5d028c",
+    "flk-ff8080816f3e9784016f424fe00c04e5",
+    "flk-ff8080816f3cbb3c016f40fd4631102f",
+    "flk-ff8080816f3cbb3c016f40f8971f0ef3",
+    "flk-ff8080816f3cbb3c016f4120931218db",
+    "flk-ff8080816f3cbb3c016f40a1b7230583",
+    "flk-ff8080816f3cbb3c016f40ea51880ae9",
+    "flk-ff8080816f3cbb3c016f41114fec14e9",
+    "flk-ff8080816f3e98bd016f41eb2b4a01cc",
+    "flk-ff8080816f3e98bd016f41f5b268023f",
+    "flk-ff8080816f3cbb3c016f40d306b705f3",
+    "flk-ff8080816f3cbb3c016f4087cdcc03d9",
+    "flk-ff8080816f3cbb3c016f4125dd7719de",
+    "flk-ff8080816f3cbb3c016f40ee9ee50c0f",
+    "flk-ff8080816f3cbb3c016f412e35e31b74",
+    "flk-ff8080816f3cbb3c016f414082e71ee1",
+    "flk-ff8080816f3cbb3c016f40f97d360f29",
+    "flk-4028abcc61277793016127ddc4c21c8c",
+    "flk-4028abcc61277793016127f48ae434a7",
+    "flk-4028abcc61277793016127d48c8d1399",
+    "flk-4028abcc61277793016127e56ce32479",
+    "flk-4028abcc6127779301612804298045c5",
+    "flk-4028abcc612777930161286280f8218d",
+    "flk-4028abcc61277793016127d86a0e1763",
+    "flk-4028abcc61277793016127dc5d9c1b26",
+    "flk-4028abcc612777930161281594985656",
+    "flk-4028abcc6127779301612823b5c565d9",
+    "flk-4028abcc6127779301612805207446c9",
+    "flk-4028abcc61277793016127f406eb3412",
+    "flk-2c90e5b96c128b4c016d70d7a80a2d3f",
+    "flk-4028abcc61277793016128252cf96785",
+    "flk-4028abcc61277793016128641e392311",
+    "flk-4028abcc61277793016127e39f7922a9",
+    "flk-4028abcc61277793016127d9bce318a3",
+    "flk-4028abcc6127779301612802378e43ce",
+    "flk-4028abcc61277793016127ec28ac2bdf",
+    "flk-4028abcc61277793016127c708ff07df",
+    "flk-4028abcc61277793016127fa0f8b3ad0",
+    "flk-4028abcc61277793016127e40a542314",
+    "flk-4028abcc612777930161285c7f741bc0",
+    "flk-2c90e5b96c128b4c016d712751092d4a",
+    "flk-4028abcc61277793016128631cca2229",
+    "flk-4028abcc6127779301612853b3a21349",
+    "flk-4028abcc61277793016127f7ace83831",
+    "flk-4028abcc61277793016127d7e17916d8",
+    "flk-4028abcc61277793016128895a724039",
+    "flk-4028abcc61277793016127df1e481df4",
+    "flk-4028abcc6127779301612802ad46444c",
+    "flk-4028abcc61277793016127f46947347f",
+    "flk-4028abcc612777930161280fb00b501e",
+    "flk-4028abcc61277793016127e83423276d",
+    "flk-4028abcc61277793016128037d53452f",
+    "flk-4028abcc61277793016127f396423395",
+    "flk-2c90e5ba65c68cf70167aaad7de22016",
+    "flk-4028abcc61277793016127efb55a2f83",
+    "flk-4028abcc6127779301612802089a4397",
+    "flk-4028abcc61277793016127eb12472aa2",
+    "flk-4028abcc61277793016128266c2968f5",
+    "flk-4028abcc61277793016127e2ae6e21a1",
+    "flk-4028abcc61277793016127eefd192ecf",
+    "flk-4028abcc61277793016127dac31419a5",
+    "flk-4028abcc612777930161281385e75417",
+    "flk-4028abcc612777930161280d7b384ded",
+    "flk-4028abcc61277793016127ec94422c4d",
+    "flk-4028abcc61277793016127e1173f1ff9",
+    "flk-4028abcc61277793016127c80e8208ee",
+    "flk-4028abcc612777930161285e9b3a1dd0",
+    "flk-4028abcc6127779301612817192657b0",
+    "flk-4028abcc61277793016127c8163d08f6",
+    "flk-4028abcc61277793016128155b025615",
+    "flk-4028abcc612777930161285c144f1b60",
+    "flk-4028abcc612777930161281dab745ef4",
+    "flk-4028abcc6127779301612802180543aa",
+    "flk-4028abcc61277793016127ce9c300e8a",
+    "flk-4028abcc61277793016128156477561f",
+    "flk-4028abcc612777930161280056e541a6",
+    "flk-4028abcc612777930161284001357f7d",
+    "flk-4028abcc6127779301612801f1614380",
+    "flk-4028abcc61277793016127cc68530cb8",
+    "flk-4028abcc61277793016127e10a581feb",
+    "flk-4028abcc61277793016128093f6b4b28",
+    "flk-4028abcc6127779301612802055a4393",
+    "flk-4028abcc61277793016127c6d81807aa",
+    "flk-4028abcc61277793016127f45ee83476",
+    "flk-4028abcc61277793016127f0f9ab30be",
+    "flk-4028abcc6127779301612846fc8c0618",
+    "flk-4028abcc61277793016127c415c804fa",
+    "flk-4028abcc612777930161287697f93483",
+    "flk-4028abcc6127779301612840a4e10026",
+    "flk-4028abcc612777930161283d0a177c81",
+    "flk-4028abcc6127779301612866c70f258d",
+    "flk-4028abcc612777930161283d6d9c7ce9",
+    "flk-4028abcc6127779301612859e7641948",
+    "flk-4028abcc61277793016127e7b65b26e6",
+    "flk-4028abcc612777930161280625b847d2",
+    "flk-4028abcc61277793016127deee671dc0",
+    "flk-4028abcc61277793016128121bc952a7",
+    "flk-4028abcc61277793016127fbf4b83ce8",
+    "flk-4028abcc61277793016127d6862b157e",
+    "flk-4028abcc61277793016128188817593e",
+    "flk-4028abcc612777930161286bb1392a26",
+    "flk-4028abcc6127779301612876d2a934be",
+    "flk-4028abcc612777930161280871a14a6c",
+    "flk-4028abcc6127779301612804f0f04699",
+    "flk-4028abcc61277793016127dd403c1c06",
+    "flk-4028abcc6127779301612850f71c10b6",
+    "flk-4028abcc612777930161287a3e8536fc",
+    "flk-4028abcc6127779301612822c18264bc",
+    "flk-4028abcc61277793016127e7e1f62716",
+    "flk-4028abcc61277793016127f3b71c33b7",
+    "flk-4028abcc61277793016127d80d381704",
+    "flk-4028abcc61277793016127e291b12181",
+    "flk-4028abcc612777930161283c39577ba8",
+    "flk-4028abcc612777930161288a039940ca",
+    "flk-4028abcc6127779301612804bf6e465e",
+    "flk-4028abcc61277793016127fac6903ba1",
+    "flk-4028abcc61277793016127ec05092bb6",
+    "flk-4028abcc6127779301612800cc6a4233",
+    "flk-4028abcc6127779301612837cf697754",
+    "flk-4028abcc6127779301612862ca1421d6",
+    "flk-4028abcc612777930161280aa1814be0",
+    "flk-4028abcc61277793016127eee2f52eb3",
+    "flk-4028abcc6127779301612841dd9a015f",
+    "flk-4028abcc612777930161280510c446b9",
+    "flk-4028abcc6127779301612847d0b106e1",
+    "flk-4028abcc612777930161285bdb791b29",
+    "flk-4028abcc61277793016127c8d43609ab",
+    "flk-4028abcc61277793016127ff47034084",
+    "flk-4028abcc6127779301612806044747b2",
+    "flk-4028abcc61277793016127eb90c72b37",
+    "flk-4028abcc61277793016127e3f2eb22f8",
+    "flk-4028abcc61277793016128587b7e17cf",
+    "flk-4028abcc612777930161283929d078a1",
+    "flk-4028abcc612777930161288a196040db",
+    "flk-4028abcc61277793016127dc9fc81b69",
+    "flk-4028abcc61277793016127f796d4381d",
+    "flk-4028abcc61277793016128552fd01498",
+    "flk-4028abcc61277793016128455f0504ad",
+    "flk-4028abcc61277793016128232a126534"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80808174915f36017494cbd7bf0187",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80808174915f36017494cbd7bf0187",
+      "ossFile": {
+        "ossWordPath": "prod/20200731/1138e12b1c6d406096dc72237344b6bf.docx",
+        "ossWordOfdPath": "prod/20200731/1138e12b1c6d406096dc72237344b6bf.ofd",
+        "ossWordOfdSize": 136241,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "四川省人民代表大会常务委员会",
+      "gbrq": "2020-07-31",
+      "sxrq": "2020-09-01",
+      "title": "四川省工伤保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "df8c1a1e17dd0b9995cd31fdd8a9b20233fe0785334c580c88e449cce6387e78"
+}

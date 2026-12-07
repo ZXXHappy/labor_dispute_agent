@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d9030183d0a0f75334e5",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d9030183d0a0f75334e5",
+      "ossFile": {
+        "ossWordPath": "prod/20220826/fce199ef48fd42a1b1cdce49ec5fa74f.docx",
+        "ossWordOfdPath": "prod/20220826/fce199ef48fd42a1b1cdce49ec5fa74f.ofd",
+        "ossWordOfdSize": 241772,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818364d9030183d0a0f75334e5",
+          "title": "黑龙江省安全生产条例",
+          "gbrq": "2022-08-26",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8080816eb1afb8016ec03330147182",
+          "title": "黑龙江省安全生产条例",
+          "gbrq": "2018-04-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127eb66d12b05",
+          "title": "黑龙江省安全生产条例",
+          "gbrq": "2014-12-17",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181835fb1140183e5255a1d3ee5",
+          "title": "公告第54号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb68f0183e525376e3efd",
+          "title": "说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb1140183e52529e23edd",
+          "title": "修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb1140183e52514fd3ed9",
+          "title": "审议结果报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "黑龙江省人民代表大会常务委员会",
+      "gbrq": "2022-08-26",
+      "sxrq": "2022-11-01",
+      "title": "黑龙江省安全生产条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "286ac7353a3b992ac7596c57648a7e4dcb205480342f880c3a9d3ddfe36ef5e0"
+}

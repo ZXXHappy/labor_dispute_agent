@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818364d9f60183b6d4cd700d7d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818364d9f60183b6d4cd700d7d",
+      "ossFile": {
+        "ossWordPath": "prod/20220926/98de997ddf2345c98d7bb258ba87747b.docx",
+        "ossWordOfdPath": "prod/20220926/98de997ddf2345c98d7bb258ba87747b.ofd",
+        "ossWordOfdSize": 98714,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181835fb1140183bb5597712a5b",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb68f0183bb557bcf2ad2",
+          "title": "关于《湖南省职业病防治若干规定（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb68f0183bb556cc52acd",
+          "title": "修改情况的汇报",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181835fb68f0183bb5556a72ac8",
+          "title": "审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2022-09-26",
+      "sxrq": "2023-01-01",
+      "title": "湖南省职业病防治若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "53a52267c7450bf1cf83f3e9da7fbd549e5c0c0951b80417f9fa65d9834ac04b"
+}

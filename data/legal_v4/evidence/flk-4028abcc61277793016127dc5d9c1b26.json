@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127dc5d9c1b26",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127dc5d9c1b26",
+      "ossFile": {
+        "ossWordPath": "prod/19990924/1b971db90cf84b87b3adbb9ecf02ecb4.docx",
+        "ossWordOfdPath": "prod/19990924/1b971db90cf84b87b3adbb9ecf02ecb4.ofd",
+        "ossWordOfdSize": 109422,
+        "ossPdfPath": "prod/19990924/927af58c19eb4b429154b5c32a217cb2.PDF",
+        "ossPdfOfdPath": "prod/19990924/927af58c19eb4b429154b5c32a217cb2.ofd",
+        "ossPdfOfdSize": 2562064
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "1999-09-24",
+      "sxrq": null,
+      "title": "河南省企业集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9b7dbf8ac6aa86c7fbf446a9ebf5006215c217cbf4f0194cd5f24b6c3eb5c2bb"
+}

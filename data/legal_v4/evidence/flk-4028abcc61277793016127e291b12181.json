@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127e291b12181",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127e291b12181",
+      "ossFile": {
+        "ossWordPath": "prod/20121129/5ff2ce18ce9e42d18906e017a13f7eab.docx",
+        "ossWordOfdPath": "prod/20121129/5ff2ce18ce9e42d18906e017a13f7eab.ofd",
+        "ossWordOfdSize": 133361,
+        "ossPdfPath": "prod/20121129/219a0715f7e74e09b50d553bc96c601c.pdf",
+        "ossPdfOfdPath": "prod/20121129/219a0715f7e74e09b50d553bc96c601c.ofd",
+        "ossPdfOfdSize": 305806
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2012-11-29",
+      "sxrq": null,
+      "title": "山西省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "25f7e13cf40da04b40f0afcadfece2cbd1a1ac3c6091501be0df7660ff8c7875"
+}

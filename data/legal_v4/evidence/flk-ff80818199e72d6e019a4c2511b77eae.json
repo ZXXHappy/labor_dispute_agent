@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818199e72d6e019a4c2511b77eae",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818199e72d6e019a4c2511b77eae",
+      "ossFile": {
+        "ossWordPath": "prod/20250930/2adfb3c40ca743d9a7a5350533a721e1.docx",
+        "ossWordOfdPath": "prod/20250930/2adfb3c40ca743d9a7a5350533a721e1.ofd",
+        "ossWordOfdSize": 135319,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818199e72d6e019a4c2511b77eae",
+          "title": "内蒙古自治区企业工资集体协商条例",
+          "gbrq": "2025-09-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161289231d548d1",
+          "title": "内蒙古自治区企业工资集体协商条例",
+          "gbrq": "2012-07-21",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081819a4dd06d019a57d60c440a13",
+          "title": "内蒙古自治区第十四届人民代表大会常务委员会公告第七十一号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57d5819a09f4",
+          "title": "内蒙古自治区人民代表大会常务委员会关于修改《内蒙古自治区公司职工董事职工监事条例》等4件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57d5e57c0a07",
+          "title": "关于《〈内蒙古自治区公司职工董事职工监事条例〉等4件地方性法规(修正草案)》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819a4dd06d019a57d5d2430a01",
+          "title": "内蒙古自治区人民代表大会法制委员会关于《〈内蒙古自治区公司职工董事职工监事条例〉等4件地方性法规（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "内蒙古自治区人民代表大会常务委员会",
+      "gbrq": "2025-09-30",
+      "sxrq": "2025-12-01",
+      "title": "内蒙古自治区企业工资集体协商条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9250b56ff63bba1e4de94212e0a6cb67e4d4da85c3c45aed4fb286935d85cc67"
+}

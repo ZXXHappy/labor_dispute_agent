@@ -1,0 +1,34 @@
+{
+  "source_generation": "83f0939d1f75b4da7555d45b5c0fae7469558d299c8d3fc670b3fb6081217cf0",
+  "source_commit": "751786201059a55816177936c358f6419e6801a6",
+  "sizes": [
+    300,
+    500,
+    1000
+  ],
+  "law_ids": [
+    "flk-2933e1a00644487bbd43d0960cb01931",
+    "flk-2c909fdd678bf17901678bf64f28039d",
+    "flk-2c909fdd678bf17901678bf74d7106b3",
+    "flk-4028abcc612777930161283c39577ba8",
+    "flk-4028abcc6127779301612845bb5c04fa",
+    "flk-4028abcc61277793016128587b7e17cf",
+    "flk-ff8080816f135f46016f20f16ee11737",
+    "flk-ff8080816f3cbb3c016f40927caf049c",
+    "flk-ff8080816f3e9784016f423752750349",
+    "flk-ff8080816f3e98bd016f420b9b460371",
+    "flk-ff80808177e75f88017800739d621b12",
+    "flk-ff80818198a7eafa0199329bcc11687f",
+    "flk-ff8081819b697249019bc4885b332ea9",
+    "flk-ff8081819e48b44c019eee46da3b019a",
+    "mohrss-431556",
+    "mohrss-431557"
+  ],
+  "parents": 878,
+  "parent_hash": "a4d0d91d7ace862f76be452de8e52c11b76d0b558f8215b05347fcbc29a1cfb7",
+  "gold_sha256": "dcbc2a8b22aa22069ca439293300c871a99b60016f6d97ca2db82cde81a1f92a",
+  "queries": 44,
+  "long_definition": "gold parent >300 characters; >1000 subgroup also reported",
+  "selection_rule": "Accuracy first; prefer smaller size only with better long-parent Recall/MRR and no lower overall Recall/MRR; ties prefer fewer chunks. Small sample cannot establish statistical significance.",
+  "latency": "Same precomputed real query embeddings for all groups; timer includes Milvus RRF, actual Rerank and SQLite restoration, excludes shared query embedding. One interleaved pass; no throughput claim."
+}

@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819aedd63e019b11a90e10005c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819aedd63e019b11a90e10005c",
+      "ossFile": {
+        "ossWordPath": "prod/20251203/c6510671740e4ce080ddd6bf592505ca.docx",
+        "ossWordOfdPath": "prod/20251203/c6510671740e4ce080ddd6bf592505ca.ofd",
+        "ossWordOfdSize": 162183,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081819aedd63e019b11a90e10005c",
+          "title": "贵州省工会条例",
+          "gbrq": "2025-12-03",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081818364d9f60183c6418c216b6e",
+          "title": "贵州省工会条例",
+          "gbrq": "2021-11-26",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc61277793016127d0c2ab1073",
+          "title": "贵州省工会条例",
+          "gbrq": "2004-09-24",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "9c6c825701b84c52933842e16ecd4c20",
+          "title": "《贵州省工会条例》的公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "325ab86c32844733be639ff1cfda3a6b",
+          "title": "关于《贵州省工会条例（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ed8536c15ec24564b582ba76008af435",
+          "title": "贵州省人民代表大会法制委员会关于《贵州省工会条例（修订草案二次审议修改稿）》修改情况的报告",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "bb6d897a89164278b397ed2dffb1aa8e",
+          "title": "贵州省人民代表大会法制委员会关于《贵州省工会条例（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵州省人民代表大会常务委员会",
+      "gbrq": "2025-12-03",
+      "sxrq": "2026-01-01",
+      "title": "贵州省工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "e0fc5733a182b55a27ab1a0b210be86004e437a59c1e9b62d2f519b6eb927279"
+}

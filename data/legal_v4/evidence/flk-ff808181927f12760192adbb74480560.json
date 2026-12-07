@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f12760192adbb74480560",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f12760192adbb74480560",
+      "ossFile": {
+        "ossWordPath": "prod/20240930/ef989c1f032e4c66a29b50836a6edf96.docx",
+        "ossWordOfdPath": "prod/20240930/ef989c1f032e4c66a29b50836a6edf96.ofd",
+        "ossWordOfdSize": 138155,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f12760192adbb74480560",
+          "title": "石家庄市实施《中华人民共和国工会法》办法",
+          "gbrq": "2024-09-30",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161287d31183872",
+          "title": "石家庄市实施《中华人民共和国工会法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b0192ff537d7658ad",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192ff536c4558a2",
+          "title": "关于批准《石家庄市实施〈中华人民共和国工会法〉办法》的决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b0192ff5376f158a9",
+          "title": "关于《石家庄市实施〈中华人民共和国工会法〉办法》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b2d1a0192ff53715d59d9",
+          "title": "关于《石家庄市实施〈中华人民共和国工会法〉办法》初步审查意见的报告（书面）",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "石家庄市人民代表大会常务委员会",
+      "gbrq": "2024-09-30",
+      "sxrq": "2024-09-30",
+      "title": "石家庄市实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "94b21597d31817f97f6eaaa2cbb1d78436de57cef02f7e4da044080da97c3831"
+}

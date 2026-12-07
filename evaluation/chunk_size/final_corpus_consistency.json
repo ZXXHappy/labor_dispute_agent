@@ -1,0 +1,13 @@
+{
+  "sample_parent_count": 878,
+  "all_sample_parents_identical_to_final_corpus": true,
+  "final_generation_inputs_sha256": {
+    "catalog.json": "ff9d62f5bc9ba975f6e458a9400b1cbdbc60acb5ddc7706fb5d2c70b8252d7aa",
+    "provisions.json": "ddb139d5dc33347f53c6c8797b7c2c928ca4053f05ee14584690357e0b8b71a3",
+    "chunks.jsonl": "71f38619d74154e0e812fc1e4e5d10ee5fe11f68b96ce8cdc32d269bf0793420",
+    "issues.jsonl": "fbce70837a9014d51f1cadc4a624ed958d9102e7e504894076b4c94d3c15f414",
+    "statistics.json": "45744aaff004ffaa1ec7185752d2539226641dc3e0fce93333b64c24aad5dc91"
+  },
+  "selected_chunk_size": 1000,
+  "note": "Final corpus also fixes a non-sample notification attachment continuation boundary and clarifies audit notes. Experiment parents, questions and retrieval inputs were unchanged."
+}

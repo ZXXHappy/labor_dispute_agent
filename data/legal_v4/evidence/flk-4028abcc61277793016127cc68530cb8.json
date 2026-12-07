@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127cc68530cb8",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127cc68530cb8",
+      "ossFile": {
+        "ossWordPath": "prod/20091125/bdcaa8233d6b42389b5ec51430e11fd9.docx",
+        "ossWordOfdPath": "prod/20091125/bdcaa8233d6b42389b5ec51430e11fd9.ofd",
+        "ossWordOfdSize": 95057,
+        "ossPdfPath": "prod/20091125/f3dd21370070442e8d6afb54929a974c.pdf",
+        "ossPdfOfdPath": "prod/20091125/f3dd21370070442e8d6afb54929a974c.ofd",
+        "ossPdfOfdSize": 167992
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "贵州省人民代表大会常务委员会",
+      "gbrq": "2009-11-25",
+      "sxrq": null,
+      "title": "贵州省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "704e58e7192a78dab604c2c9e0722ea341e1b853b8853a3b8dcf95c8f42e2cb3"
+}

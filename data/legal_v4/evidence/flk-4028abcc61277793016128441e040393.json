@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128441e040393",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128441e040393",
+      "ossFile": {
+        "ossWordPath": "prod/20150528/b7599702c44b4b60ab760108c11beba6.docx",
+        "ossWordOfdPath": "prod/20150528/b7599702c44b4b60ab760108c11beba6.ofd",
+        "ossWordOfdSize": 133865,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "陕西省人民代表大会常务委员会",
+      "gbrq": "2015-05-28",
+      "sxrq": "2015-05-28",
+      "title": "陕西省企业工资支付条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "6b8e8d0fc40d32624a37b72f07ca88604538c0adcb46fa193d7639019e3eb66f"
+}

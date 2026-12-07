@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-07",
+  "evidence_files": {
+    "evidence/reassessment/collective-contract-web.json": "837d406a34e80a17506abd2ad7be24936b39f8547c987e1e8c3aab148ed2d78a",
+    "evidence/reassessment/rule-cleanup-web.json": "9fc8bf7f6eb42c746765c412be9bec76a034a6c4665023cf03871923d48a71da",
+    "evidence/reassessment/relationship-current-2026-web.json": "6d30038667c09fd4cfa735da50c02f6866bc0e7d912e4d268e3fb4d6d64636c9"
+  },
+  "findings": [
+    {
+      "law_id": "mohrss-431588",
+      "title": "集体合同规定",
+      "result": "继续待核验",
+      "basis": "北京政府正文页标记有效，广州2026汇编列入现行政策；上海人社转发的官方清理通知曾列为与劳动合同法不一致的拟修订规章。缺少逐条适用关系闭环，本轮不凭标题和当前标签放行。"
+    },
+    {
+      "law_id": "mohrss-431555",
+      "title": "企业经济性裁减人员规定",
+      "result": "继续待核验",
+      "basis": "广州2026汇编列入，但官方清理文件提示与劳动合同法不一致；未完成上游全文版本和具体条款适用关系核验。"
+    },
+    {
+      "law_id": "mohrss-431568",
+      "title": "违反《劳动法》有关劳动合同规定的赔偿办法",
+      "result": "继续待核验",
+      "basis": "官方转载存在但有效性栏未明确；官方清理曾提示与劳动合同法不一致；未以转载年份或第三方有效标签替代现行条款核验。"
+    }
+  ]
+}

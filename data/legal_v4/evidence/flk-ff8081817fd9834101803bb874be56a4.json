@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817fd9834101803bb874be56a4",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817fd9834101803bb874be56a4",
+      "ossFile": {
+        "ossWordPath": "prod/20220324/6edb4e9a50fa4d409766dfc5b3340515.doc",
+        "ossWordOfdPath": "prod/20220324/6edb4e9a50fa4d409766dfc5b3340515.ofd",
+        "ossWordOfdSize": 181191,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181804a236a01805aab88d40515",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181804a1c5001805aab6f4e05b9",
+          "title": "自治区人民政府关于《广西壮族自治区人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181804a236a01805aab626f0510",
+          "title": "自治区人大法制委员会关于《广西壮族自治区人力资源市场条例（草案二次审议稿）》的修改说明",
+          "titleHighLight": null,
+          "busiType": "修改情况的汇报",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181804a1f1a01805aab517905be",
+          "title": "自治区人大法制委员会关于《广西壮族自治区人力资源市场条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181804a1f1a01805aab963a05c9",
+          "title": "自治区人大社会建设委员会关于《广西壮族自治区人力资源市场条例（草案）》的审议报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "广西壮族自治区人大常务委员会",
+      "gbrq": "2022-03-24",
+      "sxrq": "2022-05-01",
+      "title": "广西壮族自治区人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "d783f27663568715088df525e3a8812cbe89da294fc27a52199d32c77194f8ba"
+}

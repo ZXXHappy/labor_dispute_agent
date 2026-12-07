@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128641e392311",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128641e392311",
+      "ossFile": {
+        "ossWordPath": "prod/20010727/ccfb397850aa43679f0043cd4d61ba3c.docx",
+        "ossWordOfdPath": "prod/20010727/ccfb397850aa43679f0043cd4d61ba3c.ofd",
+        "ossWordOfdSize": 108671,
+        "ossPdfPath": "prod/20010727/edc265a7745f461fbd53456a1882825e.pdf",
+        "ossPdfOfdPath": "prod/20010727/edc265a7745f461fbd53456a1882825e.ofd",
+        "ossPdfOfdSize": 1078219
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "辽宁省人民代表大会常务委员会",
+      "gbrq": "2001-07-27",
+      "sxrq": null,
+      "title": "辽宁省失业保险条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "7c411e3019234c0f395626e65156de8943344c71cbc7bf3d9dc3fd18f38d1cd1"
+}

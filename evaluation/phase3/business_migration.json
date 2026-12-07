@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "database": "labor_business",
+  "backup": "data\\backups\\phase3\\20261207T133228471767.sqlite3",
+  "tables": {
+    "case_commits": {
+      "count": 4,
+      "sha256": "b9be3d47ede548614826c2cac2420b57aa64eed2fdcefb7ff5fa60a4c047ba0e"
+    },
+    "case_turns": {
+      "count": 5,
+      "sha256": "36768e1782dbaf750fa43bea9c2057bbdd4bbbcd818f6d7f2a3b97dfdfc7b1bd"
+    },
+    "cases": {
+      "count": 11,
+      "sha256": "af0e9fa5220ccd303308ce33eb8904a0b44f75a076f009b94f7c5de73e48fb4f"
+    },
+    "turn_events": {
+      "count": 81,
+      "sha256": "f0d8281b6931c8c7eee4ec9a50ce52a45bdc8bc9f9f106424a9e6936e2b4d2fc"
+    }
+  },
+  "checkpoint": "retained_sqlite"
+}

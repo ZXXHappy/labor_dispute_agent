@@ -1,0 +1,167 @@
+{
+  "flk-ff80808177e75f88017800739d621b12": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.court.gov.cn/zixun/xiangqing/472691.html",
+    "evidence_files": {
+      "evidence/judicial2.html": "adebfb788510a17b75972367fd6ceee055215ab75151f3fdd1ab5ffc70ff87c4"
+    },
+    "partial_review_complete": true,
+    "replacements": {
+      "article:32": {
+        "original_sha256": "09d762a5951b1f79f8c9d59cd02726c22d7206d99e18a082f1c3d25cc26a5cad",
+        "text": "企业停薪留职人员、未达到法定退休年龄的内退人员、下岗待岗人员以及企业经营性停产放长假人员，因与新的用人单位发生用工争议而提起诉讼的，人民法院应当按劳动关系处理。",
+        "removed_text": "用人单位与其招用的已经依法享受养老保险待遇或者领取退休金的人员发生用工争议而提起诉讼的，人民法院应当按劳务关系处理。",
+        "effective_from": "2025-09-01",
+        "basis_article": "21",
+        "note": "Only paragraph 1 repealed; preserve original paragraph 2 without renumbering."
+      }
+    }
+  },
+  "flk-ff8080816f3cbb3c016f41260ca619e7": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=629",
+    "evidence_files": {
+      "evidence/worktime.html": "6c6ab11413723cf86ef8c631943e526e8d5bed9f6e8f2b93c6ac8404e0978d8c"
+    },
+    "effective": "1995-05-01",
+    "note": "Article 9 commencement; 1997-05-01 is the final enterprise transition deadline."
+  },
+  "official:gov-cn:521605:consolidated": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://app.www.gov.cn/govdata/gov/202411/12/521605/article.html",
+    "evidence_files": {
+      "evidence/holiday.html": "131be90ed14f13512999b8de8c2fa4a0f567ec131d8f6ef0c15e829af4d598b9"
+    },
+    "verified_current": true,
+    "effective": "2025-01-01",
+    "promulgated": "2024-11-10",
+    "issuer": "国务院",
+    "note": "2024 amendment decision article 2 republishes complete regulations; effective 2025-01-01."
+  },
+  "mohrss-norm-2025-2": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://app.www.gov.cn/govdata/gov/202501/02/523227/article.html",
+    "evidence_files": {
+      "evidence/conversion.html": "2fee145c1334fac2c9206dc2f489fe39f426b43e2a7e1f3d2457e77edd0b462d"
+    },
+    "verified_current": true,
+    "effective": "2025-01-01",
+    "promulgated": "2025-01-01",
+    "issuer": "人力资源和社会保障部",
+    "text_source_url": "https://app.www.gov.cn/govdata/gov/202501/02/523227/article.html",
+    "note": "Current 2025 replacement; the 2008 notice is explicitly repealed."
+  },
+  "mohrss-431557": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105606656151693.pdf",
+    "text_source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105606656151693.pdf",
+    "evidence_files": {
+      "evidence/wagespdf.pdf": "f9a3da3755d290cd62fa59bca3549e8c534348a94a247cbb99bcf3f9d5b3ce61"
+    },
+    "effective": "1995-01-01",
+    "promulgated": "1994-12-06",
+    "issuer": "劳动部",
+    "note": "Compared every article to official ministry rule PDF; removed page headers only in comparison, source JSON not rewritten. Official published current regulation source; no later repeal found in reviewed sources."
+  },
+  "mohrss-431556": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229611332535578.pdf",
+    "text_source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229611332535578.pdf",
+    "evidence_files": {
+      "evidence/medicalpdf.pdf": "264e751ac28a095bfe33cac943a0b918d959744ee4c4e36393ee5f2d39dfbb3a"
+    },
+    "effective": "1995-01-01",
+    "promulgated": "1994-12-01",
+    "issuer": "劳动部",
+    "note": "Compared every article to official ministry rule PDF; removed page headers only in comparison, source JSON not rewritten. Official published current regulation source; no later repeal found in reviewed sources."
+  },
+  "mohrss-431587": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf",
+    "text_source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211230630480094696.pdf",
+    "evidence_files": {
+      "evidence/minimumpdf.pdf": "5a3f427ebfe31d089796e6ac5726e3f4d3610f9a03ec7ea5bb5ddba160972993"
+    },
+    "effective": "2004-03-01",
+    "promulgated": "2004-01-20",
+    "issuer": "劳动和社会保障部",
+    "attachments_reviewed": true,
+    "excluded_units": {
+      "annex:1": "annex_effect_pending",
+      "annex:2": "annex_effect_pending",
+      "annex:3": "annex_effect_pending"
+    },
+    "note": "All 15 articles and attached calculation method compared with official rule PDF, ignoring whitespace and NFKC typography only. Attachment separated from article 15. The attached 20.92-day formula may conflict with later working-day notices; all attachment units pending applicability review, excluded without rewriting numbers."
+  },
+  "mohrss-431561": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.gdwc.gov.cn/zjwcrsj/gkmlpt/content/2/2022/mpost_2022013.html",
+    "text_source_url": "https://www.gdwc.gov.cn/zjwcrsj/gkmlpt/content/2/2022/mpost_2022013.html",
+    "evidence_files": {
+      "evidence/hours.html": "257a476a9f70fed2ff1868fc89d6e683bd2c9830e383a05b2a1125748bfaf17a"
+    },
+    "effective": "1995-01-01",
+    "promulgated": "1994-12-14",
+    "issuer": "劳动部",
+    "note": "Official government page explicitly identifies this national rule as current. Articles 1-7 matched ignoring whitespace/NFKC; article 8 has equivalent Chinese/Arabic 1995-01-01 commencement notation."
+  },
+  "flk-ff8080816f3e98bd016f420b9b460371": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=208",
+    "text_source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=208",
+    "evidence_files": {
+      "evidence/annual.html": "bd474614e2c74788fc3859bb6fce3c2a5e50670feb6e0320b62594dbdc86758e"
+    },
+    "effective": "2008-01-01",
+    "note": "Current NPC version identity verified; all article bodies compared with the official Ministry of Justice administrative regulations repository. Commencement is stated in the official full text."
+  },
+  "flk-ff8080816f3cbb3c016f40927caf049c": {
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+    "text_source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+    "evidence_files": {
+      "evidence/implementation.html": "6495dcd825de20be76199d47474b28ffcfc48bdb154720d21f31140613f0fb87"
+    },
+    "effective": "2008-09-18",
+    "note": "Current NPC version identity verified; all article bodies compared with the official Ministry of Justice administrative regulations repository. Commencement is stated in the official full text."
+  },
+  "mohrss-431577": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201705/t20170522_781175.html",
+    "text_source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201705/t20170522_781175.html",
+    "evidence_files": {
+      "evidence/reassessment/collective-wage-web.json": "f65484358bfa93294e9abb1addbdb1ef3c7e222f685cf232273f3f634a936457"
+    },
+    "issuer": "劳动和社会保障部",
+    "note": "Official Beijing government page explicitly reports effectiveness as positive; ministry order 9, all 26 article bodies matched ignoring whitespace/NFKC. Website reposting date is not adopted as promulgation or commencement. Dates remain unknown."
+  },
+  "mohrss-431596": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229590352867273.pdf",
+    "text_source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229590352867273.pdf",
+    "evidence_files": {
+      "evidence/reassessment/annual-method-pdf.pdf": "94380076b87fa4ef551d51c5b6229e684d7b51798ca7a02a29a393f4f369dcd9",
+      "evidence/reassessment/annual-2026-web.json": "73d7fb76cbc3fac3705a8247400651c39ff45228ae06a127da58a1cb29898313"
+    },
+    "issuer": "人力资源和社会保障部",
+    "note": "All 19 articles compared with the official ministry regulation PDF after removing whitespace, NFKC typography and standalone X extraction/page markers; continued application corroborated by 2026-04-13 official republication of ministry explanation. Ministry order 1. Missing normalized date fields remain warnings; no reposting date substituted."
+  },
+  "mohrss-norm-2005-12": {
+    "verified_current": true,
+    "checked_on": "2026-12-07",
+    "evidence_url": "https://rsj.gz.gov.cn/ywzt/ldgx/ldlscjg/ldgx/content/post_10801483.html",
+    "text_source_url": "https://rsj.beijing.gov.cn/xxgk/2024zcwj/202409/t20240905_3791004.html",
+    "evidence_files": {
+      "evidence/reassessment/relationship-text-web.json": "ab72f85f2f91dd3309eaf33e540142a6cc95844beab73ad95d39392d4cd945c5",
+      "evidence/reassessment/relationship-current-2026-web.json": "6d30038667c09fd4cfa735da50c02f6866bc0e7d912e4d268e3fb4d6d64636c9"
+    },
+    "issuer": "劳动和社会保障部",
+    "note": "2026-05-09 Guangzhou HRSS notice explicitly lists this national notice among current effective policies. Substantive national-notice units compared with the attachment on Beijing HRSS page, excluding local forwarding additions; upstream heading/date typography and colon-versus-semicolon variant are retained as source typography, not asserted to be a byte-identical official transcription. Forwarding dates are not national-law dates."
+  }
+}

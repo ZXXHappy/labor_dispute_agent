@@ -1,0 +1,55 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=f77b02f59d8e4b2e8299e4bf37f8862f",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "f77b02f59d8e4b2e8299e4bf37f8862f",
+      "ossFile": {
+        "ossWordPath": "prod/20241110/55aeaf3c01814eacb59d885a59412a10.docx",
+        "ossWordOfdPath": "prod/20241110/55aeaf3c01814eacb59d885a59412a10.ofd",
+        "ossWordOfdSize": 34572,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff808181927b083b01936d0ba1a130d2",
+          "title": "中华人民共和国国务院令第795号",
+          "titleHighLight": null,
+          "busiType": "国务院令",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181927b083b01936d0bb65930d4",
+          "title": "其他",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "pdf",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": [
+        {
+          "bbbs": "ff8080816f3e98bd016f41eff78401f8",
+          "title": "全国年节及纪念日放假办法"
+        }
+      ],
+      "flxz": "修改、废止的决定",
+      "zdjgName": "国务院",
+      "gbrq": "2024-11-10",
+      "sxrq": "2025-01-01",
+      "title": "国务院关于修改《全国年节及纪念日放假办法》的决定",
+      "sxx": null,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "303d6c60fbf23bb72f78bf9b7ae6b5bf884c2271431ae965b5ff4c44ae7e8c7d"
+}

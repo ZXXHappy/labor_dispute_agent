@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016128631cca2229",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016128631cca2229",
+      "ossFile": {
+        "ossWordPath": "prod/20030806/c0933d1ee0584b34a7a2cdfa6040b703.docx",
+        "ossWordOfdPath": "prod/20030806/c0933d1ee0584b34a7a2cdfa6040b703.ofd",
+        "ossWordOfdSize": 90623,
+        "ossPdfPath": "prod/20030806/331ffd4fd9f94f0ab88109f5ccf88643.pdf",
+        "ossPdfOfdPath": "prod/20030806/331ffd4fd9f94f0ab88109f5ccf88643.ofd",
+        "ossPdfOfdSize": 144738
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "福建省人民代表大会常务委员会",
+      "gbrq": "2003-08-06",
+      "sxrq": null,
+      "title": "福建省外商投资企业工会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "96dfd3c08eb4bedf82e01ca1a89e90a1ce09b23b3fb345758cc3784b94e5132c"
+}

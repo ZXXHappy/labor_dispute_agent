@@ -1,0 +1,66 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819e48b3aa019e872b82b24c4b",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819e48b3aa019e872b82b24c4b",
+      "ossFile": {
+        "ossWordPath": "prod/20260518/bb20ed8fe71c4b1090e1f9b95f9967f4.docx",
+        "ossWordOfdPath": "prod/20260518/bb20ed8fe71c4b1090e1f9b95f9967f4.ofd",
+        "ossWordOfdSize": 156609,
+        "ossPdfPath": "prod/20260518/5ea768788338486d80b70ffa2d0d056e.pdf",
+        "ossPdfOfdPath": "prod/20260518/5ea768788338486d80b70ffa2d0d056e.ofd",
+        "ossPdfOfdSize": 221910
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "1b00e6b58dea48528ab92424ba203acf",
+          "title": "《大庆市残疾人社会保障条例》公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "af1d6782dcc541948d554beb69b7c9e5",
+          "title": "黑龙江省人民代表大会常务委员会关于批准《大庆市残疾人社会保障条例》的决定 ",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "1cd6f98842bf4286afdc4fccd1ec959e",
+          "title": "关于《大庆市残疾人社会保障条例》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docm",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a1375a3c9a1b40699ca7408f3197161f",
+          "title": "关于《大庆市残疾人社会保障条例》审查结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "大庆市人民代表大会常务委员会",
+      "gbrq": "2026-05-18",
+      "sxrq": "2026-07-01",
+      "title": "大庆市残疾人社会保障条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4169d75a29678dc5e86e4febaf2465fc8df210fd419c8d60134b341755dc6f03"
+}

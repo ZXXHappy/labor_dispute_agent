@@ -1,0 +1,85 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081818a1cb709018a2183aabf161b",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081818a1cb709018a2183aabf161b",
+      "ossFile": {
+        "ossWordPath": "prod/20230725/234740754e86414abef5d17bd26cfcbe.docx",
+        "ossWordOfdPath": "prod/20230725/234740754e86414abef5d17bd26cfcbe.ofd",
+        "ossWordOfdSize": 195391,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081818a1cb709018a2183aabf161b",
+          "title": "四川省《中华人民共和国工会法》实施办法",
+          "gbrq": "2023-07-25",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817a6bd42f017a7578f1a50846",
+          "title": "四川省《中华人民共和国工会法》实施办法",
+          "gbrq": "2021-05-28",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc6127779301612885e8b03d9e",
+          "title": "四川省《中华人民共和国工会法》实施办法",
+          "gbrq": "2015-09-25",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081818b81a45d018b8369cf8b037b",
+          "title": "四川省第十四届人民代表大会常务委员会公告（第9号）",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818b81a45d018bb3b2f0791f12",
+          "title": "四川省人民代表大会常务委员会关于修改《四川省〈中华人民共和国工会法〉实施办法》的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818a21e6c3018b852154d82b8e",
+          "title": "关于《四川省〈中华人民共和国工会法〉实施办法（修正草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818b81a45d018b8369b9ec0376",
+          "title": "四川省人大法制委员会关于《四川省〈中华人民共和国工会法〉实施办法（修正草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "四川省人民代表大会常务委员会",
+      "gbrq": "2023-07-25",
+      "sxrq": "2023-07-25",
+      "title": "四川省《中华人民共和国工会法》实施办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4793f0e18cfc6d118324230b66a2567800bb7e8f1ed0929234db86db2b593b7d"
+}

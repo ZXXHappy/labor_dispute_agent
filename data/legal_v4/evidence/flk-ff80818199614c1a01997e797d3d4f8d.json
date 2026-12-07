@@ -1,0 +1,58 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818199614c1a01997e797d3d4f8d",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818199614c1a01997e797d3d4f8d",
+      "ossFile": {
+        "ossWordPath": "prod/20250730/25abe3f9186f43da9be10b103a291444.docx",
+        "ossWordOfdPath": "prod/20250730/25abe3f9186f43da9be10b103a291444.ofd",
+        "ossWordOfdSize": 120916,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "ff8081819879212301997f7ceeeb7339",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081819879212301997f7cd9307331",
+          "title": "关于《山西省人力资源市场条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff80818198794ccd01997f7cd0a3736e",
+          "title": "山西省人大法制委员会关于《山西省人力资源市场条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "山西省人民代表大会常务委员会",
+      "gbrq": "2025-07-30",
+      "sxrq": "2025-10-01",
+      "title": "山西省人力资源市场条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "de4c9b4453a0224ae525e820be4b690003160a8b7ff9b45eeed65c2ee7f041f9"
+}

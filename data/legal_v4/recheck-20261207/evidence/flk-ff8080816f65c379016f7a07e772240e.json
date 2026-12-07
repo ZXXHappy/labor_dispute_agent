@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f65c379016f7a07e772240e",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8080816f65c379016f7a07e772240e",
+      "ossFile": {
+        "ossWordPath": "prod/20190610/13e30fc89b9b4026913a2df90af414c5.doc",
+        "ossWordOfdPath": "prod/20190610/13e30fc89b9b4026913a2df90af414c5.ofd",
+        "ossWordOfdSize": 152441,
+        "ossPdfPath": "prod/20190610/f91acc26bfda45b8b6701550cc1ddf2c.pdf",
+        "ossPdfOfdPath": "prod/20190610/f91acc26bfda45b8b6701550cc1ddf2c.ofd",
+        "ossPdfOfdSize": 630566
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8080816f65c379016f7a07e772240e",
+          "title": "本溪市就业促进条例",
+          "gbrq": "2019-06-10",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016128012ba2429b",
+          "title": "本溪市就业促进条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "本溪市人民代表大会常务委员会",
+      "gbrq": "2019-06-10",
+      "sxrq": "2019-06-10",
+      "title": "本溪市就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9ed0ea1b4bab7410f1b432542914ef2a1a9681a7c3030f4c356dd0c20e16eb39"
+}

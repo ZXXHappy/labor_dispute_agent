@@ -1,0 +1,14 @@
+{
+  "embedding_model": "text-embedding-v3",
+  "dimension": 1024,
+  "rerank_model": "qwen3-rerank",
+  "retrieval_strategy": "hybrid_rerank",
+  "dense_candidates": 40,
+  "sparse_candidates": 40,
+  "child_candidates": 40,
+  "rrf_k": 60,
+  "parent_top_k": 5,
+  "context_chars": 30000,
+  "overlap": 0,
+  "timing_excludes": "shared, real precomputed query embedding"
+}

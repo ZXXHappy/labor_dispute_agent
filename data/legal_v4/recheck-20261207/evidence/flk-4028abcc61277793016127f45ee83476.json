@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127f45ee83476",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127f45ee83476",
+      "ossFile": {
+        "ossWordPath": "prod/20100330/db0d15b2086e4682a96e58186f36c079.docx",
+        "ossWordOfdPath": "prod/20100330/db0d15b2086e4682a96e58186f36c079.ofd",
+        "ossWordOfdSize": 118665,
+        "ossPdfPath": "prod/20100330/3982bb6484484673bfaf2d64e0e35388.pdf",
+        "ossPdfOfdPath": "prod/20100330/3982bb6484484673bfaf2d64e0e35388.ofd",
+        "ossPdfOfdSize": 3539169
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "浙江省人民代表大会常务委员会",
+      "gbrq": "2010-03-30",
+      "sxrq": null,
+      "title": "浙江省企业民主管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "53e94f8dccb07d3bef8d0f7b8a9199d131c1466a3912a4eb599dc05611482755"
+}

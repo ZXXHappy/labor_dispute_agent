@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127eee2f52eb3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127eee2f52eb3",
+      "ossFile": {
+        "ossWordPath": "prod/20141022/6953f763725b4aa6b669d1d975fbad90.docx",
+        "ossWordOfdPath": "prod/20141022/6953f763725b4aa6b669d1d975fbad90.ofd",
+        "ossWordOfdSize": 131331,
+        "ossPdfPath": "prod/20141022/940e0155d0734f56a68fa17d08c005ff.pdf",
+        "ossPdfOfdPath": "prod/20141022/940e0155d0734f56a68fa17d08c005ff.ofd",
+        "ossPdfOfdSize": 1111035
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "沈阳市人民代表大会常务委员会",
+      "gbrq": "2014-10-22",
+      "sxrq": null,
+      "title": "沈阳市集体合同条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "71108e23af9b7c6eda1071cb72ca1e906d601d641cbe2fb809eac5f9b6ad79a8"
+}

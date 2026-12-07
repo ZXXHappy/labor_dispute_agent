@@ -1,0 +1,74 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081819f12cdb7019f3aa108f1424c",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081819f12cdb7019f3aa108f1424c",
+      "ossFile": {
+        "ossWordPath": "prod/20260610/0b70126c2f494aa99c7cc63e5c431073.docx",
+        "ossWordOfdPath": "prod/20260610/0b70126c2f494aa99c7cc63e5c431073.ofd",
+        "ossWordOfdSize": 121065,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [
+        {
+          "fileId": "fa596e9ab2144096926fcb8e590574f9",
+          "title": "克孜勒苏柯尔克孜自治州第十五届人民代表大会常务委员会公告第15号",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "9c7c54569fc34d759a5888bd32a09022",
+          "title": "新疆维吾尔自治区人民代表大会常务委员会关于批准《克孜勒苏柯尔克孜自治州防范和治理拖欠中小企业款项和农民工工资条例》的决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "6306d37e675048a2a2355d71331c150f",
+          "title": "关于《克孜勒苏柯尔克孜自治州防范和治理拖欠中小企业款项和农民工工资条例（草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "eeac90ff68b744d6b27535766cc80cb7",
+          "title": "关于《克孜勒苏柯尔克孜自治州防范和治理拖欠中小企业款项和农民工工资条例（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "doc",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a4474e1f83594e3ab541abfd7431601e",
+          "title": "关于《克孜勒苏柯尔克孜自治州防范和治理拖欠中小企业款项和农民工工资条例》的审查报告",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "doc",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "克孜勒苏柯尔克孜自治州人大常务委员会",
+      "gbrq": "2026-06-10",
+      "sxrq": "2026-07-01",
+      "title": "克孜勒苏柯尔克孜自治州防范和治理拖欠中小企业款项和农民工工资条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "4ca88e8cc21fc898efb9a20b285918da0cc467eef51c41a05afb37b4793fa702"
+}

@@ -1,0 +1,77 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808181927f0e7b0193b8ac132c75cd",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff808181927f0e7b0193b8ac132c75cd",
+      "ossFile": {
+        "ossWordPath": "prod/20241128/31d01ffde1ec4f5497bf1454d6a8c5e9.docx",
+        "ossWordOfdPath": "prod/20241128/31d01ffde1ec4f5497bf1454d6a8c5e9.ofd",
+        "ossWordOfdSize": 169444,
+        "ossPdfPath": "prod/20241128/d158f018c8214c768c56d8961978e237.pdf",
+        "ossPdfOfdPath": "prod/20241128/d158f018c8214c768c56d8961978e237.ofd",
+        "ossPdfOfdSize": 1645486
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff808181927f0e7b0193b8ac132c75cd",
+          "title": "河北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2024-11-28",
+          "highLight": true
+        },
+        {
+          "bbbs": "ff8081817cbadfae017ccb19eff15082",
+          "title": "河北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2021-09-29",
+          "highLight": false
+        },
+        {
+          "bbbs": "4028abcc6127779301612859ab3f190d",
+          "title": "河北省实施《中华人民共和国工会法》办法",
+          "gbrq": "2002-07-30",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "f8a9bdedc7ac4f3f93fc1788edd03904",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "a0d0f5c86b0e4b819bc767146c12c4f9",
+          "title": "关于《河北省实施〈中华人民共和国工会法〉办法（修订草案）》的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "7d81dcbb96e84543a4eed86d00f22829",
+          "title": "关于《河北省实施〈中华人民共和国工会法〉办法（修订草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河北省人民代表大会常务委员会",
+      "gbrq": "2024-11-28",
+      "sxrq": "2025-01-01",
+      "title": "河北省实施《中华人民共和国工会法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8388cca7ed094308fe6430aeb993d8ad4f8b8f8ee31f6d120027debd83869b73"
+}

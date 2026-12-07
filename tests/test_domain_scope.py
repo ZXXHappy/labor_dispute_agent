@@ -69,12 +69,13 @@ class DomainModel(ToolModel):
 async def test_six_domains_retrieve_and_publish_without_severance_parameters(
     tmp_path, analyzer_factory, blocking_io, goal, facts, number,
 ):
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
     knowledge, remote = DomainKnowledge(number), RemoteStub()
     analyzer = await analyzer_factory(settings, knowledge, remote)
     model = DomainModel(goal, facts)
     analyzer.model = model
-    database = Database(settings.case_db_path)
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     try:
         service = CaseService(CaseRepository(database), analyzer, workers=blocking_io)
         turn = await service.turn(goal, request_id="domain-request")
@@ -90,17 +91,18 @@ async def test_six_domains_retrieve_and_publish_without_severance_parameters(
         assert (await service.get_turn(turn["turn_id"]))["checkpoint_id"]
         assert (await service.get_case(turn["case_id"])).result == turn["result"]
     finally:
-        database.engine.dispose()
+        (await database.engine.dispose())
 
 
 async def test_prior_calculator_snapshot_does_not_authorize_unrequested_tool(
     tmp_path, analyzer_factory, blocking_io,
 ):
-    settings = Settings(api_key="test", case_db_path=tmp_path / "cases.sqlite3")
+    settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
     knowledge, remote = DomainKnowledge("三十"), RemoteStub()
     analyzer = await analyzer_factory(settings, knowledge, remote)
     analyzer.model = SeveranceModel(INPUTS)
-    database = Database(settings.case_db_path)
+    database = Database(settings.checkpoint_db_path)
+    await database.initialize()
     try:
         service = CaseService(CaseRepository(database), analyzer, workers=blocking_io)
         first = await service.turn("按已选N方案试算", request_id="calculate")
@@ -125,4 +127,4 @@ async def test_prior_calculator_snapshot_does_not_authorize_unrequested_tool(
         assert "grossSeverance" not in json.dumps(followup["result"])
         assert followup["facts"]["约定月工资"] == "8000"
     finally:
-        database.engine.dispose()
+        (await database.engine.dispose())

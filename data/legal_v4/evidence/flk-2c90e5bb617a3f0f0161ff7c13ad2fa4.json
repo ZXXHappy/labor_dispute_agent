@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5bb617a3f0f0161ff7c13ad2fa4",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5bb617a3f0f0161ff7c13ad2fa4",
+      "ossFile": {
+        "ossWordPath": "prod/20171123/7ef40894cfd749b988ef0be2f3d37d21.docx",
+        "ossWordOfdPath": "prod/20171123/7ef40894cfd749b988ef0be2f3d37d21.ofd",
+        "ossWordOfdSize": 139471,
+        "ossPdfPath": "prod/20171123/a6b4637a3a0d4ef0a8850653a0951912.pdf",
+        "ossPdfOfdPath": "prod/20171123/a6b4637a3a0d4ef0a8850653a0951912.ofd",
+        "ossPdfOfdSize": 444652
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "2c90e5bb617a3f0f0161ff7c13ad2fa4",
+          "title": "上海市职工代表大会条例",
+          "gbrq": "2017-11-23",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127f7b3cc383a",
+          "title": "上海市职工代表大会条例",
+          "gbrq": "2010-12-23",
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "上海市人民代表大会常务委员会",
+      "gbrq": "2017-11-23",
+      "sxrq": "2018-01-01",
+      "title": "上海市职工代表大会条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8cec5d6e5167c26eff27796b3d1d2cb3ffd96c5af43ca20a5b7263aa73c78587"
+}

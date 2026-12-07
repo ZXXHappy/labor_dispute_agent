@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc6127779301612802180543aa",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc6127779301612802180543aa",
+      "ossFile": {
+        "ossWordPath": "prod/19700101/8432c6b98aa14d03b90d699121634cf6.docx",
+        "ossWordOfdPath": "prod/19700101/8432c6b98aa14d03b90d699121634cf6.ofd",
+        "ossWordOfdSize": 115179,
+        "ossPdfPath": "prod/19700101/91c280e1dc584645a3bc56e0a8529596.pdf",
+        "ossPdfOfdPath": "prod/19700101/91c280e1dc584645a3bc56e0a8529596.ofd",
+        "ossPdfOfdSize": 575940
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "大连市人民代表大会常务委员会",
+      "gbrq": null,
+      "sxrq": null,
+      "title": "大连市住房公积金管理若干规定",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "c6f9ae5aaee229cf9d3cc61ed2cd6cec2ecaa86717a78288425b59d21f2ee2fa"
+}

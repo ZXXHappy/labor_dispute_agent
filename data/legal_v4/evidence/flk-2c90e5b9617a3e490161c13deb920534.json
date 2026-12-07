@@ -1,0 +1,46 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=2c90e5b9617a3e490161c13deb920534",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "2c90e5b9617a3e490161c13deb920534",
+      "ossFile": {
+        "ossWordPath": "prod/20170324/97df494c477d4f1f8650c3b77e9c4dab.doc",
+        "ossWordOfdPath": "prod/20170324/97df494c477d4f1f8650c3b77e9c4dab.ofd",
+        "ossWordOfdSize": 169745,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "2c90e5b9617a3e490161c13deb920534",
+          "title": "吉林省就业促进条例",
+          "gbrq": "2017-03-24",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc61277793016127cccbad0d19",
+          "title": "吉林省就业促进条例",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "吉林省人民代表大会常务委员会",
+      "gbrq": "2017-03-24",
+      "sxrq": "2017-03-24",
+      "title": "吉林省就业促进条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "8b844f2d3dccfdf53bcfd2584a3bed84956d58fd0b94bd1ffc56d3423f4c995d"
+}

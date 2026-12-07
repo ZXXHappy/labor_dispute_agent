@@ -1,0 +1,24 @@
+{
+  "business_counts": {
+    "case_commits": 6,
+    "case_turns": 9,
+    "cases": 13,
+    "turn_events": 149
+  },
+  "unfinished_turns": 0,
+  "grants": [
+    "GRANT USAGE ON *.* TO `labor_app`@`%`",
+    "GRANT SELECT, INSERT, UPDATE, DELETE ON `labor\\_business`.* TO `labor_app`@`%`"
+  ],
+  "checkpoint_counts": {
+    "checkpoints": 241,
+    "writes": 614
+  },
+  "official_source_probe": {
+    "url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+    "status": 200,
+    "final_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3"
+  },
+  "mysql_backup_bytes": 18478067,
+  "mysql_backup_sha256": "3c9047fc71ef96d4c895f6d170117111bbbdde06a16c925911097631796e953c"
+}

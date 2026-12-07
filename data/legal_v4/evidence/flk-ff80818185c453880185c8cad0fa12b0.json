@@ -1,0 +1,95 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff80818185c453880185c8cad0fa12b0",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff80818185c453880185c8cad0fa12b0",
+      "ossFile": {
+        "ossWordPath": "prod/20230104/1e4bd004ca954cb182d53f0d2d4e18d1.docx",
+        "ossWordOfdPath": "prod/20230104/1e4bd004ca954cb182d53f0d2d4e18d1.ofd",
+        "ossWordOfdSize": 141306,
+        "ossPdfPath": "prod/20230104/597e5ecc702649f39d76b7f327333c7f.pdf",
+        "ossPdfOfdPath": "prod/20230104/597e5ecc702649f39d76b7f327333c7f.ofd",
+        "ossPdfOfdSize": 609312
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff80818185c453880185c8cad0fa12b0",
+          "title": "鞍山市住房公积金管理条例",
+          "gbrq": "2023-01-04",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161280959854b3b",
+          "title": "鞍山市住房公积金管理条例",
+          "gbrq": "2005-02-18",
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff808181862ed674018633b2d0e30091",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定的公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081818d6a4639018fe5cc0a9a5e16",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181862ed619018633b2e3ee00a1",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定批准决定",
+          "titleHighLight": null,
+          "busiType": "批准决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181862ed619018633b301aa00ab",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定的起草说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181862ed619018633b2f2e600a6",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff808181862ed674018633b3218e009c",
+          "title": "鞍山市人民代表大会常务委员会关于集中修改和废止部分地方性法规的决定审查情况的说明 ",
+          "titleHighLight": null,
+          "busiType": "其他",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "鞍山市人民代表大会常务委员会",
+      "gbrq": "2023-01-04",
+      "sxrq": "2023-01-04",
+      "title": "鞍山市住房公积金管理条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "081a4fffd369ddf89b44342390242bfc76d438c2128abb1483cdfd9b4213ecdd"
+}

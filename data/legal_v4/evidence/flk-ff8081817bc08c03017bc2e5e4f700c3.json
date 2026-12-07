@@ -1,0 +1,79 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8081817bc08c03017bc2e5e4f700c3",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "ff8081817bc08c03017bc2e5e4f700c3",
+      "ossFile": {
+        "ossWordPath": "prod/20210331/8fe3af16130740c0a083e090115de7f9.docx",
+        "ossWordOfdPath": "prod/20210331/8fe3af16130740c0a083e090115de7f9.ofd",
+        "ossWordOfdSize": 152618,
+        "ossPdfPath": null,
+        "ossPdfOfdPath": null,
+        "ossPdfOfdSize": null
+      },
+      "xgwj": [],
+      "lsyg": [
+        {
+          "bbbs": "ff8081817bc08c03017bc2e5e4f700c3",
+          "title": "湖南省实施《中华人民共和国就业促进法》办法",
+          "gbrq": "2021-03-31",
+          "highLight": true
+        },
+        {
+          "bbbs": "4028abcc612777930161281e59ce5fa9",
+          "title": "湖南省实施《中华人民共和国就业促进法》办法",
+          "gbrq": null,
+          "highLight": false
+        }
+      ],
+      "xgzl": [
+        {
+          "fileId": "ff8081817be7bfc9017c0ccc41602138",
+          "title": "公告",
+          "titleHighLight": null,
+          "busiType": "公告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7bfc9017c0ccc45fd213b",
+          "title": "湖南省人民代表大会常务委员会关于修改《湖南省建筑市场管理条例》等三十件地方性法规的决定",
+          "titleHighLight": null,
+          "busiType": "修改决定",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7c2e4017c0ccc30822197",
+          "title": "关于《湖南省建筑市场管理条例》等三十件地方性法规修正案（草案）的说明",
+          "titleHighLight": null,
+          "busiType": "草案的说明",
+          "fileType": "docx",
+          "titleHightLightList": null
+        },
+        {
+          "fileId": "ff8081817be7bfc9017c0ccc1b582133",
+          "title": "湖南省人民代表大会法制委员会关于《〈湖南省建筑市场管理条例〉等三十件地方性法规修正案（草案）》审议结果的报告",
+          "titleHighLight": null,
+          "busiType": "审议结果的报告",
+          "fileType": "docx",
+          "titleHightLightList": null
+        }
+      ],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "湖南省人民代表大会常务委员会",
+      "gbrq": "2021-03-31",
+      "sxrq": "2021-03-31",
+      "title": "湖南省实施《中华人民共和国就业促进法》办法",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "a77cbf269b668e6cf59c3776baa41f395e1c30c8df39415af43679d2d90f561e"
+}

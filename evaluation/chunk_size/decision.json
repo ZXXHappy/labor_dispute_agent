@@ -1,0 +1,17 @@
+{
+  "recommended_chunk_size": 1000,
+  "overlap": 0,
+  "reason": "500 and 1000 have identical per-question ranks and long-parent metrics; 1000 uses 13 fewer chunks. 300 lowers MRR without Recall gain.",
+  "total_actual_embedding_tokens": 106833,
+  "public_price_cny_per_million_tokens": 0.5,
+  "public_price_source": "https://help.aliyun.com/zh/model-studio/text-embedding-v3",
+  "public_price_estimate_cny": 0.0534165,
+  "actual_account_charge": "unavailable; free quota, discounts and invoice cannot be observed",
+  "incremental_estimates_cny": {
+    "300": 0.0431875,
+    "500": 0.006592,
+    "1000": 0.0030695,
+    "queries": 0.0005675
+  },
+  "note": "Incremental token usage depends on shared-cache first use order; not standalone comparative token bills. Rerank cost unavailable from existing adapter."
+}

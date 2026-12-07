@@ -1,0 +1,9 @@
+{
+  "mysql_exit_code": 86,
+  "milvus_exit_code": 87,
+  "parents": 98,
+  "chunks": 98,
+  "independent_audit": true,
+  "repeat_ingestion_no_duplicates": true,
+  "extra_paid_requests": 0
+}

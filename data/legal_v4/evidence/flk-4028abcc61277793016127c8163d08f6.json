@@ -1,0 +1,33 @@
+{
+  "url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=4028abcc61277793016127c8163d08f6",
+  "checked_on": "2026-12-07",
+  "upstream_commit": "751786201059a55816177936c358f6419e6801a6",
+  "response": {
+    "msg": "操作成功",
+    "code": 200,
+    "data": {
+      "bbbs": "4028abcc61277793016127c8163d08f6",
+      "ossFile": {
+        "ossWordPath": "prod/20071203/6f1e92d2545543b5a1c3c5c84d688341.docx",
+        "ossWordOfdPath": "prod/20071203/6f1e92d2545543b5a1c3c5c84d688341.ofd",
+        "ossWordOfdSize": 125389,
+        "ossPdfPath": "prod/20071203/0c51b2d45feb4d4dab73957725bff11e.PDF",
+        "ossPdfOfdPath": "prod/20071203/0c51b2d45feb4d4dab73957725bff11e.ofd",
+        "ossPdfOfdSize": 4425808
+      },
+      "xgwj": [],
+      "lsyg": null,
+      "xgzl": [],
+      "flfg": null,
+      "flxz": "地方法规",
+      "zdjgName": "河南省人民代表大会常务委员会",
+      "gbrq": "2007-12-03",
+      "sxrq": null,
+      "title": "河南省企业职工民主权利保障条例",
+      "sxx": 3,
+      "content": null,
+      "xfFlag": 0
+    }
+  },
+  "response_sha256": "9903bbd80178e4e239c3495910d7ebff4e313da470a7a9349df3abb7f312114a"
+}
