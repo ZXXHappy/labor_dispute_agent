@@ -1,0 +1,92 @@
+{
+  "audited_at": "2026-12-06T20:02:07.764472+00:00",
+  "collection": "labor_law_v3_1024",
+  "indexed_rows": 276,
+  "sources": [
+    {
+      "path": "data/docxs/中华人民共和国劳动争议调解仲裁法_20071229.docx",
+      "sha256": "9bc113c9324fd4ba1b0569b8545e8e3e7b8022554a54eb6029616f38c2ff495c",
+      "bytes": 25649,
+      "raw_articles": 54,
+      "raw_chunks": 54,
+      "indexed_chunks": 54,
+      "content_matches": true,
+      "official_provenance_record": null
+    },
+    {
+      "path": "data/docxs/中华人民共和国劳动合同法_20121228.docx",
+      "sha256": "ede08615cfea42f23c6650c852cd5a3a7641bd176c12b2d34428cce5822938dc",
+      "bytes": 35403,
+      "raw_articles": 98,
+      "raw_chunks": 98,
+      "indexed_chunks": 98,
+      "content_matches": true,
+      "official_provenance_record": null
+    },
+    {
+      "path": "data/docxs/工伤保险条例_20101220.docx",
+      "sha256": "4c68623fbe60b6d86d50e793d8f3e48f9775d81b2121c3bf41c306bbbad83dad",
+      "bytes": 27214,
+      "raw_articles": 67,
+      "raw_chunks": 67,
+      "indexed_chunks": 67,
+      "content_matches": true,
+      "official_provenance_record": null
+    },
+    {
+      "path": "data/txts/中华人民共和国劳动合同法实施条例.txt",
+      "sha256": "69e7ca5ab5299350f61e92745ab1a8cb6a2690e75839b7aac7d38ea5f35fa6f5",
+      "bytes": 12921,
+      "raw_articles": 38,
+      "raw_chunks": 38,
+      "indexed_chunks": 38,
+      "content_matches": true,
+      "official_provenance_record": null
+    },
+    {
+      "path": "data/txts/企业职工患病或非因工负伤医疗期规定.txt",
+      "sha256": "de026e19592fde6247670408b850e21c7b267771c9d0de534c5a5b854c92de9b",
+      "bytes": 2573,
+      "raw_articles": 9,
+      "raw_chunks": 9,
+      "indexed_chunks": 9,
+      "content_matches": true,
+      "official_provenance_record": null
+    },
+    {
+      "path": "data/txts/职工带薪年休假条例.txt",
+      "sha256": "83bd0635936045a089582befb93a5d6b0dd165f90e068303e44aa72d58b72b39",
+      "bytes": 2996,
+      "raw_articles": 10,
+      "raw_chunks": 10,
+      "indexed_chunks": 10,
+      "content_matches": true,
+      "official_provenance_record": null
+    }
+  ],
+  "indexed_without_raw": {},
+  "case_table_counts": {
+    "cases": 11,
+    "case_turns": 5,
+    "case_commits": 4,
+    "turn_events": 81,
+    "checkpoints": 205
+  },
+  "pdfs_files": 0,
+  "legacy_law_files": 0,
+  "legacy_law_directories": 3,
+  "post_validation": {
+    "checked_at": "2026-12-06T20:24:43.644804+00:00",
+    "raw_hashes_unchanged": true,
+    "indexed_rows": 276,
+    "indexed_contents_match_raw": true,
+    "case_table_counts": {
+      "cases": 11,
+      "case_turns": 5,
+      "case_commits": 4,
+      "turn_events": 81,
+      "checkpoints": 205
+    },
+    "case_counts_unchanged": true
+  }
+}

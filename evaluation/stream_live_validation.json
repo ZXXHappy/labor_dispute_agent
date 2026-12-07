@@ -1,0 +1,180 @@
+{
+  "backup": "data/backups/cases-before-stream-20261205T161811Z.sqlite3",
+  "backend_regression": {
+    "total": 136,
+    "passed": 136,
+    "elapsed_seconds": 78.57,
+    "offline": 121,
+    "real_milvus_mock_models": 15,
+    "new_stream_cases": 10
+  },
+  "frontend_parser": {
+    "passed": 3,
+    "build": "passed"
+  },
+  "browser": {
+    "firstProgress": {
+      "turnId": "17916094-769a-4541-ab0f-8689f299830c",
+      "firstNodeAt": 19579.80000001192,
+      "resultAt": 24987,
+      "progress_lead_ms": 5407.2
+    },
+    "knownIdDisconnect": {
+      "turnId": "1fc1be64-7c61-4c82-a3ef-995a071a2284",
+      "progress": "正在分析本案流式验证A断线续接：请再次精确查询《劳动合同法》第47条，仍需完整条文及来源。◌ 整理案情 · 进行中",
+      "beforeResult": true,
+      "requestId": "f77bb903-78ec-49bc-8cfd-79b72390d668",
+      "foreignMessage": false,
+      "foreignProgress": null,
+      "postCount": 1,
+      "polls": 1,
+      "finalPolls": 6
+    },
+    "missingIdReconnect": {
+      "turnId": "460f419f-75d9-4c00-949d-de9439696651",
+      "requestIds": [
+        "c66825d3-6996-4cc1-9430-c4810dfc55be",
+        "c66825d3-6996-4cc1-9430-c4810dfc55be"
+      ],
+      "firstNodeAt": 104352.20000004768,
+      "resultAt": 116621.20000004768,
+      "visibleAmount": "应发 27000 元",
+      "visibleMessageCount": 2,
+      "sources": [
+        " 来源：中华人民共和国劳动合同法_20121228.docx · 第四十七条 下载 DOCX 原文",
+        " 来源：中华人民共和国劳动合同法实施条例.txt · 第二十七条 查看 TXT 原文"
+      ],
+      "progress_lead_ms": 12269.0
+    },
+    "switch_after_completion": {
+      "foreign_message": false,
+      "foreign_progress": null,
+      "old_case_message_count": 16,
+      "old_case_amount": 22500,
+      "case_a_message_count": 4
+    }
+  },
+  "real_service_turns": [
+    {
+      "turn_id": "17916094-769a-4541-ab0f-8689f299830c",
+      "case_id": "8229ec16-fe6e-40b8-860c-d678e71675f8",
+      "request_id": "e35e5e8c-2bab-45b6-8347-eea863d28887",
+      "status": "succeeded",
+      "graph_executions_from_understand_events": 1,
+      "nodes_started": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "nodes_ended": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "case_message_count_after_validation": 4,
+      "turn_message_count": 2,
+      "result_matches_saved_response": true,
+      "checkpoint_id": "1f1f0c7a-8686-6749-8007-d928eabcd08f",
+      "tools": [
+        {
+          "name": "lookup_law_article",
+          "tool_call_id": "call_0c0f48fc6338456f817a0db5",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "turn_id": "1fc1be64-7c61-4c82-a3ef-995a071a2284",
+      "case_id": "8229ec16-fe6e-40b8-860c-d678e71675f8",
+      "request_id": "f77bb903-78ec-49bc-8cfd-79b72390d668",
+      "status": "succeeded",
+      "graph_executions_from_understand_events": 1,
+      "nodes_started": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "nodes_ended": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "case_message_count_after_validation": 4,
+      "turn_message_count": 2,
+      "result_matches_saved_response": true,
+      "checkpoint_id": "1f1f0c7c-728e-63b1-8010-20d35d6942c3",
+      "tools": [
+        {
+          "name": "lookup_law_article",
+          "tool_call_id": "call_38c7b671a8234ec89a38ba1f",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "turn_id": "460f419f-75d9-4c00-949d-de9439696651",
+      "case_id": "0ade987c-08ac-43e6-ba09-003edd700b61",
+      "request_id": "c66825d3-6996-4cc1-9430-c4810dfc55be",
+      "status": "succeeded",
+      "graph_executions_from_understand_events": 1,
+      "nodes_started": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "nodes_ended": [
+        "understand",
+        "retrieve",
+        "choose_tools",
+        "tools",
+        "collect_tools",
+        "analyze",
+        "record"
+      ],
+      "case_message_count_after_validation": 2,
+      "turn_message_count": 2,
+      "result_matches_saved_response": true,
+      "checkpoint_id": "1f1f0c7d-f017-65dc-8007-d3f284cdbbea",
+      "tools": [
+        {
+          "name": "calculate_severance_pay",
+          "tool_call_id": "call_87b33ad23df94bac97519e99",
+          "status": "ok"
+        }
+      ]
+    }
+  ],
+  "old_cases_and_checkpoint_rows_preserved": 7,
+  "real_mcp_amount": 27000,
+  "document_links_status": 200,
+  "completed_turn_replay": {
+    "status": 200,
+    "understand_event_count": 1,
+    "message_count": 2
+  },
+  "final_restart_attempt": {
+    "accepted": false,
+    "reason": "execution_policy_rejected",
+    "existing_service_kept_running": true
+  }
+}

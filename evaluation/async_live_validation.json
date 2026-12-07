@@ -1,0 +1,109 @@
+{
+  "backup": "data\\backups\\cases-before-async-20261205T080253Z.sqlite3",
+  "mock_tests": {
+    "baseline": 93,
+    "full": 107,
+    "offline": 92,
+    "real_milvus_mock_models": 15
+  },
+  "old_cases_restored_unchanged": 7,
+  "real_model_concurrency": {
+    "probes": [
+      {
+        "path": "/api/health",
+        "status": 200,
+        "elapsed_ms": 7.28,
+        "analysis_still_pending": true
+      },
+      {
+        "path": "/api/cases",
+        "status": 200,
+        "elapsed_ms": 10.15,
+        "analysis_still_pending": true
+      }
+    ],
+    "analysis_ms": 8782.4,
+    "citations": [
+      "中华人民共和国劳动合同法_20121228.docx::第四十条",
+      "中华人民共和国劳动合同法实施条例.txt::第十九条"
+    ]
+  },
+  "legacy_continuation": {
+    "case_id": "eb4d4175-363a-4d9c-a3d8-0b4358233237",
+    "messages_before": 6,
+    "messages_after": 8,
+    "tool_results": [
+      {
+        "name": "lookup_law_article",
+        "tool_call_id": "call_28d7b0f47ea54170aa8678c4",
+        "result": {
+          "status": "ok",
+          "article": {
+            "id": "中华人民共和国劳动合同法_20121228.docx::第四十七条",
+            "law_name": "中华人民共和国劳动合同法_20121228",
+            "article_number": "四十七",
+            "article_label": "第四十七条",
+            "text": "第四十七条　经济补偿按劳动者在本单位工作的年限，每满一年支付一个月工资的标准向劳动者支付。六个月以上不满一年的，按一年计算；不满六个月的，向劳动者支付半个月工资的经济补偿。\n\n劳动者月工资高于用人单位所在直辖市、设区的市级人民政府公布的本地区上年度职工月平均工资三倍的，向其支付经济补偿的标准按职工月平均工资三倍的数额支付，向其支付经济补偿的年限最高不超过十二年。\n\n本条所称月工资是指劳动者在劳动合同解除或者终止前十二个月的平均工资。",
+            "source_file": "中华人民共和国劳动合同法_20121228.docx",
+            "source_type": "docx",
+            "pages": [],
+            "start_page": null,
+            "end_page": null
+          }
+        }
+      }
+    ]
+  },
+  "real_mcp_rounds": [
+    {
+      "call_id": "call_a702a8769eb44a3baf6e44cf",
+      "arguments": {
+        "monthlySalary": 9000.0,
+        "workMonths": 36,
+        "type": "N",
+        "avgWage": 10000.0,
+        "taxFreeLimit": 360000.0,
+        "city": "北京",
+        "noticeSalary": null
+      },
+      "gross": 27000.0
+    },
+    {
+      "call_id": "call_5622bdc0b8ff4e7bbc20687a",
+      "arguments": {
+        "monthlySalary": 9000.0,
+        "workMonths": 29,
+        "type": "N",
+        "avgWage": 10000.0,
+        "taxFreeLimit": 360000.0,
+        "city": "北京",
+        "noticeSalary": null
+      },
+      "gross": 22500.0
+    }
+  ],
+  "documents_status": 200,
+  "real_rerank_fallbacks": [
+    {
+      "reason": "not_configured",
+      "count": 6,
+      "milvus": "native_async",
+      "rerank_http": "not_configured"
+    },
+    {
+      "reason": "timeout",
+      "count": 6,
+      "milvus": "native_async",
+      "rerank_http": "actual_timeout"
+    }
+  ],
+  "fresh_server_restore_and_shutdown": {
+    "cases_restored": 7,
+    "all_messages_analysis_tool_history_equal": true,
+    "async_saver_closed": true,
+    "async_milvus_closed": true,
+    "rerank_http_closed": true,
+    "model_clients_closed": true,
+    "blocking_pool_closed": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "model": "qwen3.8-flash",
+  "regression": {"passed": 160, "duration_seconds": 98.28, "real_milvus_tests": 17, "frontend_tests": 4, "frontend_build": "passed"},
+  "capability_probe": {
+    "structured_include_raw": {"raw_chunks": 1, "first_seconds": 8.443, "valid": true},
+    "raw_json_mode_stream": {"chunks_including_empty": 100, "first_nonempty_seconds": 1.601, "total_seconds": 4.592, "valid": true},
+    "note": "Two independent capability probes; not a controlled latency benchmark. Production uses one raw JSON mode generation per streamed analysis."
+  },
+  "real_bailian_browser": {
+    "url": "http://127.0.0.1:8010/",
+    "case_id": "86bd9022-35e0-4135-a4d4-3ede61cfa7ff",
+    "normal": {"turn_id": "28af9fd1-332a-415a-8a55-9f2c677df73d", "request_id": "1b24efef-07c7-46b0-aab7-1ddf6924a2ff", "text_events": 8, "first_text_ms": 121481.3, "first_dom_ms": 121482.1, "result_ms": 125379.7, "lead_ms": 3898.4, "dom_before_result": true, "same_bubble": true, "assistant_count": 1, "articles": 4, "preview_equals_final": true, "graph_executions": 1},
+    "switch_case": {"turn_id": "d7a045fc-8ae0-426f-ac2c-bde43cf42a44", "foreign_preview_count": 0, "foreign_text": false, "status": "succeeded", "graph_executions": 1, "messages_after": 4},
+    "disconnect": {"turn_id": "dae68492-e7ac-4a86-b1b3-a9f61acb37b8", "request_id": "fff38891-86a0-42cf-8554-c7572c7f0663", "network": "POST net::ERR_ABORTED after text_delta", "posts": 1, "graph_executions": 1, "polls_at_completion_check": 24, "status": "succeeded", "messages_after": 6},
+    "partial_failure": {"turn_id": "77b2c9ad-9ba6-42a2-9296-03fa16d4768b", "request_id": "06f60e45-c4bc-4343-b284-167a314ba76e", "tail_events": ["text_delta", "error", "done"], "preview_dom_seen": true, "preview_removed": true, "facts_preserved": true, "result_preserved": true, "messages": 7, "assistants": 3, "status": "failed", "checkpoint_id": null}
+  },
+  "mcp_scope": {
+    "real_page_attempts": [{"turn_id": "c07a1057-f8ca-4de0-b841-a0245d7ad3ba", "tool_status": "service_error", "code": "timeout"}, {"turn_id": "8b5b3f68-1fa0-4840-b5ec-f70d48cc9d1e", "tool_status": "service_error", "code": "timeout"}],
+    "standalone_official_sdk_probes": [{"status": "ok", "grossSeverance": 27000, "elapsed_seconds": 5.89}, {"status": "timeout", "elapsed_seconds": 30.02}],
+    "card_browser": {"url": "http://127.0.0.1:8011/", "bailian": "real", "milvus": "real", "mcp": "existing captured fixture, test-only", "case_id": "1346a17b-9047-4421-b438-7498e81ee33d", "turn_id": "d665c57c-e421-4ad6-bc2b-36a62cdb009e", "text_events": 1, "lead_ms": 5029.6, "dom_before_result": true, "same_bubble": true, "assistant_count": 1, "amount": 27000, "articles": 3, "graph_executions": 1, "analysis_generations": 1},
+    "production_fallback_added": false
+  },
+  "persistence": {"preview_in_database": false, "preview_in_checkpoint": false, "production_case_database_modified": false, "result_after_commit_only": true},
+  "test_services": "Isolated temporary case databases; existing laws read-only; controls registered only by tests.analysis_stream_demo"
+}

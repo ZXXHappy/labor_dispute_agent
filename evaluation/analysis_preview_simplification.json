@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "locked_pydantic_core": "2.50.5",
+  "allow_partial_trailing_strings_verified": true,
+  "new_dependencies": false,
+  "dependency_files_changed": false,
+  "code_size": {
+    "scope": "AnalysisJSONPreview AST class span including comments/docstrings/blank lines",
+    "before": {"lines": 91, "nonblank_lines": 86, "instance_fields": 11},
+    "after": {"lines": 43, "nonblank_lines": 40, "instance_fields": 3},
+    "removed_lines": 48,
+    "reduction_percent": 52.7
+  },
+  "tests": {
+    "targeted_passed": 35,
+    "full_regression_passed": 174,
+    "full_regression_seconds": 101.76,
+    "previous_regression": 160,
+    "new_parameterized_instances": 14,
+    "real_milvus_tests": 17,
+    "frontend_passed": 4,
+    "frontend_build": "passed",
+    "live_model_or_browser_retested": false
+  },
+  "performance_sample": {
+    "analysis_characters": 2000,
+    "json_characters": 2432,
+    "chunk_characters": 12,
+    "iterations_per_implementation": 20,
+    "median_ms_before": 0.636,
+    "median_ms_after": 4.593,
+    "note": "Accumulated reparsing costs more CPU than the old single-pass scanner; this is a fixed local sample, not a general latency guarantee."
+  },
+  "preserved": ["single LLM generation", "existing astream", "final LegalAnalysisDraft.model_validate_json", "non-numeric explanation guard", "SSE text_delta", "case isolation", "request_id deduplication and disconnect recovery", "result after successful publication", "no duplicate deltas or silent prefix changes"],
+  "behavior_differences": [
+    "pydantic-core uses last-key-wins; stdlib root object-pairs validation rejects duplicate analysis once the JSON document is complete.",
+    "Prefix and closed-string guards reject attempted changes/extensions before sending them; identical duplicates can fail later than the old scanner.",
+    "If duplicate values are already present in one incomplete-root chunk before any preview was sent, the last value may appear as provisional preview; completion rejects the duplicate document and existing error handling clears preview.",
+    "Malformed syntax in other fields may fail earlier; incomplete documents remain forbidden by unchanged final strict validation."
+  ]
+}

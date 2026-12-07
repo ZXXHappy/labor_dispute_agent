@@ -1,0 +1,40 @@
+{
+  "backup": "data\\backups\\cases-before-turns-20261205T153727Z.sqlite3",
+  "tables_before": [
+    "cases",
+    "checkpoints",
+    "sqlite_sequence",
+    "writes"
+  ],
+  "tables_after": [
+    "case_commits",
+    "case_turns",
+    "cases",
+    "checkpoints",
+    "sqlite_sequence",
+    "writes"
+  ],
+  "core_row_counts": {
+    "cases": 7,
+    "checkpoints": 162,
+    "writes": 376
+  },
+  "core_schema_and_indexes_unchanged": true,
+  "core_rows_and_blobs_unchanged": true,
+  "old_cases_http_details_equal": 7,
+  "new_turn_lookup_missing_status": 404,
+  "integrity_check": "ok",
+  "foreign_key_check": [],
+  "real_model_or_mcp_requests": 0,
+  "running_backend_restarted": true,
+  "running_backend_cases_readable": 7,
+  "running_backend_turn_lookup_status": 404,
+  "regression": {
+    "total": 126,
+    "passed": 126,
+    "elapsed_seconds": 75.8,
+    "offline": 111,
+    "real_milvus_mock_models": 15,
+    "new_turn_tests": 11
+  }
+}

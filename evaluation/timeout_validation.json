@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "regression": {"passed": 149, "duration_seconds": 92.28, "real_milvus_tests": 17, "other_tests": 132, "frontend_build": "passed"},
+  "test_boundaries": {"milvus": "real Docker Standalone", "llm_embedding_rerank": "real SDK/HTTP requests to controlled local provider", "mcp": "official SDK to controlled slow HTTP initialization; existing schema fixtures in regression", "browser": "real compiled Vue served by Uvicorn, no interception in final validation"},
+  "browser": {
+    "url": "http://127.0.0.1:8003/",
+    "case_id": "a970319b-65d4-4444-a7bb-c58ca4d22b9f",
+    "timeout_seconds": 0.2,
+    "provider_delay_seconds": 1,
+    "llm_timeout": {"elapsed_ms": 2467, "error": "本轮分析未完成，已提交的历史结果仍可查看。", "old_facts_preserved": true, "old_result_preserved": true, "visible_messages": 3},
+    "rerank_timeout": {"elapsed_ms": 912, "status": "succeeded", "fallback_log": "rerank_fallback reason=timeout candidates=2", "facts": {"解除情况": "被辞退", "工作年限": "两年半"}, "messages": 5, "article_ids": ["劳动合同法.txt::第四十条"], "citation_visible": true},
+    "turns": [
+      {"turn_id": "407c416a-c682-4c3d-a819-d2954c13a84e", "request_id": "a987dc1f-1c25-4a00-9f1b-4691b4408f6a", "status": "succeeded", "last_stage": "committed", "checkpoint_id": "1f1f1970-4f86-690b-8005-484096a9a55b"},
+      {"turn_id": "dd320906-a687-402f-b3c7-725515dfd2f2", "request_id": "d53c6c74-eb36-4aa4-ac27-e17e9b4b3a4d", "status": "failed", "last_stage": "analyze", "checkpoint_id": null},
+      {"turn_id": "4dd40d47-0135-4ec6-9cf7-4250ebb9bcc8", "request_id": "58315ab0-9d1f-4f7c-962b-18f4295550a8", "status": "succeeded", "last_stage": "committed", "checkpoint_id": "1f1f1970-71cc-6b88-8011-651b8742f6b3"}
+    ],
+    "provider_calls": {"understand": 3, "choose_tools": 3, "analyze": 5, "embedding": 4, "rerank": 3},
+    "graph_executions": 3,
+    "note": "analyze HTTP attempts include the existing OpenAI SDK two-retry policy; no new retries"
+  },
+  "preliminary_browser_side_effect": {"service": "original port 8000", "case_id": "cebed22f-1395-46c4-886b-4f1a0820482d", "request_id": "2f7cea8a-d308-47b2-8f0c-ff739256246b", "action": "one initialization test case retained; existing cases unchanged; final timeout scenarios used isolated port 8003"}
+}

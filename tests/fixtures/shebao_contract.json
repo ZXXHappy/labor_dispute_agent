@@ -1,0 +1,683 @@
+{
+  "source": "https://www.shebao.org/mcp",
+  "captured_at": "2026-12-05",
+  "tool": {
+    "name": "calculate_severance_pay",
+    "title": "经济补偿金与裁员赔偿测算",
+    "description": "测算经济补偿金（N、N+1、2N、N+2）、3倍社平和12年封顶及超额个税。必须分别提供适用年度的补偿社平月工资 avgWage 和当地税务公告免税额度 taxFreeLimit；不可用社保缴费上限代替。",
+    "inputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "monthlySalary",
+        "avgWage",
+        "taxFreeLimit"
+      ],
+      "properties": {
+        "monthlySalary": {
+          "type": "number",
+          "description": "离职前12个月平均工资（元/月，全部应发工资，含绩效、奖金、津贴、加班费等）。"
+        },
+        "workYears": {
+          "type": "number",
+          "description": "工作年限（年，如 3 或 3.5 年，若输入 workMonths 则优先按 workMonths）。"
+        },
+        "workMonths": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "工作月数（总在职月数，如 40 个月；若未填写则按 workYears × 12 折算）。"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "N",
+            "N+1",
+            "2N",
+            "N+2"
+          ],
+          "description": "补偿方案类型：N（正常到期/提前30天通知）、N+1（常见无过失性辞退/裁员，含1个月代通知金，默认）、2N（违法解除赔偿金）、N+2（协商补充方案）。"
+        },
+        "city": {
+          "type": "string",
+          "description": "工作所在城市名称或代码，仅用于标注地区，不自动推算补偿社平工资或免税限额。"
+        },
+        "noticeSalary": {
+          "type": "number",
+          "description": "上个月实际工资（元，用于代通知金基数，可选；若未指定则默认等于 monthlySalary，代通知金依法不执行 3 倍社平封顶）。"
+        },
+        "avgWage": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "适用年度经济补偿的当地职工月平均工资（元/月，必填），请核对当地公告，不是养老缴费上限除以3。"
+        },
+        "taxFreeLimit": {
+          "type": "number",
+          "minimum": 0,
+          "description": "当地税务公告的一次性解除劳动关系补偿收入免税额度（元，必填），与补偿社平月工资分别核对。"
+        }
+      }
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "grossSeverance",
+        "netSeverance",
+        "tax",
+        "taxFreeLimit",
+        "canonicalUrl"
+      ],
+      "properties": {
+        "grossSeverance": {
+          "type": "number"
+        },
+        "netSeverance": {
+          "type": "number"
+        },
+        "tax": {
+          "type": "number"
+        },
+        "taxFreeLimit": {
+          "type": "number"
+        },
+        "canonicalUrl": {
+          "type": "string"
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  "probes": [
+    {
+      "label": "base",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 9000,
+        "workMonths": 36,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥27,000.00**（¥9,000.00 × 3个月）\n3. **应发补偿总计**：**¥27,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥27,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=3&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 36,
+          "workYears": 3,
+          "nMultiplier": 3,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 27000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 27000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 27000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=3&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "29months",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 9000,
+        "workMonths": 29,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：2 年 5 个月 ➔ **法定 N = 2.5 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥22,500.00**（¥9,000.00 × 2.5个月）\n3. **应发补偿总计**：**¥22,500.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥22,500.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=2&months=5&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 29,
+          "workYears": 2.4,
+          "nMultiplier": 2.5,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 2.5,
+          "isYearsCapped": false,
+          "nPay": 22500,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 22500,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 22500,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=2&months=5&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "30months",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 9000,
+        "workMonths": 30,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：2 年 6 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥27,000.00**（¥9,000.00 × 3个月）\n3. **应发补偿总计**：**¥27,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥27,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=2&months=6&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 30,
+          "workYears": 2.5,
+          "nMultiplier": 3,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 27000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 27000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 27000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=2&months=6&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "5months",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 9000,
+        "workMonths": 5,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：0 年 5 个月 ➔ **法定 N = 0.5 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥4,500.00**（¥9,000.00 × 0.5个月）\n3. **应发补偿总计**：**¥4,500.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥4,500.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=0&months=5&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 5,
+          "workYears": 0.4,
+          "nMultiplier": 0.5,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 0.5,
+          "isYearsCapped": false,
+          "nPay": 4500,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 4500,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 4500,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=0&months=5&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "6months",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 9000,
+        "workMonths": 6,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：0 年 6 个月 ➔ **法定 N = 1 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥9,000.00**（¥9,000.00 × 1个月）\n3. **应发补偿总计**：**¥9,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥9,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=0&months=6&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 6,
+          "workYears": 0.5,
+          "nMultiplier": 1,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 1,
+          "isYearsCapped": false,
+          "nPay": 9000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 9000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 9000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=0&months=6&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "highN",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 40000,
+        "workMonths": 180,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥40,000.00 / 月**\n- **工作年限折算**：15 年 0 个月 ➔ **法定 N = 15 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥30,000.00**（⚠️ 已达当地 3 倍社平封顶 ¥30,000.00）\n- **年限封顶状态**：⚠️ 高薪封顶员工，补偿年限依法最高按 12 年计发\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥360,000.00**（¥30,000.00 × 12个月）\n3. **应发补偿总计**：**¥360,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥360,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=15&months=0&type=N&noticeSalary=40000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 40000,
+          "workMonths": 180,
+          "workYears": 15,
+          "nMultiplier": 15,
+          "severanceBase": 30000,
+          "isBaseCapped": true,
+          "applicableMonths": 12,
+          "isYearsCapped": true,
+          "nPay": 360000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 360000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 360000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=15&months=0&type=N&noticeSalary=40000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "high2N",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 40000,
+        "workMonths": 180,
+        "type": "2N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（2N）\n- **离职前12个月月均工资**：**¥40,000.00 / 月**\n- **工作年限折算**：15 年 0 个月 ➔ **法定 N = 15 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥30,000.00**（⚠️ 已达当地 3 倍社平封顶 ¥30,000.00）\n- **年限封顶状态**：⚠️ 高薪封顶员工，补偿年限依法最高按 12 年计发\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥720,000.00**（2 × ¥30,000.00 × 12个月）\n3. **应发补偿总计**：**¥720,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥58,080.00**（超额部分 ¥360,000.00 单独按综合税率 25% 计税，速算扣除数 ¥31,920.00）\n### 💰 预估实际到手补偿总额：**¥661,920.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=15&months=0&type=2N&noticeSalary=40000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "2N",
+          "monthlySalary": 40000,
+          "workMonths": 180,
+          "workYears": 15,
+          "nMultiplier": 15,
+          "severanceBase": 30000,
+          "isBaseCapped": true,
+          "applicableMonths": 12,
+          "isYearsCapped": true,
+          "nPay": 720000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 720000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": false,
+          "taxableAmount": 360000,
+          "taxRate": 0.25,
+          "quickDeduction": 31920,
+          "tax": 58080,
+          "netSeverance": 661920,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=15&months=0&type=2N&noticeSalary=40000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "notice",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 40000,
+        "workMonths": 36,
+        "type": "N+1",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000,
+        "noticeSalary": 50000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N+1）\n- **离职前12个月月均工资**：**¥40,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥30,000.00**（⚠️ 已达当地 3 倍社平封顶 ¥30,000.00）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥90,000.00**（¥30,000.00 × 3个月）\n2. **代通知金（+1）**：**¥50,000.00**（按上月工资 ¥50,000.00 × 1 个月，不受社平3倍封顶限制）\n3. **应发补偿总计**：**¥140,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥140,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=3&months=0&type=N%2B1&noticeSalary=50000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N+1",
+          "monthlySalary": 40000,
+          "workMonths": 36,
+          "workYears": 3,
+          "nMultiplier": 3,
+          "severanceBase": 30000,
+          "isBaseCapped": true,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 90000,
+          "plusMonths": 1,
+          "plusPay": 50000,
+          "grossSeverance": 140000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 140000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=40000&years=3&months=0&type=N%2B1&noticeSalary=50000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "low",
+      "arguments": {
+        "city": "????",
+        "monthlySalary": 1000,
+        "workMonths": 36,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥1,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥1,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥3,000.00**（¥1,000.00 × 3个月）\n3. **应发补偿总计**：**¥3,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥3,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=1000&years=3&months=0&type=N&noticeSalary=1000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": null,
+          "type": "N",
+          "monthlySalary": 1000,
+          "workMonths": 36,
+          "workYears": 3,
+          "nMultiplier": 3,
+          "severanceBase": 1000,
+          "isBaseCapped": false,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 3000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 3000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 3000,
+          "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=1000&years=3&months=0&type=N&noticeSalary=1000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "equal",
+      "arguments": {
+        "city": "Beijing",
+        "monthlySalary": 30000,
+        "workMonths": 180,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **所属城市**：北京市 · 北京市\n- **离职前12个月月均工资**：**¥30,000.00 / 月**\n- **工作年限折算**：15 年 0 个月 ➔ **法定 N = 15 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥30,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥450,000.00**（¥30,000.00 × 15个月）\n3. **应发补偿总计**：**¥450,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥6,480.00**（超额部分 ¥90,000.00 单独按综合税率 10% 计税，速算扣除数 ¥2,520.00）\n### 💰 预估实际到手补偿总额：**¥443,520.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=30000&years=15&months=0&type=N&noticeSalary=30000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": "北京市 · 北京市",
+          "type": "N",
+          "monthlySalary": 30000,
+          "workMonths": 180,
+          "workYears": 15,
+          "nMultiplier": 15,
+          "severanceBase": 30000,
+          "isBaseCapped": false,
+          "applicableMonths": 15,
+          "isYearsCapped": false,
+          "nPay": 450000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 450000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": false,
+          "taxableAmount": 90000,
+          "taxRate": 0.1,
+          "quickDeduction": 2520,
+          "tax": 6480,
+          "netSeverance": 443520,
+          "canonicalUrl": "https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=30000&years=15&months=0&type=N&noticeSalary=30000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "2N",
+      "arguments": {
+        "city": "Beijing",
+        "monthlySalary": 9000,
+        "workMonths": 36,
+        "type": "2N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（2N）\n- **所属城市**：北京市 · 北京市\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥54,000.00**（2 × ¥9,000.00 × 3个月）\n3. **应发补偿总计**：**¥54,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥54,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=3&months=0&type=2N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": "北京市 · 北京市",
+          "type": "2N",
+          "monthlySalary": 9000,
+          "workMonths": 36,
+          "workYears": 3,
+          "nMultiplier": 3,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 54000,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 54000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 54000,
+          "canonicalUrl": "https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=3&months=0&type=2N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "N+2",
+      "arguments": {
+        "city": "Beijing",
+        "monthlySalary": 9000,
+        "workMonths": 36,
+        "type": "N+2",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000,
+        "noticeSalary": 11000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N+2）\n- **所属城市**：北京市 · 北京市\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥27,000.00**（¥9,000.00 × 3个月）\n2. **代通知金（+2）**：**¥22,000.00**（按上月工资 ¥11,000.00 × 2 个月，不受社平3倍封顶限制）\n3. **应发补偿总计**：**¥49,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥49,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=3&months=0&type=N%2B2&noticeSalary=11000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": "北京市 · 北京市",
+          "type": "N+2",
+          "monthlySalary": 9000,
+          "workMonths": 36,
+          "workYears": 3,
+          "nMultiplier": 3,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 3,
+          "isYearsCapped": false,
+          "nPay": 27000,
+          "plusMonths": 2,
+          "plusPay": 22000,
+          "grossSeverance": 49000,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 49000,
+          "canonicalUrl": "https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=3&months=0&type=N%2B2&noticeSalary=11000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    },
+    {
+      "label": "zero",
+      "arguments": {
+        "city": "Beijing",
+        "monthlySalary": 9000,
+        "workMonths": 0,
+        "type": "N",
+        "avgWage": 10000,
+        "taxFreeLimit": 360000
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "### 💼 经济补偿金与裁员赔偿测算（N）\n- **所属城市**：北京市 · 北京市\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：0 年 0 个月 ➔ **法定 N = 0 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥0.00**（¥9,000.00 × 0个月）\n3. **应发补偿总计**：**¥0.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥0.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=0&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+          }
+        ],
+        "structuredContent": {
+          "city": "北京市 · 北京市",
+          "type": "N",
+          "monthlySalary": 9000,
+          "workMonths": 0,
+          "workYears": 0,
+          "nMultiplier": 0,
+          "severanceBase": 9000,
+          "isBaseCapped": false,
+          "applicableMonths": 0,
+          "isYearsCapped": false,
+          "nPay": 0,
+          "plusMonths": 0,
+          "plusPay": 0,
+          "grossSeverance": 0,
+          "localAvgMonthlyWage": 10000,
+          "taxFreeLimit": 360000,
+          "isTaxExempt": true,
+          "taxableAmount": 0,
+          "taxRate": 0,
+          "quickDeduction": 0,
+          "tax": 0,
+          "netSeverance": 0,
+          "canonicalUrl": "https://www.shebao.org/buchang?city=110001&from=mcp_agent#salary=9000&years=0&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000"
+        },
+        "isError": false
+      }
+    }
+  ]
+}

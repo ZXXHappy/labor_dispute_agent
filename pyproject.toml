@@ -1,0 +1,37 @@
+[project]
+name = "labor-dispute-agent"
+version = "0.1.0"
+description = "劳动合同争议助手 MVP"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "python-dotenv>=1,<2",
+  "langchain-core>=1,<2",
+  "langchain-openai>=1,<2",
+  "langgraph>=1,<2",
+  "langgraph-checkpoint-sqlite>=3,<4",
+  "openai>=3,<4",
+  "dashscope>=2,<3",
+  "llama-index-embeddings-dashscope>=0.7,<1",
+  "pypdf>=5,<7",
+  "python-docx>=1.1,<2",
+  "mcp>=1.30,<2",
+  "anyio>=4.5,<5",
+  "httpx>=0.28,<1",
+  "jsonschema>=4.20,<5",
+  "pydantic>=2.10,<3",
+  "sqlalchemy>=2,<3",
+  "pymilvus==2.6.17",
+  "aiosqlite>=0.22,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "reportlab>=4,<5", "pytest-asyncio>=1,<2"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["milvus: requires the real configured Docker Milvus; language models may be mocked"]

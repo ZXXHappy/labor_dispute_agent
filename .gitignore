@@ -1,0 +1,17 @@
+.env
+.venv/
+node_modules/
+frontend/dist/
+data/vector/
+data/*.sqlite3
+data/*.sqlite3-*
+data/backups/
+/data/test-*/
+/data/*.log
+data/pdfs/*.pdf
+data/docxs/*.docx
+data/txts/*.txt
+__pycache__/
+.pytest_cache/
+.uv-cache/
+*.pyc

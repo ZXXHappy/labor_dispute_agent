@@ -1,0 +1,37 @@
+{
+  "isolated_collection": "test_labor_browser_20261205",
+  "temporary_case_id": "0ef93483-fc2a-49a7-8662-13786f35babb",
+  "pages": [
+    1,
+    2
+  ],
+  "source_file": "迁移验证示例.pdf",
+  "tool_results": [
+    {
+      "name": "lookup_law_article",
+      "tool_call_id": "call_d4aa6e8d73964981b17a5d23",
+      "result": {
+        "status": "ok",
+        "article": {
+          "id": "迁移验证示例.pdf::第一条",
+          "law_name": "迁移验证示例",
+          "article_number": "一",
+          "article_label": "第一条",
+          "text": "第一条 用人单位解除劳动合同，应当说明理由。\n依据第三条规定办理，不得省略通知。\n跨页继续的解除通知应记载相关事实。",
+          "source_file": "迁移验证示例.pdf",
+          "source_type": "pdf",
+          "pages": [
+            1,
+            2
+          ],
+          "start_page": 1,
+          "end_page": 2
+        }
+      }
+    }
+  ],
+  "pdf_status": 200,
+  "browser_link": "/api/documents/迁移验证示例.pdf#page=2",
+  "opened_browser_url": "http://127.0.0.1:8001/api/documents/迁移验证示例.pdf#page=2",
+  "browser_scope": "实际引用卡片含两页链接；点击第2页链接，并在集成浏览器打开相同文件的#page=2 URL；PDF阅读器内部当前页控件未向辅助工具暴露。独立临时库/集合，不污染276块评测语料或正式案件库。"
+}
