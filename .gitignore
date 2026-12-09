@@ -6,6 +6,7 @@ data/vector/
 data/*.sqlite3
 data/*.sqlite3-*
 data/backups/
+data/attachments/
 /data/test-*/
 /data/*.log
 data/pdfs/*.pdf

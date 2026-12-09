@@ -2,107 +2,27 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { readSSE } from './sse'
 
-type Article = {
-  id: string
-  law_name: string
-  article_number: string
-  article_label: string
-  text: string
-  source_file: string
-  source_type: string
-  pages: number[]
-  provision_id?: string
-  source_url?: string
-  province?: string
-  city?: string
-}
-
-type LookupExecution = {
-  name: 'lookup_law_article'; tool_call_id: string; result: {
-    status: 'ok' | 'not_found' | 'ambiguous'; law_name?: string; article_number?: string;
-    candidates?: { law_name: string; article_number: string; source_file: string }[]
-  }
-}
-type CompensationExecution = {
-  name: 'estimate_compensation'; tool_call_id: string; result:
-    | { status: 'needs_input'; missing_fields: string[]; basis: string[] }
-    | { status: 'ok'; amount: string; compensation_months: string; wage_base: string;
-        parameters: { service_years: number; service_months: number; service_days: number;
-          average_wage: string; minimum_wage: string; local_average_wage: string };
-        steps: string[]; basis: string[]; standard_context: string }
-}
-type SeveranceExecution = {
-  name: 'calculate_severance_pay'; tool_call_id: string; result:
-    | { status: 'needs_input'; message: string; missing_fields: string[] }
-    | { status: 'unsupported' | 'service_error'; message: string; code?: string }
-    | { status: 'ok'; source: string; arguments: Record<string, string | number | null>;
-        data: { grossSeverance: number; netSeverance: number; tax: number; taxFreeLimit: number;
-          canonicalUrl: string; nMultiplier?: number; severanceBase?: number; applicableMonths?: number;
-          nPay?: number; plusMonths?: number; plusPay?: number; isBaseCapped?: boolean; isYearsCapped?: boolean };
-        content: string[]; minimum_wage: number; standard_context: string; limitations: string[] }
-}
-
-type Result = {
-  facts: string[]
-  issues: string[]
-  articles: Article[]
-  analysis: string
-  missing_information: string[]
-  suggestions: string[]
-  tool_results?: (LookupExecution | SeveranceExecution | CompensationExecution)[]
-}
-
-type CaseSummary = {
-  id: string
-  title: string
-  created_at: string
-  updated_at: string
-}
-
-type CaseMessage = {
-  id: number
-  role: 'user' | 'assistant'
-  content: string
-  created_at: string
-  result: Result | null
-}
-
-type CaseDetail = {
-  summary: CaseSummary
-  messages: CaseMessage[]
-  facts: Record<string, string>
-  question: string
-  result: Result | null
-}
-
-type TurnResponse = {
-  turn_id: string
-  request_id: string
-  case_id: string
-  messages: CaseMessage[]
-  facts: Record<string, string>
-  question: string
-  result: Result
-  suggestions: string[]
-}
-
-type TurnStatus = {
-  turn_id: string; request_id: string; case_id: string
-  status: 'pending' | 'running' | 'succeeded' | 'failed'
-  last_stage: string; error_code: string | null; response: TurnResponse | null
-}
+import { mergeCaseTurn, isLegacySeverance, isWorkerCalculation, type Article, type CaseSummary, type CaseDetail, type CaseAttachment, type TurnReply, type TurnStatus, type LookupExecution, type CompensationExecution } from './turns'
+import { ElButton, ElIcon } from 'element-plus'
+import { Plus } from '@element-plus/icons-vue'
 type Job = {
   requestId: string; originalCaseId: string | null; caseId: string | null; turnId: string | null
-  message: string; viewKey: string; status: TurnStatus['status']; disconnected: boolean; error: string
-  lastStage: string; response: TurnResponse | null
+  message: string; clarificationId: string | null; viewKey: string; status: TurnStatus['status']; disconnected: boolean; error: string
+  lastStage: string; response: TurnReply | null; recoveryRequestId?: string
+  attachmentIds?: string[]
   previewText: string
-  nodes: { node: string; label: string; done: boolean }[]
+  nodes: { id: string; node: string; label: string; done: boolean }[]
 }
 
 const cases = ref<CaseSummary[]>([])
 const activeCase = ref<CaseDetail | null>(null)
 const selectedMessageId = ref<number | null>(null)
 const caseText = ref('')
+const fileInput = ref<HTMLInputElement | null>(null)
+const uploading = ref(false)
+const selectedAttachmentIds = ref<string[]>([])
+const uploadStatuses = ref<{ name: string; size: number; status: string }[]>([])
+const caseAttachments = computed(() => activeCase.value?.attachments ?? [])
 const viewVersion = ref(0)
 const viewCaseId = ref<string | null>(null)
 const draftKey = ref<string>(crypto.randomUUID())
@@ -134,28 +54,39 @@ const displayMessages = computed(() => {
   }
   return messages
 })
-const loading = computed(() => opening.value || !!(currentJob.value && isPending(currentJob.value)))
+const loading = computed(() => uploading.value || opening.value || !!(currentJob.value && isPending(currentJob.value)))
 const controllers = new Set<AbortController>()
 const observing = new Set<string>()
 let stopped = false
 const error = ref('')
 const suggestionHint = ref('')
 const caseInput = ref<HTMLTextAreaElement | null>(null)
-const suggestions = computed(() => activeCase.value?.result?.suggestions.slice(0, 2) ?? [])
+const suggestions = computed(() => activeCase.value?.pending_clarification ? [] : activeCase.value?.result?.suggestions.slice(0, 2) ?? [])
 const selectedResult = computed(
   () => activeCase.value?.messages.find((message) => message.id === selectedMessageId.value)?.result ?? currentJob.value?.response?.result ?? null,
 )
 const lookupResults = computed(() => (selectedResult.value?.tool_results ?? []).filter((tool): tool is LookupExecution => tool.name === 'lookup_law_article'))
 const compensationResults = computed(() => (selectedResult.value?.tool_results ?? []).filter((tool): tool is CompensationExecution => tool.name === 'estimate_compensation'))
-const severanceResults = computed(() => (selectedResult.value?.tool_results ?? []).filter((tool): tool is SeveranceExecution => tool.name === 'calculate_severance_pay'))
+const severanceResults = computed(() => (selectedResult.value?.tool_results ?? []).filter(isLegacySeverance))
+const workerResults = computed(() => (selectedResult.value?.tool_results ?? []).filter(isWorkerCalculation))
+const calculationLabels: Record<string, string> = {
+  calculate_severance_pay: '经济补偿 / 赔偿', calculate_unpaid_wages: '拖欠工资本金',
+  calculate_unsigned_contract_wages: '未签合同二倍工资差额', calculate_annual_leave: '未休年假补付工资', calculate_overtime_pay: '加班工资',
+}
 const argumentLabels: Record<string, string> = {
+  unsigned_contract_monthly_wage: '二倍工资月基数', annual_leave_monthly_wage: '年假平均月工资', scenario: '假设方案', start_date: '入职日期', end_date: '解除日期', average_monthly_wage: '已确认平均月工资（元）',
+  local_average_monthly_wage: '当地职工月平均工资', previous_month_wage: '上月实际工资', minimum_monthly_wage: '当地最低月工资',
+  standard_context: '标准来源说明', unpaid_wages: '拖欠工资本金', unsigned_contract_months_owed: '应补差额月数',
+  unused_annual_leave_days: '应补未休天数', annual_leave_extra_multiplier: '补付倍数', work_schedule_type: '工时制度', overtime_monthly_wage_base: '加班月工资基数',
   type: '试算方案', monthlySalary: '平均应得月工资（元）', workMonths: '计入工龄（总月数）',
   avgWage: '当地补偿社平月工资（元）', taxFreeLimit: '公告免税额度（元）', city: '城市', noticeSalary: '上月工资（元）',
 }
 const stageLabels: Record<string, string> = {
   waiting_for_case: '等待处理', prepare: '准备案件', understand: '整理案情', retrieve: '检索与重排',
   choose_tools: '选择工具', tools: '执行工具', collect_tools: '整理工具结果', analyze: '生成分析',
-  record: '保存对话', validate_response: '校验结果', commit_result: '提交结果', committed: '已保存',
+  prepare_execution: '更新任务计划', retrieve_query: '检索争议点证据', merge_retrieval: '合并法律证据',
+  analyze_issue: '分析争议点与法律前提', execute_tool: '执行任务工具', synthesize: '综合案件意见', blocked: '任务受阻',
+  await_input: '等待补充必要事实', record: '保存对话', validate_response: '校验结果', commit_result: '提交结果', committed: '已保存',
 }
 
 function isPending(job: Job) { return job.status === 'pending' || job.status === 'running' }
@@ -163,9 +94,10 @@ function isViewing(job: Job) {
   return viewCaseId.value !== null ? job.caseId === viewCaseId.value : job.viewKey === draftKey.value
 }
 function rememberJobs() {
-  localStorage.setItem('labor-pending-turns', JSON.stringify(pendingJobs.value.map(job => ({
+  localStorage.setItem('labor-pending-turns', JSON.stringify(Object.values(jobs.value).filter(job => isPending(job) || job.status === 'blocked' || job.status === 'failed').map(job => ({
     requestId: job.requestId, originalCaseId: job.originalCaseId, caseId: job.caseId,
-    turnId: job.turnId, message: job.message, viewKey: job.viewKey,
+    turnId: job.turnId, message: job.message, clarificationId: job.clarificationId, viewKey: job.viewKey, recoveryRequestId: job.recoveryRequestId,
+    attachmentIds: job.attachmentIds,
   }))))
 }
 const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms))
@@ -195,18 +127,16 @@ function identify(job: Job, value: Record<string, unknown>) {
   rememberJobs()
 }
 
-async function applyResult(job: Job, result: TurnResponse) {
+async function applyResult(job: Job, result: TurnReply) {
   identify(job, result as unknown as Record<string, unknown>)
-  job.status = 'succeeded'
+  job.status = result.status
   job.response = result
   job.previewText = ''
   job.nodes.forEach(node => { node.done = true })
   job.disconnected = false
   rememberJobs()
   if (isViewing(job) && activeCase.value?.summary.id === result.case_id) {
-    const ids = new Set(result.messages.map(message => message.id))
-    useCase({ ...activeCase.value, facts: result.facts, question: result.question, result: result.result,
-      messages: [...activeCase.value.messages.filter(message => !ids.has(message.id)), ...result.messages] })
+    useCase(mergeCaseTurn(activeCase.value, result))
   }
   await syncJobCase(job).catch(() => undefined)
 }
@@ -217,7 +147,7 @@ async function pollTurn(job: Job) {
       const status = await requestJson<TurnStatus>(`/api/turns/${encodeURIComponent(job.turnId)}`)
       identify(job, status as unknown as Record<string, unknown>)
       job.lastStage = status.last_stage
-      if (status.status === 'succeeded' && status.response) {
+      if ((status.status === 'succeeded' || status.status === 'waiting_input' || status.status === 'blocked') && status.response) {
         await applyResult(job, status.response)
         return
       }
@@ -245,7 +175,7 @@ async function connectStream(job: Job) {
   try {
     const response = await fetch('/api/case-turns/stream', {
       method: 'POST', signal: controller.signal, headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: job.message, case_id: job.originalCaseId, request_id: job.requestId }),
+      body: JSON.stringify({ message: job.message, case_id: job.originalCaseId, request_id: job.requestId, clarification_id: job.clarificationId, attachment_ids: job.attachmentIds }),
     })
     if (!response.ok) {
       const body = await response.json()
@@ -264,16 +194,16 @@ async function connectStream(job: Job) {
       } else if (event.event === 'node_start') {
         job.status = 'running'
         job.lastStage = String(data.node)
-        if (!job.nodes.some(item => item.node === data.node)) {
-          job.nodes.push({ node: String(data.node), label: String(data.label), done: false })
+        if (!job.nodes.some(item => item.id === event.id)) {
+          job.nodes.push({ id: event.id, node: String(data.node), label: String(data.label), done: false })
         }
       } else if (event.event === 'node_end') {
-        const node = job.nodes.find(item => item.node === data.node)
+        const node = job.nodes.find(item => item.node === data.node && !item.done)
         if (node) node.done = true
       } else if (event.event === 'text_delta') {
         if (isPending(job) && typeof data.text === 'string') job.previewText += data.text
-      } else if (event.event === 'result') {
-        await applyResult(job, data as unknown as TurnResponse)
+      } else if (event.event === 'result' || event.event === 'clarification' || event.event === 'blocked') {
+        await applyResult(job, data as unknown as TurnReply)
       } else if (event.event === 'error') {
         job.status = 'failed'
         job.previewText = ''
@@ -314,6 +244,29 @@ async function observeJob(job: Job) {
   }
 }
 
+async function resumeJob(job: Job) {
+  if (!job.turnId || isPending(job)) return
+  job.status = 'pending'
+  job.error = ''
+  job.recoveryRequestId ||= crypto.randomUUID()
+  rememberJobs()
+  try {
+    const response = await requestJson<TurnReply | TurnStatus>(`/api/turns/${encodeURIComponent(job.turnId)}/resume`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ request_id: job.recoveryRequestId }),
+    })
+    if ('messages' in response) await applyResult(job, response)
+    else {
+      job.status = response.status
+      if (isPending(job)) void observeJob(job)
+    }
+    job.recoveryRequestId = undefined
+  } catch (cause) {
+    job.status = 'failed'
+    job.error = cause instanceof Error ? cause.message : '恢复失败，请刷新案件状态。'
+  }
+  rememberJobs()
+}
+
 function showJob(job: Job) {
   if (job.caseId) void openCase(job.caseId)
   else {
@@ -341,9 +294,28 @@ function useCase(detail: CaseDetail) {
   viewCaseId.value = detail.summary.id
   selectedMessageId.value = [...detail.messages].reverse().find((message) => message.role === 'assistant')?.id ?? null
   localStorage.setItem('labor-active-case', detail.summary.id)
+  if (detail.execution_outcome === 'blocked' && detail.execution_turn_id) void restoreBlockedJob(detail)
+}
+
+async function restoreBlockedJob(detail: CaseDetail) {
+  if (Object.values(jobs.value).some(job => job.turnId === detail.execution_turn_id)) return
+  try {
+    const status = await requestJson<TurnStatus>(`/api/turns/${encodeURIComponent(detail.execution_turn_id!)}`)
+    if (status.status !== 'blocked' || !status.response || Object.values(jobs.value).some(job => job.turnId === status.turn_id)) return
+    jobs.value[status.request_id] = {
+      requestId: status.request_id, originalCaseId: status.case_id, caseId: status.case_id, turnId: status.turn_id,
+      message: status.response.messages.find(message => message.role === 'user')?.content ?? '', clarificationId: null,
+      viewKey: draftKey.value, status: 'blocked', disconnected: false, error: '', lastStage: status.last_stage,
+      response: status.response, previewText: '', nodes: [],
+    }
+    rememberJobs()
+  } catch {
+    if (activeCase.value?.summary.id === detail.summary.id) error.value = '未能加载受阻任务，请重新打开案件后恢复。'
+  }
 }
 
 async function openCase(id: string) {
+  if (uploading.value) return
   const version = ++viewVersion.value
   const readVersion = ++detailVersion
   viewCaseId.value = id
@@ -356,6 +328,8 @@ async function openCase(id: string) {
     const detail = await requestJson<CaseDetail>(`/api/cases/${encodeURIComponent(id)}`)
     if (version === viewVersion.value && readVersion === detailVersion) {
       useCase(detail)
+      selectedAttachmentIds.value = [...(detail.attachment_ids ?? [])]
+      uploadStatuses.value = []
       caseText.value = ''
     }
   } catch (cause) {
@@ -366,6 +340,7 @@ async function openCase(id: string) {
 }
 
 function startNewCase() {
+  if (uploading.value) return
   viewVersion.value++
   detailVersion++
   viewCaseId.value = null
@@ -376,6 +351,8 @@ function startNewCase() {
   caseText.value = ''
   error.value = ''
   suggestionHint.value = ''
+  selectedAttachmentIds.value = []
+  uploadStatuses.value = []
   localStorage.removeItem('labor-active-case')
 }
 
@@ -386,7 +363,7 @@ async function chooseSuggestion(suggestion: string) {
 }
 
 async function submit() {
-  const message = caseText.value.trim()
+  const message = caseText.value.trim() || (selectedAttachmentIds.value.length ? '请结合本轮案件材料分析相关劳动合同争议，并说明需要补充确认的事实。' : '')
   if (!message) {
     error.value = '请输入案情、补充事实或问题。'
     return
@@ -397,12 +374,74 @@ async function submit() {
   const requestId = crypto.randomUUID()
   jobs.value[requestId] = {
     requestId, originalCaseId: targetCaseId, caseId: targetCaseId, turnId: null,
-    message, viewKey: draftKey.value, status: 'pending', disconnected: false, error: '', nodes: [], lastStage: 'waiting_for_case', response: null, previewText: '',
+    message, clarificationId: activeCase.value?.pending_clarification?.clarification_id ?? null, viewKey: draftKey.value, status: 'pending', disconnected: false, error: '', nodes: [], lastStage: 'waiting_for_case', response: null, previewText: '',
+    attachmentIds: targetCaseId ? [...selectedAttachmentIds.value] : undefined,
   }
   caseText.value = ''
   suggestionHint.value = ''
   rememberJobs()
   void observeJob(jobs.value[requestId])
+}
+
+function attachmentUrl(item: CaseAttachment) {
+  return `/api/cases/${encodeURIComponent(item.case_id)}/attachments/${encodeURIComponent(item.attachment_id)}`
+}
+
+function sourceUrl(attachmentId: string) {
+  return `/api/cases/${encodeURIComponent(viewCaseId.value ?? '')}/attachments/${encodeURIComponent(attachmentId)}`
+}
+
+function attachmentName(attachmentId: string) {
+  return caseAttachments.value.find(item => item.attachment_id === attachmentId)?.filename ?? attachmentId
+}
+
+function fileSize(size: number) { return size < 1024 ? `${size} B` : size < 1024 * 1024 ? `${(size / 1024).toFixed(1)} KB` : `${(size / 1024 / 1024).toFixed(1)} MB` }
+
+async function uploadFiles(event: Event) {
+  const files = [...((event.target as HTMLInputElement).files ?? [])]
+  if (!files.length || loading.value) return
+  if (files.length + selectedAttachmentIds.value.length > 10) {
+    error.value = '每轮最多选择 10 个附件。'
+    return
+  }
+  uploading.value = true
+  error.value = ''
+  uploadStatuses.value = files.map(file => ({ name: file.name, size: file.size, status: '等待上传' }))
+  try {
+    for (const [index, file] of files.entries()) {
+      const entry = uploadStatuses.value[index]!
+      entry.status = '上传与解析中…'
+      if (file.size > 10 * 1024 * 1024 || !/\.(pdf|docx|txt|csv)$/i.test(file.name)) {
+        entry.status = '失败：仅支持不超过 10 MiB 的 PDF、DOCX、TXT、CSV'
+        continue
+      }
+      try {
+        const body = new FormData()
+        body.append('file', file)
+        if (viewCaseId.value) body.append('case_id', viewCaseId.value)
+        const item = await requestJson<CaseAttachment>('/api/case-attachments', { method: 'POST', body })
+        const detail = await requestJson<CaseDetail>(`/api/cases/${encodeURIComponent(item.case_id)}`)
+        useCase(detail)
+        await refreshCases()
+        if (item.status === 'ready') selectedAttachmentIds.value.push(item.attachment_id)
+        entry.status = item.status === 'ready' ? '解析完成' : `解析失败：${item.error}`
+      } catch (cause) {
+        entry.status = `失败：${cause instanceof Error ? cause.message : '上传失败'}`
+      }
+    }
+  } finally {
+    uploading.value = false
+    if (fileInput.value) fileInput.value.value = ''
+  }
+}
+
+async function removeAttachment(item: CaseAttachment) {
+  if (loading.value) return
+  try {
+    await requestJson(attachmentUrl(item), { method: 'DELETE' })
+    selectedAttachmentIds.value = selectedAttachmentIds.value.filter(id => id !== item.attachment_id)
+    if (activeCase.value) useCase(await requestJson<CaseDetail>(`/api/cases/${encodeURIComponent(item.case_id)}`))
+  } catch (cause) { error.value = cause instanceof Error ? cause.message : '删除附件失败' }
 }
 
 function officialUrl(article: Article) {
@@ -426,9 +465,10 @@ onMounted(async () => {
     for (const saved of savedJobs) {
       if (typeof saved.requestId === 'string' && typeof saved.message === 'string') {
         jobs.value[saved.requestId] = {
-          requestId: saved.requestId, message: saved.message, originalCaseId: saved.originalCaseId ?? null,
+          requestId: saved.requestId, message: saved.message, clarificationId: saved.clarificationId ?? null, originalCaseId: saved.originalCaseId ?? null,
           caseId: saved.caseId ?? null, turnId: saved.turnId ?? null, viewKey: saved.viewKey || crypto.randomUUID(),
-          status: 'pending', disconnected: true, error: '', nodes: [], lastStage: 'waiting_for_case', response: null, previewText: '',
+          status: 'pending', disconnected: true, error: '', nodes: [], lastStage: 'waiting_for_case', response: null, previewText: '', recoveryRequestId: saved.recoveryRequestId,
+          attachmentIds: saved.attachmentIds,
         }
       }
     }
@@ -493,8 +533,9 @@ onBeforeUnmount(() => {
 
       <section v-if="displayMessages.length" class="conversation" aria-label="案件对话">
         <div v-for="message in displayMessages" :key="message.key" class="turn" :class="message.role" :data-preview="message.preview" :data-message-key="message.key">
-          <div class="turn-label">{{ message.role === 'user' ? '你的陈述' : '助手分析' }}<template v-if="message.created_at"> · {{ formatTime(message.created_at) }}</template><template v-if="message.preview"> · 正在生成</template></div>
+          <div class="turn-label">{{ message.role === 'user' ? '你的陈述' : !message.result && !message.preview ? '助手追问' : '助手分析' }}<template v-if="message.created_at"> · {{ formatTime(message.created_at) }}</template><template v-if="message.preview"> · 正在生成</template></div>
           <p>{{ message.content }}</p>
+          <p v-if="message.attachment_ids?.length" class="muted">本轮材料：<span v-for="id in message.attachment_ids" :key="id">{{ attachmentName(id) }}；</span></p>
           <button
             v-if="message.role === 'assistant' && message.result"
             class="text-button"
@@ -506,11 +547,60 @@ onBeforeUnmount(() => {
 
       <section v-if="activeCase && Object.keys(activeCase.facts).length" class="card facts-card">
         <h2>当前案情摘要</h2>
-        <ul><li v-for="(value, key) in activeCase.facts" :key="key">{{ key }}：{{ value }}</li></ul>
+        <ul><li v-for="(value, key) in activeCase.facts" :key="key">{{ key }}：{{ value }}
+          <small v-for="source in activeCase.fact_sources?.[key] ?? []" :key="`${source.attachment_id}:${source.location}`" class="material-source">
+            材料记载，真实性待核实：<a :href="sourceUrl(source.attachment_id)" download>{{ attachmentName(source.attachment_id) }} · {{ source.location }}</a>
+            <details><summary>查看来源摘录</summary>「{{ source.quote }}」</details>
+          </small>
+        </li></ul>
       </section>
 
       <section class="card input-card">
-        <label for="case">{{ activeCase ? '补充案情或提问' : '案情描述' }}</label>
+        <div v-if="activeCase?.pending_clarification" class="necessary-questions" role="status" aria-label="必要事实追问">
+          <strong>请补充必要事实后继续分析</strong>
+          <ul><li v-for="item in activeCase.pending_clarification.questions" :key="item.fact_key">
+            {{ item.question }}<p class="muted">{{ item.reason }}</p>
+          </li></ul>
+        </div>
+        <div class="case-input-header">
+          <label for="case">
+            {{ activeCase ? '补充案情或提问' : '案情描述' }}
+          </label>
+
+          <input
+            ref="fileInput"
+            type="file"
+            multiple
+            accept=".pdf,.docx,.txt,.csv"
+            hidden
+            :disabled="loading"
+            @change="uploadFiles"
+          />
+
+          <el-button
+            type="success"
+            round
+            :disabled="loading"
+            @click="fileInput?.click()"
+          >
+            <el-icon>
+              <Plus />
+            </el-icon>
+            添加案件材料
+          </el-button>
+        </div>
+        <p class="muted">支持 PDF、DOCX、TXT、工资及考勤 CSV；每个不超过 10 MiB，每轮最多 10 个。长材料仅使用有界片段，材料仅用于本案。</p>
+        <ul v-if="uploadStatuses.length" class="attachment-list" aria-label="上传状态" aria-live="polite">
+          <li v-for="(item, index) in uploadStatuses" :key="index">{{ item.name }} · {{ fileSize(item.size) }} · {{ item.status }}</li>
+        </ul>
+        <ul v-if="caseAttachments.length" class="attachment-list" aria-label="案件附件">
+          <li v-for="item in caseAttachments" :key="item.attachment_id">
+            <input v-if="!item.deleted_at && item.status === 'ready'" v-model="selectedAttachmentIds" type="checkbox" :value="item.attachment_id" :disabled="loading" :aria-label="`本轮使用 ${item.filename}`" />
+            <a v-if="!item.deleted_at" :href="attachmentUrl(item)" download>{{ item.filename }}</a><span v-else>{{ item.filename }}（已删除）</span>
+            <span> · {{ fileSize(item.size) }} · {{ item.deleted_at ? '下轮重新核对相关事实' : item.status === 'ready' ? '已解析' : `解析失败：${item.error}` }}</span>
+            <button v-if="!item.deleted_at" type="button" class="text-button" :disabled="loading" @click="removeAttachment(item)">移除</button>
+          </li>
+        </ul>
         <textarea
           id="case"
           ref="caseInput"
@@ -525,14 +615,19 @@ onBeforeUnmount(() => {
         </div>
         <p v-if="suggestionHint" class="suggestion-hint" role="status">{{ suggestionHint }}</p>
         <div class="actions">
-          <span>请勿输入身份证号、住址等敏感信息</span>
+          <span>请勿提交无关敏感信息；勾选材料与文字一并发送</span>
           <button :disabled="loading" @click="submit">{{ loading ? '分析中…' : activeCase ? '发送补充信息' : '开始分析' }}</button>
         </div>
         <p v-if="error" class="error" role="alert">{{ error }}</p>
       </section>
 
       <section v-if="currentJob" class="card progress-card" aria-label="本案分析进度" aria-live="polite" :data-turn-id="currentJob.turnId" :data-case-id="currentJob.caseId">
-        <p role="status">{{ currentJob.status === 'succeeded' ? '分析已保存' : currentJob.status === 'failed' ? '本轮未完成' : currentJob.disconnected ? '连接中断，后台继续执行；正在恢复轮次状态。' : `${stageLabels[currentJob.lastStage] || '处理中'}…` }}</p>
+        <template v-if="currentJob.status === 'blocked'">
+          <p role="status">部分必要任务受阻，已完成的任务已保存，尚未发布最终意见。</p>
+          <ul v-if="currentJob.response?.status === 'blocked'"><li v-for="reason in currentJob.response.reasons" :key="reason">{{ reason }}</li></ul>
+        </template>
+        <button v-if="currentJob.status === 'blocked' || currentJob.status === 'failed'" class="text-button" @click="resumeJob(currentJob)">恢复未完成任务</button>
+        <p role="status">{{ currentJob.status === 'succeeded' ? '分析已保存' : currentJob.status === 'waiting_input' ? '等待补充必要事实' : currentJob.status === 'blocked' ? '必要任务尚未完成，已保留成功结果' : currentJob.status === 'failed' ? '本轮未完成' : currentJob.disconnected ? '连接中断，后台继续执行；正在恢复轮次状态。' : `${stageLabels[currentJob.lastStage] || '处理中'}…` }}</p>
         <p v-if="currentJob.error" class="error" role="alert">{{ currentJob.error }}</p>
       </section>
 
@@ -569,7 +664,7 @@ onBeforeUnmount(() => {
         </section>
         <section v-for="tool in compensationResults" :key="tool.tool_call_id" class="card compensation" aria-label="经济补偿试算">
           <h2>历史本地试算（旧版）</h2>
-          <p class="muted">本卡片保留当时的历史结果；重新试算将调用远程计算服务。</p>
+          <p class="muted">本卡片保留当时的历史结果；重新试算将使用 Worker Rights CN。</p>
           <template v-if="tool.result.status === 'needs_input'">
             <p role="status">请补充或确认以下信息后再试算：</p>
             <ul><li v-for="field in tool.result.missing_fields" :key="field">{{ field }}</li></ul>
@@ -591,7 +686,7 @@ onBeforeUnmount(() => {
           <p class="muted">依据：{{ tool.result.basis.join('；') }}。适用于已选择的经济补偿 N 情形。</p>
         </section>
         <section v-for="tool in severanceResults" :key="tool.tool_call_id" class="card compensation" aria-label="远程补偿试算">
-          <h2>补偿试算 · china-shebao-mcp</h2>
+          <h2>历史补偿试算（原服务）</h2>
           <template v-if="tool.result.status === 'ok'">
             <p>方案：{{ tool.result.arguments.type }}（试算方案，不代表法律性质认定）</p>
             <p class="compensation-amount">应发 {{ tool.result.data.grossSeverance }} 元</p>
@@ -619,6 +714,21 @@ onBeforeUnmount(() => {
             <ul v-if="tool.result.status === 'needs_input'"><li v-for="field in tool.result.missing_fields" :key="field">{{ field }}</li></ul>
           </template>
         </section>
+        <section v-for="tool in workerResults" :key="tool.tool_call_id" class="card compensation" aria-label="Worker Rights CN 计算结果">
+          <h2>{{ calculationLabels[tool.name] }} · {{ tool.result.status === 'ok' ? 'Worker Rights CN' : '计算任务' }}</h2>
+          <template v-if="tool.result.status === 'ok'">
+            <p class="compensation-amount">试算 {{ tool.result.data.amount }} 元</p>
+            <p class="muted">本金额未核算税费；计算成功不代表请求权或法律责任成立。</p>
+            <ul><template v-for="(value, key) in tool.result.arguments" :key="key"><li v-if="value != null && !key.endsWith('_csv') && key !== 'requires_special_rules'">{{ argumentLabels[key] ?? key }}：{{ value }}</li></template></ul>
+            <ul class="muted"><li v-for="warning in tool.result.data.warnings" :key="warning">{{ warning }}</li></ul>
+            <details><summary>查看计算明细</summary><pre class="article-text">{{ JSON.stringify(tool.result.data.details, null, 2) }}</pre></details>
+            <ul class="muted"><li v-for="item in tool.result.limitations" :key="item">{{ item }}</li></ul>
+          </template>
+          <template v-else>
+            <p role="status">{{ tool.result.message }}</p>
+            <ul v-if="tool.result.status === 'needs_input'"><li v-for="field in tool.result.missing_fields" :key="field">{{ field }}</li></ul>
+          </template>
+        </section>
         <section class="card">
           <h2>初步分析</h2>
           <p>{{ selectedResult.analysis }}</p>
@@ -632,3 +742,16 @@ onBeforeUnmount(() => {
     </main>
   </div>
 </template>
+
+<style scoped>
+.case-input-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.case-input-header label {
+  margin-bottom: 0;
+}
+</style>

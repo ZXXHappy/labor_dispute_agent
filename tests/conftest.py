@@ -55,6 +55,11 @@ async def analyzer_factory(blocking_io):
                             return await blocking_io.run(getattr(knowledge, _name), *args, **kwargs)
                         setattr(knowledge, "a" + name, adapted)
             analyzer = Analyzer(settings, knowledge, mcp_client, checkpointer=saver, workers=blocking_io)
+            from backend.app.database import Database
+            from backend.app.service.cases import CaseRepository, CaseService
+            database = Database(settings.checkpoint_db_path)
+            await database.initialize()
+            CaseService(CaseRepository(database), analyzer, blocking_io)
             stack.push_async_callback(analyzer.aclose)
             return analyzer
         yield create

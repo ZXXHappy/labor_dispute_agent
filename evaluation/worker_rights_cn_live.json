@@ -1,0 +1,960 @@
+{
+  "cases": {
+    "1": {
+      "live_case": 1,
+      "status": "succeeded",
+      "seconds": 31.87,
+      "issues": [
+        "termination"
+      ],
+      "tool_statuses": [
+        "ok"
+      ],
+      "citations": 3,
+      "required_questions": null,
+      "input": "仅做明确选择的N方案条件试算，不要求认定现实法律责任。已确认入职日期2023-01-01、解除日期2026-01-01，计入工龄36个月整；解除前平均应得月工资9000元，当地最低月工资2500元，上年度职工月平均工资10000元。这些是固定测试标准，不对应真实地区年度。假设双方协商解除且公司同意给付N，请调用现有工具试算。",
+      "result": {
+        "facts": [
+          "入职日期：2023-01-01",
+          "解除日期：2026-01-01",
+          "工作年限：36个月整",
+          "解除前十二个月平均工资：9000.0",
+          "当地最低月工资：2500.0",
+          "上年度职工月平均工资：10000元",
+          "标准地区年度来源：固定测试标准，不对应真实地区年度",
+          "协商解除意向：假设双方协商解除且公司同意给付N",
+          "工资标准适用说明：固定测试标准，不对应真实地区年度",
+          "当地上年度职工月平均工资：10000.0",
+          "补偿类型：N"
+        ],
+        "issues": [
+          "协商解除劳动合同经济补偿（N方案）试算"
+        ],
+        "articles": [
+          {
+            "id": "4bea611ac711a31e057ca1d051c058d0b9d42d772236d24ece7846534c792f04",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "四十六",
+            "article_label": "第四十六条",
+            "text": "有下列情形之一的，用人单位应当向劳动者支付经济补偿：\n（一）劳动者依照本法第三十八条规定解除劳动合同的；\n（二）用人单位依照本法第三十六条规定向劳动者提出解除劳动合同并与劳动者协商一致解除劳动合同的；\n（三）用人单位依照本法第四十条规定解除劳动合同的；\n（四）用人单位依照本法第四十一条第一款规定解除劳动合同的；\n（五）除用人单位维持或者提高劳动合同约定条件续订劳动合同，劳动者不同意续订的情形外，依照本法第四十四条第一项规定终止固定期限劳动合同的；\n（六）依照本法第四十四条第四项、第五项规定终止劳动合同的；\n（七）法律、行政法规规定的其他情形。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "4bea611ac711a31e057ca1d051c058d0b9d42d772236d24ece7846534c792f04",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "31249a85ce4f4885b39f78bb623ad67827a52d51da6f8c967ac166f2a2091768",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "四十七",
+            "article_label": "第四十七条",
+            "text": "经济补偿按劳动者在本单位工作的年限，每满一年支付一个月工资的标准向劳动者支付。六个月以上不满一年的，按一年计算；不满六个月的，向劳动者支付半个月工资的经济补偿。\n劳动者月工资高于用人单位所在直辖市、设区的市级人民政府公布的本地区上年度职工月平均工资三倍的，向其支付经济补偿的标准按职工月平均工资三倍的数额支付，向其支付经济补偿的年限最高不超过十二年。\n本条所称月工资是指劳动者在劳动合同解除或者终止前十二个月的平均工资。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "31249a85ce4f4885b39f78bb623ad67827a52d51da6f8c967ac166f2a2091768",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "cab2852e19d8c395bc21b8595209a940cf44902c8c0399134996096860d4ac21",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "二十七",
+            "article_label": "第二十七条",
+            "text": "劳动合同法第四十七条规定的经济补偿的月工资按照劳动者应得工资计算，包括计时工资或者计件工资以及奖金、津贴和补贴等货币性收入。劳动者在劳动合同解除或者终止前12个月的平均工资低于当地最低工资标准的，按照当地最低工资标准计算。劳动者工作不满12个月的，按照实际工作的月数计算平均工资。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "cab2852e19d8c395bc21b8595209a940cf44902c8c0399134996096860d4ac21",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "经济补偿/赔偿试算：27000.0元（未核算税费）。 采用参数及计算明细见试算卡片；结果不代表请求权或法律责任已经成立。",
+        "missing_information": [],
+        "suggestions": [
+          "实际争议中需核实解除原因是否符合法定支付经济补偿的情形，以及工资构成是否包含奖金津贴等应得收入。"
+        ],
+        "tool_results": [
+          {
+            "issue_id": "dc5c59d1-e639-4d1a-a040-1c3f17f98116",
+            "task_id": "90dc389f-9059-50b8-b732-aeb1039e46cb",
+            "facts_version": "be7d3371f523495594b531bcff1c228f5725aeefc6c40c1fcecfecfef1ffca51",
+            "execution_key": "bb31cf775f57d8dd7427b378aef0cad5e6f362754967506e98811b221489f623",
+            "name": "calculate_severance_pay",
+            "tool_call_id": "call_8a712aee81d844d49e06b998",
+            "result": {
+              "status": "ok",
+              "source": "worker-rights-cn",
+              "arguments": {
+                "start_date": "2023-01-01",
+                "end_date": "2026-01-01",
+                "average_monthly_wage": 9000.0,
+                "local_average_monthly_wage": 10000.0,
+                "scenario": "N",
+                "minimum_monthly_wage": 2500.0,
+                "standard_context": "固定测试标准，不对应真实地区年度",
+                "requires_special_rules": false
+              },
+              "data": {
+                "capability": "calculate_severance_pay",
+                "amount": 27000.0,
+                "currency": "CNY",
+                "inputs": {
+                  "start_date": "2023-01-01",
+                  "end_date": "2026-01-01",
+                  "average_monthly_wage": 9000.0,
+                  "local_average_monthly_wage": 10000.0,
+                  "scenario": "N",
+                  "minimum_monthly_wage": 2500.0,
+                  "standard_context": "固定测试标准，不对应真实地区年度",
+                  "requires_special_rules": false
+                },
+                "details": {
+                  "service_period": {
+                    "service_days": 1097,
+                    "completed_months": 36,
+                    "n_months": 3.0,
+                    "n_months_after_cap": 3.0
+                  },
+                  "base_amounts": {
+                    "monthly_wage_for_n": 9000.0,
+                    "wage_cap_applied": false,
+                    "economic_compensation_n": 27000.0,
+                    "substitute_notice_wage": 0.0,
+                    "unlawful_termination_2n": 54000.0
+                  },
+                  "scenario": "N"
+                },
+                "upstream_source_anchors": [
+                  "LCL-2012#art47",
+                  "LCL-REG-2008#art27"
+                ],
+                "warnings": [
+                  "本结果仅为基础估算，不是最终法律意见。",
+                  "提出金额主张前，请核验当地平均工资、仲裁时效和证据。"
+                ],
+                "upstream_revision": "1aca0e73818badd03ed2772312c6307fd49ef056"
+              },
+              "content": [],
+              "limitations": [
+                "金额仅是已确认输入下的计算结果，法律责任由案件事实和 v4 法律证据判断。",
+                "上游来源锚点仅为软件溯源，不能作为本项目 provision_id 引用；不计算税费。"
+              ]
+            }
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_severance_pay",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        }
+      ]
+    },
+    "3": {
+      "live_case": 3,
+      "status": "succeeded",
+      "seconds": 23.31,
+      "issues": [
+        "overtime"
+      ],
+      "tool_statuses": [
+        "ok"
+      ],
+      "citations": 2,
+      "required_questions": null,
+      "input": "仅在以下明确假设条件下试算加班工资，不认定真实法律责任：已确认适用标准工时制，加班月工资基数8700元，单位安排加班，日期类型与补休均已确认。请计算以下实际提供的测试考勤 CSV，不另算补偿：\nwork_date,started_at,ended_at,break_minutes,day_type,compensatory_leave_minutes\n2025-01-01,2025-01-01T09:00,2025-01-01T18:00,60,statutory_holiday,0\n2025-01-02,2025-01-02T09:00,2025-01-02T20:00,60,workday,0\n2025-01-04,2025-01-04T09:00,2025-01-04T18:00,60,rest_day,120\n",
+      "result": {
+        "facts": [
+          "工时制度：standard",
+          "加班工资基数：8700.0",
+          "考勤记录：已提供测试CSV"
+        ],
+        "issues": [
+          "基于假设条件的加班工资试算"
+        ],
+        "articles": [
+          {
+            "id": "4ed31e34e6f4592f659719ed2ac9ed8a93619d53e524707276912e68d45a1e08",
+            "law_name": "中华人民共和国劳动法",
+            "article_number": "四十四",
+            "article_label": "第四十四条",
+            "text": "有下列情形之一的，用人单位应当按照下列标准支付高于劳动者正常工作时间工资的工资报酬：\n（一）安排劳动者延长工作时间的，支付不低于工资的百分之一百五十的工资报酬；\n（二）休息日安排劳动者工作又不能安排补休的，支付不低于工资的百分之二百的工资报酬；\n（三）法定休假日安排劳动者工作的，支付不低于工资的百分之三百的工资报酬。",
+            "source_file": "flk-ff8080816f135f46016f20f16ee11737.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f135f46016f20f16ee11737",
+            "provision_id": "4ed31e34e6f4592f659719ed2ac9ed8a93619d53e524707276912e68d45a1e08",
+            "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f20f16ee11737",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "8a95febd5e1577bd8d1130db2d24d4bdfd4c6df4faf1b24dd8b7175d7d3b8f24",
+            "law_name": "工资支付暂行规定",
+            "article_number": "十三",
+            "article_label": "第十三条",
+            "text": "用人单位在劳动者完成劳动定额或规定的工作任务后，根据实际需要安排劳动者在法定标准工作时间以外工作的，应按以下标准支付工资：\n（一）用人单位依法安排劳动者在日法定标准工作时间以外延长工作时间的，按照不低于劳动合同规定的劳动者本人小时工资标准的150％支付劳动者工资；\n（二）用人单位依法安排劳动者在休息日工作，而又不能安排补休的，按照不低于劳动合同规定的劳动者本人日或小时工资标准的200％支付劳动者工资；\n（三）用人单位依法安排劳动者在法定休假节日工作的，按照不低于劳动合同规定的劳动者本人日或小时工资标准的300％支付劳动者工资。\n实行计件工资的劳动者，在完成计件定额任务后，由用人单位安排延长工作时间的，应根据上述规定的原则，分别按照不低于其本人法定工作时间计件单价的150％、200％、300％支付其工资。\n经劳动行政部门批准实行综合计算工时工作制的，其综合计算工作时间超过法定标准工作时间的部分，应视为延长工作时间，并应按本规定支付劳动者延长工作时间的工资。\n实行不定时工时制度的劳动者，不执行上述规定。",
+            "source_file": "mohrss-431557.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "mohrss-431557",
+            "provision_id": "8a95febd5e1577bd8d1130db2d24d4bdfd4c6df4faf1b24dd8b7175d7d3b8f24",
+            "source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020220105606656151693.pdf",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "加班工资试算：1950.0元（未核算税费）。 采用参数及计算明细见试算卡片；结果不代表请求权或法律责任已经成立。",
+        "missing_information": [],
+        "suggestions": [],
+        "tool_results": [
+          {
+            "issue_id": "4d1e57d7-5d75-4508-9f72-762f05c3f39d",
+            "task_id": "6cd9fcaf-9492-5a74-bfa2-f1aaaa10100e",
+            "facts_version": "12b98484bc259a549eede52f70f501078e6807632417f8d9b0b3394542b35e6b",
+            "execution_key": "b40cb9cf809efb175dd8061383317f9e93df70ecaba6f6de0597317dca676573",
+            "name": "calculate_overtime_pay",
+            "tool_call_id": "call_2885b167bf4e431fa9b256a0",
+            "result": {
+              "status": "ok",
+              "source": "worker-rights-cn",
+              "arguments": {
+                "work_schedule_type": "standard",
+                "overtime_monthly_wage_base": 8700.0,
+                "attendance_csv": "work_date,started_at,ended_at,break_minutes,day_type,compensatory_leave_minutes\n2025-01-01,2025-01-01T09:00,2025-01-01T18:00,60,statutory_holiday,0\n2025-01-02,2025-01-02T09:00,2025-01-02T20:00,60,workday,0\n2025-01-04,2025-01-04T09:00,2025-01-04T18:00,60,rest_day,120"
+              },
+              "data": {
+                "capability": "calculate_overtime_pay",
+                "amount": 1950.0,
+                "currency": "CNY",
+                "inputs": {
+                  "work_schedule_type": "standard",
+                  "overtime_monthly_wage_base": 8700.0,
+                  "attendance_csv": "work_date,started_at,ended_at,break_minutes,day_type,compensatory_leave_minutes\n2025-01-01,2025-01-01T09:00,2025-01-01T18:00,60,statutory_holiday,0\n2025-01-02,2025-01-02T09:00,2025-01-02T20:00,60,workday,0\n2025-01-04,2025-01-04T09:00,2025-01-04T18:00,60,rest_day,120"
+                },
+                "details": {
+                  "schema_version": "0.1.0",
+                  "source_sha256": "bd67f105d3319be339f761f4c56deb132b713d2bfe973a28c21c12a55da4a41c",
+                  "record_count": 3,
+                  "period_start": "2025-01-01",
+                  "period_end": "2025-01-04",
+                  "records": [
+                    {
+                      "work_date": "2025-01-01",
+                      "started_at": "2025-01-01T09:00",
+                      "ended_at": "2025-01-01T18:00",
+                      "break_minutes": 60,
+                      "worked_minutes": 480,
+                      "day_type": "statutory_holiday",
+                      "compensatory_leave_minutes": 0
+                    },
+                    {
+                      "work_date": "2025-01-02",
+                      "started_at": "2025-01-02T09:00",
+                      "ended_at": "2025-01-02T20:00",
+                      "break_minutes": 60,
+                      "worked_minutes": 600,
+                      "day_type": "workday",
+                      "compensatory_leave_minutes": 0
+                    },
+                    {
+                      "work_date": "2025-01-04",
+                      "started_at": "2025-01-04T09:00",
+                      "ended_at": "2025-01-04T18:00",
+                      "break_minutes": 60,
+                      "worked_minutes": 480,
+                      "day_type": "rest_day",
+                      "compensatory_leave_minutes": 120
+                    }
+                  ],
+                  "daily_calculations": [
+                    {
+                      "work_date": "2025-01-01",
+                      "day_type": "statutory_holiday",
+                      "worked_minutes": 480,
+                      "compensatory_leave_minutes": 0,
+                      "overtime_minutes": 480,
+                      "worked_hours": 8.0,
+                      "overtime_hours": 8.0,
+                      "multiplier": 3.0,
+                      "amount": 1200.0,
+                      "formula": "monthly wage base / 21.75 / 8 * overtime minutes / 60 * multiplier"
+                    },
+                    {
+                      "work_date": "2025-01-02",
+                      "day_type": "workday",
+                      "worked_minutes": 600,
+                      "compensatory_leave_minutes": 0,
+                      "overtime_minutes": 120,
+                      "worked_hours": 10.0,
+                      "overtime_hours": 2.0,
+                      "multiplier": 1.5,
+                      "amount": 150.0,
+                      "formula": "monthly wage base / 21.75 / 8 * overtime minutes / 60 * multiplier"
+                    },
+                    {
+                      "work_date": "2025-01-04",
+                      "day_type": "rest_day",
+                      "worked_minutes": 480,
+                      "compensatory_leave_minutes": 120,
+                      "overtime_minutes": 360,
+                      "worked_hours": 8.0,
+                      "overtime_hours": 6.0,
+                      "multiplier": 2.0,
+                      "amount": 600.0,
+                      "formula": "monthly wage base / 21.75 / 8 * overtime minutes / 60 * multiplier"
+                    }
+                  ],
+                  "overtime_minutes_by_day_type": {
+                    "workday": 120,
+                    "rest_day": 360,
+                    "statutory_holiday": 480
+                  },
+                  "total_overtime_minutes": 960,
+                  "total_overtime_hours": 16.0,
+                  "work_schedule_type": "standard",
+                  "overtime_monthly_wage_base": 8700.0,
+                  "monthly_paid_days": 21.75,
+                  "standard_daily_hours": 8,
+                  "hourly_wage_base": 50.0,
+                  "overtime_pay_total": 1950.0,
+                  "calculation": "sum(monthly wage base / 21.75 / 8 * overtime minutes / 60 * day-type multiplier)"
+                },
+                "upstream_source_anchors": [
+                  "LABOR-LAW-2018#art44",
+                  "WORKTIME-REG-1995#art3",
+                  "MHRSS-WAGE-CONVERSION-2025#art2"
+                ],
+                "warnings": [
+                  "仅支持标准工时制；日期类型、安排加班、补休和工资基数须由案件分析确认。"
+                ],
+                "upstream_revision": "1aca0e73818badd03ed2772312c6307fd49ef056"
+              },
+              "content": [],
+              "limitations": [
+                "金额仅是已确认输入下的计算结果，法律责任由案件事实和 v4 法律证据判断。",
+                "上游来源锚点仅为软件溯源，不能作为本项目 provision_id 引用；不计算税费。"
+              ]
+            }
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_overtime_pay",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        }
+      ]
+    },
+    "0": {
+      "live_case": 0,
+      "status": "succeeded",
+      "seconds": 27.76,
+      "issues": [
+        "unpaid_wages",
+        "written_contract"
+      ],
+      "tool_statuses": [],
+      "citations": 8,
+      "required_questions": null,
+      "input": "仅咨询一般法律规则，不判断我的个案事实：公司拖欠工资与一直未签书面劳动合同，劳动者分别有哪些权利？请分开分析两个争议，不计算金额。",
+      "result": {
+        "facts": [],
+        "issues": [
+          "拖欠工资的法律后果及劳动者权利",
+          "未签订书面劳动合同的二倍工资责任及无固定期限合同认定"
+        ],
+        "articles": [
+          {
+            "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "三十",
+            "article_label": "第三十条",
+            "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十五",
+            "article_label": "第八十五条",
+            "text": "用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：\n（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；\n（二）低于当地最低工资标准支付劳动者工资的；\n（三）安排加班不支付加班费的；\n（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "62ef08d8cf19ca62315815154b173f43832749aaae60ab951562efee84aac6d9",
+            "law_name": "劳动保障监察条例",
+            "article_number": "二十六",
+            "article_label": "第二十六条",
+            "text": "用人单位有下列行为之一的，由劳动保障行政部门分别责令限期支付劳动者的工资报酬、劳动者工资低于当地最低工资标准的差额或者解除劳动合同的经济补偿；逾期不支付的，责令用人单位按照应付金额50%以上1倍以下的标准计算，向劳动者加付赔偿金：\n(一)克扣或者无故拖欠劳动者工资报酬的；\n(二)支付劳动者的工资低于当地最低工资标准的；\n(三)解除劳动合同未依法给予劳动者经济补偿的。",
+            "source_file": "flk-ff8080816f3cbb3c016f41114fec14e9.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f41114fec14e9",
+            "provision_id": "62ef08d8cf19ca62315815154b173f43832749aaae60ab951562efee84aac6d9",
+            "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41114fec14e9",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十二",
+            "article_label": "第八十二条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当向劳动者每月支付二倍的工资。\n用人单位违反本法规定不与劳动者订立无固定期限劳动合同的，自应当订立无固定期限劳动合同之日起向劳动者每月支付二倍的工资。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "六",
+            "article_label": "第六条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当依照劳动合同法第八十二条的规定向劳动者每月支付两倍的工资，并与劳动者补订书面劳动合同；劳动者不与用人单位订立书面劳动合同的，用人单位应当书面通知劳动者终止劳动关系，并依照劳动合同法第四十七条的规定支付经济补偿。\n前款规定的用人单位向劳动者每月支付两倍工资的起算时间为用工之日起满一个月的次日，截止时间为补订书面劳动合同的前一日。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "af9331f84cb9efffcbddbd7cfda5d1f1ae19a3995b1b1f3710603a775e5af7e2",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "十四",
+            "article_label": "第十四条",
+            "text": "无固定期限劳动合同，是指用人单位与劳动者约定无确定终止时间的劳动合同。\n用人单位与劳动者协商一致，可以订立无固定期限劳动合同。有下列情形之一，劳动者提出或者同意续订、订立劳动合同的，除劳动者提出订立固定期限劳动合同外，应当订立无固定期限劳动合同：\n（一）劳动者在该用人单位连续工作满十年的；\n（二）用人单位初次实行劳动合同制度或者国有企业改制重新订立劳动合同时，劳动者在该用人单位连续工作满十年且距法定退休年龄不足十年的；\n（三）连续订立二次固定期限劳动合同，且劳动者没有本法第三十九条和第四十条第一项、第二项规定的情形，续订劳动合同的。\n用人单位自用工之日起满一年不与劳动者订立书面劳动合同的，视为用人单位与劳动者已订立无固定期限劳动合同。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "af9331f84cb9efffcbddbd7cfda5d1f1ae19a3995b1b1f3710603a775e5af7e2",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "05ceace4d1d7666c33e554cd8ee6e5adf63a67b8dff9740bd8a8ad560002e003",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "七",
+            "article_label": "第七条",
+            "text": "用人单位自用工之日起满一年未与劳动者订立书面劳动合同的，自用工之日起满一个月的次日至满一年的前一日应当依照劳动合同法第八十二条的规定向劳动者每月支付两倍的工资，并视为自用工之日起满一年的当日已经与劳动者订立无固定期限劳动合同，应当立即与劳动者补订书面劳动合同。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "05ceace4d1d7666c33e554cd8ee6e5adf63a67b8dff9740bd8a8ad560002e003",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "eea6f08e95493e2225f5a2f6d8aca6fe33b359a1b3c63a3ec6ab375d2c3169df",
+            "law_name": "最高人民法院关于审理劳动争议案件适用法律问题的解释（二）",
+            "article_number": "九",
+            "article_label": "第九条",
+            "text": "有证据证明存在劳动合同法第十四条第三款规定的“视为用人单位与劳动者已订立无固定期限劳动合同”情形，劳动者请求与用人单位订立书面劳动合同的，人民法院依法予以支持；劳动者以用人单位未及时补订书面劳动合同为由，请求用人单位支付视为已与劳动者订立无固定期限劳动合同期间二倍工资的，人民法院不予支持。",
+            "source_file": "flk-ff80818198a7eafa0199329bcc11687f.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff80818198a7eafa0199329bcc11687f",
+            "provision_id": "eea6f08e95493e2225f5a2f6d8aca6fe33b359a1b3c63a3ec6ab375d2c3169df",
+            "source_url": "https://flk.npc.gov.cn/detail?id=ff80818198a7eafa0199329bcc11687f",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "针对拖欠工资，依据《劳动合同法》第三十条，用人单位应及时足额支付劳动报酬，劳动者可依法申请支付令。若经劳动行政部门责令限期支付后逾期不付，依据第八十五条及《劳动保障监察条例》第二十六条，需按应付金额一定比例加付赔偿金。针对未签书面劳动合同，依据《劳动合同法》第八十二条及《实施条例》第六条，用工超过一个月不满一年未订立合同的，应每月支付二倍工资；满一年未订立的，依据第十四条及《实施条例》第七条，视为已订立无固定期限劳动合同。需注意，《审理劳动争议案件适用法律问题的解释（二）》第九条规定，对于视为已订立无固定期限劳动合同期间，以未及时补订为由请求支付二倍工资的，法院不予支持。本案为一般规则咨询，缺乏具体事实支撑个案责任认定，故仅梳理法定权利路径及构成要件。",
+        "missing_information": [
+          "实际工作地点或劳动合同履行地（用于确定是否适用地方性法规及最低工资标准等）",
+          "是否存在具体的欠薪事实、金额及时间段",
+          "入职时间及未签订书面劳动合同的具体起止日期",
+          "是否已经过劳动行政部门责令支付程序"
+        ],
+        "suggestions": [
+          "请提供实际工作地点或劳动合同履行地，以便判断是否有适用的地方性法规。",
+          "若涉及具体维权，建议收集工资条、银行流水、入职通知等证据以证明劳动关系存续及欠薪事实。"
+        ],
+        "tool_results": []
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 0
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 0
+        }
+      ]
+    },
+    "2": {
+      "live_case": 2,
+      "status": "succeeded",
+      "seconds": 28.48,
+      "issues": [
+        "unpaid_wages",
+        "written_contract",
+        "annual_leave"
+      ],
+      "tool_statuses": [
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "citations": 6,
+      "required_questions": null,
+      "input": "仅按明确给定条件作假设试算，不要求判断现实请求权是否成立。已确认拖欠工资本金合计5000元；未签合同二倍工资差额应补3个月，该项专用月工资基数9000元；未休应补年假3天，该项专用平均月工资8700元，正常工资已付，补付倍数明确为2。请分开分析和计算这三个独立争议，数值都已经确认，不涉及解除。",
+      "result": {
+        "facts": [
+          "拖欠工资本金合计：5000.0",
+          "未签合同应补差额月数：3",
+          "未签合同专用月工资基数：9000",
+          "未休年假天数：3",
+          "未休年假专用平均月工资：8700",
+          "未休年假正常工资支付情况：已付",
+          "未休年假补付倍数：2",
+          "二倍工资月基数：9000.0",
+          "应补二倍工资差额月数：3.0",
+          "年假平均月工资：8700.0",
+          "应补未休年假天数：3.0",
+          "年假补付倍数：2.0"
+        ],
+        "issues": [
+          "拖欠工资本金试算",
+          "未休年休假工资报酬试算"
+        ],
+        "articles": [
+          {
+            "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "三十",
+            "article_label": "第三十条",
+            "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十五",
+            "article_label": "第八十五条",
+            "text": "用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：\n（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；\n（二）低于当地最低工资标准支付劳动者工资的；\n（三）安排加班不支付加班费的；\n（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十二",
+            "article_label": "第八十二条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当向劳动者每月支付二倍的工资。\n用人单位违反本法规定不与劳动者订立无固定期限劳动合同的，自应当订立无固定期限劳动合同之日起向劳动者每月支付二倍的工资。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "六",
+            "article_label": "第六条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当依照劳动合同法第八十二条的规定向劳动者每月支付两倍的工资，并与劳动者补订书面劳动合同；劳动者不与用人单位订立书面劳动合同的，用人单位应当书面通知劳动者终止劳动关系，并依照劳动合同法第四十七条的规定支付经济补偿。\n前款规定的用人单位向劳动者每月支付两倍工资的起算时间为用工之日起满一个月的次日，截止时间为补订书面劳动合同的前一日。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "a146dc73453aa77a46361d9092b28b3f7af611b4e2d29ff16748e085cd9b9caa",
+            "law_name": "企业职工带薪年休假实施办法",
+            "article_number": "十",
+            "article_label": "第十条",
+            "text": "用人单位经职工同意不安排年休假或者安排职工年休假天数少于应休年休假天数，应当在本年度内对职工应休未休年休假天数，按照其日工资收入的300%支付未休年休假工资报酬，其中包含用人单位支付职工正常工作期间的工资收入。\n用人单位安排职工休年休假，但是职工因本人原因且书面提出不休年休假的，用人单位可以只支付其正常工作期间的工资收入。",
+            "source_file": "mohrss-431596.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "mohrss-431596",
+            "provision_id": "a146dc73453aa77a46361d9092b28b3f7af611b4e2d29ff16748e085cd9b9caa",
+            "source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229590352867273.pdf",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "f606e0336ba2b3431a90dbd6fc374d4d6a1ca60f4f13360b518be72ef476d954",
+            "law_name": "企业职工带薪年休假实施办法",
+            "article_number": "十一",
+            "article_label": "第十一条",
+            "text": "计算未休年休假工资报酬的日工资收入按照职工本人的月工资除以月计薪天数 （21.75天）进行折算。\n前款所称月工资是指职工在用人单位支付其未休年休假工资报酬前12个月剔除加班工资后的月平均工资。在本用人单位工作时间不满12个月的，按实际月份计算月平均工资。\n职工在年休假期间享受与正常工作期间相同的工资收入。实行计件工资、提成工资或者其他绩效工资制的职工，日工资收入的计发办法按照本条第一款、第二款的规定执行。",
+            "source_file": "mohrss-431596.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "mohrss-431596",
+            "provision_id": "f606e0336ba2b3431a90dbd6fc374d4d6a1ca60f4f13360b518be72ef476d954",
+            "source_url": "https://www.mohrss.gov.cn/xxgk2020/gzk/gz/202112/P020211229590352867273.pdf",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "拖欠工资本金试算：5000.0元（未核算税费）。 未签合同二倍工资差额试算：27000.0元（未核算税费）。 未休年假补付工资试算：2400.0元（未核算税费）。 采用参数及计算明细见试算卡片；结果不代表请求权或法律责任已经成立。",
+        "missing_information": [],
+        "suggestions": [],
+        "tool_results": [
+          {
+            "issue_id": "1efba507-4063-497b-9e4d-42466ef0e5ee",
+            "task_id": "868482f8-d5c5-5fff-bc63-8c8a748508ec",
+            "facts_version": "6b1edd8ebff5fa692c8d8e757dda220c4267452c30ba350dafdab23ec8253b8b",
+            "execution_key": "56842f09e0339f0625c1e55a84afeb4fdc624661dfda907e2ec040b81002d601",
+            "name": "calculate_unpaid_wages",
+            "tool_call_id": "call_4284bd9a75db4e1fbb7cfbf7",
+            "result": {
+              "status": "ok",
+              "source": "worker-rights-cn",
+              "arguments": {
+                "unpaid_wages": 5000.0
+              },
+              "data": {
+                "capability": "calculate_unpaid_wages",
+                "amount": 5000.0,
+                "currency": "CNY",
+                "inputs": {
+                  "unpaid_wages": 5000.0
+                },
+                "details": {
+                  "unpaid_wages": 5000.0,
+                  "calculation": "已确认拖欠工资本金；不推算应付期间、利息或额外赔偿"
+                },
+                "upstream_source_anchors": [
+                  "LCL-2012#art30",
+                  "LCL-2012#art85"
+                ],
+                "warnings": [
+                  "本结果仅为基础估算，不是最终法律意见。",
+                  "提出金额主张前，请核验当地平均工资、仲裁时效和证据。"
+                ],
+                "upstream_revision": "1aca0e73818badd03ed2772312c6307fd49ef056"
+              },
+              "content": [],
+              "limitations": [
+                "金额仅是已确认输入下的计算结果，法律责任由案件事实和 v4 法律证据判断。",
+                "上游来源锚点仅为软件溯源，不能作为本项目 provision_id 引用；不计算税费。"
+              ]
+            }
+          },
+          {
+            "issue_id": "fff353b0-e0a2-43cc-ba8e-66bde8efe0a8",
+            "task_id": "678bb268-e8b4-5a22-a7d1-a90d796b3d74",
+            "facts_version": "6b1edd8ebff5fa692c8d8e757dda220c4267452c30ba350dafdab23ec8253b8b",
+            "execution_key": "85a3c6568f3e5b64e11a30eafaa645c0cb8e19e0de0e6f4b935d445e7c7ebb49",
+            "name": "calculate_unsigned_contract_wages",
+            "tool_call_id": "call_a958f70b9fd641c9b634bbb6",
+            "result": {
+              "status": "ok",
+              "source": "worker-rights-cn",
+              "arguments": {
+                "unsigned_contract_monthly_wage": 9000.0,
+                "unsigned_contract_months_owed": 3.0
+              },
+              "data": {
+                "capability": "calculate_unsigned_contract_wages",
+                "amount": 27000.0,
+                "currency": "CNY",
+                "inputs": {
+                  "unsigned_contract_monthly_wage": 9000.0,
+                  "unsigned_contract_months_owed": 3.0
+                },
+                "details": {
+                  "unsigned_contract_double_wage": 27000.0,
+                  "average_monthly_wage": 9000.0
+                },
+                "upstream_source_anchors": [
+                  "LCL-2012#art82",
+                  "LCL-REG-2008#art6",
+                  "LCL-REG-2008#art7"
+                ],
+                "warnings": [
+                  "本结果仅为基础估算，不是最终法律意见。",
+                  "提出金额主张前，请核验当地平均工资、仲裁时效和证据。"
+                ],
+                "upstream_revision": "1aca0e73818badd03ed2772312c6307fd49ef056"
+              },
+              "content": [],
+              "limitations": [
+                "金额仅是已确认输入下的计算结果，法律责任由案件事实和 v4 法律证据判断。",
+                "上游来源锚点仅为软件溯源，不能作为本项目 provision_id 引用；不计算税费。"
+              ]
+            }
+          },
+          {
+            "issue_id": "2353bb55-c99e-4803-8a46-636824946fde",
+            "task_id": "3c7e4923-c40b-5639-8bb6-e5b78cc009bf",
+            "facts_version": "6b1edd8ebff5fa692c8d8e757dda220c4267452c30ba350dafdab23ec8253b8b",
+            "execution_key": "ab8f380a35af05a41b3494a6855709c75010ead818f95ebc87605cac74d545b6",
+            "name": "calculate_annual_leave",
+            "tool_call_id": "call_dcbcae36f243424e8222bca7",
+            "result": {
+              "status": "ok",
+              "source": "worker-rights-cn",
+              "arguments": {
+                "annual_leave_monthly_wage": 8700.0,
+                "unused_annual_leave_days": 3.0,
+                "annual_leave_extra_multiplier": 2.0
+              },
+              "data": {
+                "capability": "calculate_annual_leave",
+                "amount": 2400.0,
+                "currency": "CNY",
+                "inputs": {
+                  "annual_leave_monthly_wage": 8700.0,
+                  "unused_annual_leave_days": 3.0,
+                  "annual_leave_extra_multiplier": 2.0
+                },
+                "details": {
+                  "unused_annual_leave_extra": 2400.0,
+                  "average_monthly_wage": 8700.0
+                },
+                "upstream_source_anchors": [
+                  "PAID-LEAVE-REG-2007#art5",
+                  "PAID-LEAVE-MEASURES-2008#art10",
+                  "PAID-LEAVE-MEASURES-2008#art11"
+                ],
+                "warnings": [
+                  "本结果仅为基础估算，不是最终法律意见。",
+                  "提出金额主张前，请核验当地平均工资、仲裁时效和证据。",
+                  "金额是按确认补付倍数计算的差额，不含已支付的正常工资。"
+                ],
+                "upstream_revision": "1aca0e73818badd03ed2772312c6307fd49ef056"
+              },
+              "content": [],
+              "limitations": [
+                "金额仅是已确认输入下的计算结果，法律责任由案件事实和 v4 法律证据判断。",
+                "上游来源锚点仅为软件溯源，不能作为本项目 provision_id 引用；不计算税费。"
+              ]
+            }
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_unpaid_wages",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_unsigned_contract_wages",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_annual_leave",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-08T15:41:46.316198+00:00",
+  "chat_model": "qwen3.8-flash",
+  "embedding_model": "text-embedding-v3",
+  "rerank_model": "qwen3-rerank",
+  "business_database": "labor_business_test",
+  "note": "真实模型、Embedding、Rerank、业务/法律MySQL、Milvus与MCP端到端；合成样例覆盖一般规则、补偿、三项独立工资计算及考勤加班；不构成法律意见质量验收。"
+}

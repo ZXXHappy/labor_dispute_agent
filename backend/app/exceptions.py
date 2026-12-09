@@ -17,6 +17,10 @@ from starlette.exceptions import HTTPException
 logger = logging.getLogger(__name__)
 
 
+class AttachmentError(HTTPException):
+    """仅使用服务端固定的文件校验提示，不携带上游响应或文件正文。"""
+
+
 class _RedactEmbeddingProviderLog(logging.Filter):
     def filter(self, record: logging.LogRecord) -> bool:
         # LlamaIndex logs the whole DashScope error response, which may echo input.
@@ -40,6 +44,10 @@ class TurnNotFoundError(Exception):
 
 class RequestConflictError(Exception):
     """A request ID was already reserved for different input."""
+
+
+class ClarificationConflictError(Exception):
+    """提交的回答不再对应当前暂停点。"""
 
 
 class EmbeddingServiceError(Exception):
@@ -95,6 +103,10 @@ async def _request_conflict(request: Request, exc: RequestConflictError) -> JSON
     return _response(409, "request_id 已用于不同的请求")
 
 
+async def _clarification_conflict(request: Request, exc: ClarificationConflictError) -> JSONResponse:
+    return _response(409, "待回答问题已更新，请刷新案件后重新提交。")
+
+
 async def _invalid_request(request: Request, exc: RequestValidationError) -> JSONResponse:
     _log_failure(request, exc, "invalid_request", logging.WARNING)
     return _response(422, "请求参数无效")
@@ -102,6 +114,8 @@ async def _invalid_request(request: Request, exc: RequestValidationError) -> JSO
 
 async def _http_error(request: Request, exc: HTTPException) -> JSONResponse:
     _log_failure(request, exc, "http_error", logging.WARNING if exc.status_code < 500 else logging.ERROR)
+    if isinstance(exc, AttachmentError):
+        return _response(exc.status_code, str(exc.detail), exc.headers)
     if exc.status_code == 404:
         return _response(404, "资源不存在", exc.headers)
     if exc.status_code == 422:
@@ -143,6 +157,7 @@ def install_exception_handlers(app: FastAPI) -> None:
     app.add_exception_handler(CaseNotFoundError, _case_not_found)
     app.add_exception_handler(TurnNotFoundError, _turn_not_found)
     app.add_exception_handler(RequestConflictError, _request_conflict)
+    app.add_exception_handler(ClarificationConflictError, _clarification_conflict)
     app.add_exception_handler(RequestValidationError, _invalid_request)
     app.add_exception_handler(HTTPException, _http_error)
     app.middleware("http")(_catch_unexpected)

@@ -248,15 +248,15 @@ async def test_stream_contexts_are_isolated_between_cases(streaming):
 
 
 async def test_streamed_result_retains_citations_and_remote_calculation_card(streaming, monkeypatch):
-    from backend.app.service.mcp_client import ShebaoMCPClient
+    from backend.app.service.mcp_client import WorkerRightsMCPClient
     from tests.test_severance import INPUTS, RemoteStub, SeveranceModel
     from tests.test_workflow import ScriptedModel
 
     _, service, client, _, _ = streaming
     remote = RemoteStub()
-    async def calculate(self, arguments):
-        return await remote.acalculate(arguments)
-    monkeypatch.setattr(ShebaoMCPClient, "acalculate", calculate)
+    async def calculate(self, name, arguments):
+        return await remote.acalculate(name, arguments)
+    monkeypatch.setattr(WorkerRightsMCPClient, "acalculate", calculate)
 
     class StreamSeverance(SeveranceModel):
         bind = ScriptedModel.bind
@@ -267,6 +267,6 @@ async def test_streamed_result_retains_citations_and_remote_calculation_card(str
     result = next(event["data"] for event in frames(response.text) if event["event"] == "result")
     assert result["result"]["articles"][0]["id"] == "劳动合同法.txt::第四十条"
     tool = result["result"]["tool_results"][0]
-    assert tool["result"]["status"] == "ok" and tool["result"]["data"]["grossSeverance"] == 27000
+    assert tool["result"]["status"] == "ok" and tool["result"]["data"]["amount"] == 27000
     assert len(remote.calls) == len(model.final_messages) == 1
     assert sum(message["role"] == "assistant" for message in result["messages"]) == 1

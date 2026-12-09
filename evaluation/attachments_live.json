@@ -1,0 +1,28 @@
+{
+  "status": "succeeded",
+  "seconds": 32.15,
+  "chat_model": "qwen3.8-flash",
+  "attachment_formats": [
+    "CSV",
+    "TXT"
+  ],
+  "tools": [
+    {
+      "name": "calculate_unsigned_contract_wages",
+      "status": "ok",
+      "amount": 27000.0
+    }
+  ],
+  "citations": 3,
+  "required_questions": null,
+  "material_fact_count": 3,
+  "actual_services": [
+    "HTTP ASGI",
+    "MySQL",
+    "SQLite Checkpoint",
+    "Milvus",
+    "Embedding",
+    "Rerank",
+    "Worker Rights CN stdio MCP"
+  ]
+}

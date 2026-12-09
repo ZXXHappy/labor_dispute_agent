@@ -143,7 +143,7 @@ async def test_generation_failure_keeps_committed_facts_analysis_and_checkpoint(
         assert failure.status_code == 502
         turn_id = failure.headers["X-Turn-ID"]
         status = (await client.get(f"/api/turns/{turn_id}")).json()
-        assert status["status"] == "failed" and status["last_stage"] == "analyze"
+        assert status["status"] == "failed" and status["last_stage"] == "synthesize"
         assert status["checkpoint_id"] is None and status["response"] is None
         after = (await client.get(f"/api/cases/{case_id}")).json()
         assert after["facts"] == old["facts"] and after["result"] == old["result"]
@@ -328,7 +328,7 @@ async def test_incremental_tables_preserve_legacy_checkpoints_and_adopt_complete
             for table in tables:
                 assert connection.execute(f'SELECT * FROM "{table}" ORDER BY rowid').fetchall() == before[table]
             current = dict(connection.execute("SELECT name,sql FROM sqlite_master WHERE type='table'"))
-            assert set(current) == {*tables, "case_turns", "case_commits", "turn_events"}
+            assert set(current) == {*tables, "case_turns", "case_commits", "turn_events", "case_attachments"}
             assert all(current[name] == sql for name, sql in schemas)
         service = CaseService(CaseRepository(database), analyzer, blocking_io)
         visible = await service.get_case("legacy")

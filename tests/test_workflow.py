@@ -1,5 +1,6 @@
 """Offline contracts for structured extraction/analysis and legacy checkpoints."""
 
+
 import json
 import sqlite3
 from typing import TypedDict
@@ -14,6 +15,7 @@ from backend.app.database import Database
 from backend.app.exceptions import ModelOutputError
 from backend.app.model.workflow import LegalAnalysisDraft, TurnUnderstanding
 from backend.app.service.cases import CaseRepository, CaseService
+from tests.planning_support import issue_draft
 
 
 ARTICLE_ID = "劳动合同法.txt::第四十条"
@@ -56,7 +58,8 @@ class ScriptedModel:
                 owner.calls.append((schema.__name__, prompt))
                 if owner.fail_schema == schema.__name__:
                     return schema.model_validate({})
-                payload = json.loads(prompt.split("\n", 1)[1])
+                content = prompt[-1].content if isinstance(prompt, list) else prompt
+                payload = json.loads(content.split("\n", 1)[1])
                 if schema.__name__ == "TurnUnderstanding":
                     message = payload["本轮消息"]
                     updates = {}
@@ -90,7 +93,7 @@ class ScriptedModel:
                     return schema.model_validate({
                         "fact_updates": updates,
                         "question": question,
-                        "search_query": goal,
+                        "search_query": goal, "issues": [issue_draft(goal)],
                     })
                 goal = payload["当前咨询目标"]
                 facts = payload["facts"]
@@ -152,8 +155,8 @@ async def test_facts_goals_dynamic_questions_and_citations(case_system):
     _, service, analyzer, model, knowledge = case_system
     first = (await service.turn("我被辞退了，能拿多少钱？"))
     case_id = first["case_id"]
-    assert len(model.calls) == 2
-    assert [name for name, _ in model.calls] == ["TurnUnderstanding", "LegalAnalysisDraft"]
+    assert len(model.calls) == 3
+    assert [name for name, _ in model.calls] == ["TurnUnderstanding", "IssueAnalysisDraft", "LegalAnalysisDraft"]
     assert first["articles"][0]["id"] == ARTICLE_ID
     assert len(first["articles"]) == 1
     assert first["suggestions"] == ["在该单位工作多久？", "解除前十二个月平均工资是多少？"]
@@ -161,11 +164,11 @@ async def test_facts_goals_dynamic_questions_and_citations(case_system):
     assert isinstance((await analyzer.get_conversation(case_id))["messages"][1], AIMessage)
 
     second = (await service.turn("公司说我不胜任，我在这家公司工作了三年", case_id))
-    assert len(model.calls) == 4
+    assert len(model.calls) == 6
     assert second["facts"]["工作年限"] == "三年"
     assert "工龄" not in second["facts"]
     assert second["facts"]["解除情况"] == "被辞退"
-    assert "三年" in knowledge.queries[-1]
+    assert knowledge.queries[-1] == second["issue_plans"][0]["retrieval_queries"][0]
     assert second["suggestions"] == []  # A previously skipped question is not repeated mechanically.
     assert "平均工资" in second["result"]["missing_information"][0]
     assert "平均工资" in second["analysis"]
@@ -177,7 +180,7 @@ async def test_facts_goals_dynamic_questions_and_citations(case_system):
     corrected = (await service.turn("工龄说错了，其实是两年半", case_id))
     assert corrected["facts"]["工作年限"] == "两年半"
     assert "三年" not in corrected["analysis"]
-    assert "两年半" in knowledge.queries[-1]
+    assert knowledge.queries[-1] == corrected["issue_plans"][0]["retrieval_queries"][0]
     assert corrected["suggestions"] == []
 
     changed = (await service.turn("我想问解除程序是否合法？", case_id))
@@ -187,7 +190,7 @@ async def test_facts_goals_dynamic_questions_and_citations(case_system):
     answered = (await service.turn("我已经收到书面通知", case_id))
     assert answered["suggestions"] == []
     assert answered["facts"]["通知情况"] == "收到书面通知"
-    assert len(model.calls) == 12
+    assert len(model.calls) == 18
     assert len((await service.get_case(case_id)).messages) == 12
     assert all(message.result is not None for message in (await service.get_case(case_id)).messages[1::2])
 
@@ -199,9 +202,9 @@ async def test_cases_isolated_restarted_and_one_shot(case_system, analyzer_facto
     assert first["case_id"] != second["case_id"]
     assert (await service.get_case(second["case_id"])).facts == {}
     one_shot = (await analyzer.run("我被辞退了，能拿多少钱？"))
-    assert len(model.calls) == 6
+    assert len(model.calls) == 9
     assert one_shot["articles"][0]["id"] == ARTICLE_ID
-    assert len((await service.list_cases())) == 2
+    assert len((await service.list_cases())) == 3
 
     await analyzer.checkpointer.conn.close()
     restored_analyzer = await analyzer_factory(settings, FakeKnowledge())
@@ -312,14 +315,18 @@ async def test_no_retrieval_limits_citations_and_deduplicates_suggestions(tmp_pa
 
     analyzer = await analyzer_factory(Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3"), EmptyKnowledge())
 
-    async def structured(schema, _prompt):
+    async def structured(schema, _prompt, *, validate=None):
         if schema is TurnUnderstanding:
-            return TurnUnderstanding(fact_updates={}, question="能否索赔？", search_query="经济补偿")
-        return LegalAnalysisDraft(
-            issues=["经济补偿"], analysis="目前缺少事实依据。",
-            citation_ids=[ARTICLE_ID], missing_information=["工作年限", "工作年限"],
-            suggestions=["工作年限是多少？", "工作年限是多少?", "工资是多少？", "通知方式是什么？"],
-        )
+            result = TurnUnderstanding(issues=[issue_draft()], fact_updates={}, question="能否索赔？", search_query="经济补偿")
+        else:
+            result = schema(
+                issues=["经济补偿"], analysis="目前缺少事实依据。",
+                citation_ids=[ARTICLE_ID], missing_information=["工作年限", "工作年限"],
+                suggestions=["工作年限是多少？", "工作年限是多少?", "工资是多少？", "通知方式是什么？"],
+            )
+        if validate:
+            validate(result)
+        return result
 
     analyzer._structured = structured
     analyzer.model = ScriptedModel()

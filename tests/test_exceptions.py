@@ -4,20 +4,20 @@ import logging
 
 from dashscope.errors import APITimeoutError as DashScopeTimeoutError
 from dashscope.errors import DashScopeError
-import httpx2
+import httpx
 from openai import APIConnectionError, APITimeoutError
 import pytest
 
 from backend.app.database import Database
 from backend.app.config import Settings
-from backend.app.dependencies import get_analyzer, get_case_service
+from backend.app.dependencies import get_case_service
 from backend.app.exceptions import EmbeddingServiceError, ModelOutputError
 from backend.app.main import app
 from backend.app.service.cases import CaseRepository, CaseService
 
 
 SECRET = "sk-private-key-敏感案情"
-REQUEST = httpx2.Request("POST", "https://model.example.test/chat")
+REQUEST = httpx.Request("POST", "https://model.example.test/chat")
 
 
 @pytest.fixture
@@ -27,11 +27,11 @@ async def client(http_client_factory):
     app.dependency_overrides.clear()
 
 
-class FailingAnalyzer:
+class FailingCaseService:
     def __init__(self, failure: Exception):
         self.failure = failure
 
-    async def run(self, _case: str) -> dict:
+    async def turn(self, _case: str, *args) -> dict:
         raise self.failure
 
 
@@ -73,7 +73,7 @@ async def test_workflow_key_error_is_internal_and_redacted(client, tmp_path, cap
     ModelOutputError(SECRET),
 ])
 async def test_upstream_model_failure_is_502_and_redacted(client, caplog, failure):
-    app.dependency_overrides[get_analyzer] = lambda: FailingAnalyzer(failure)
+    app.dependency_overrides[get_case_service] = lambda: FailingCaseService(failure)
     with caplog.at_level(logging.ERROR, logger="backend.app.exceptions"):
         response = (await client.post("/api/analyze", json={"case": "我被公司辞退，想知道能否获得经济补偿"}))
     assert response.status_code == 502
@@ -88,7 +88,7 @@ async def test_upstream_model_failure_is_502_and_redacted(client, caplog, failur
     DashScopeTimeoutError(message=SECRET),
 ])
 async def test_upstream_timeout_is_504(client, caplog, failure):
-    app.dependency_overrides[get_analyzer] = lambda: FailingAnalyzer(failure)
+    app.dependency_overrides[get_case_service] = lambda: FailingCaseService(failure)
     with caplog.at_level(logging.ERROR, logger="backend.app.exceptions"):
         response = (await client.post("/api/analyze", json={"case": "我被公司辞退，想知道能否获得经济补偿"}))
     assert response.status_code == 504
@@ -108,7 +108,7 @@ async def test_llm_error_propagates_through_langgraph_to_http_handler(client, tm
             raise APIConnectionError(message=SECRET, request=REQUEST)
 
     analyzer.model = FailingModel()
-    app.dependency_overrides[get_analyzer] = lambda: analyzer
+    app.dependency_overrides[get_case_service] = lambda: analyzer.case_service
     response = (await client.post("/api/analyze", json={"case": "我被公司辞退，想知道能否获得经济补偿"}))
     assert response.status_code == 502
     assert SECRET not in response.text
@@ -130,7 +130,7 @@ async def test_database_error_is_500(client, tmp_path, caplog, blocking_io):
 
 
 async def test_invalid_request_is_422_without_echoing_input(client, caplog):
-    app.dependency_overrides[get_analyzer] = lambda: FailingAnalyzer(AssertionError("must not run"))
+    app.dependency_overrides[get_case_service] = lambda: FailingCaseService(AssertionError("must not run"))
     with caplog.at_level(logging.WARNING, logger="backend.app.exceptions"):
         response = (await client.post("/api/analyze", json={"case": {"private": SECRET}}))
     assert response.status_code == 422

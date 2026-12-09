@@ -56,7 +56,15 @@ class AnalysisJSONPreview:
 
 
 NODE_LABELS = {
+    "prepare_execution": "更新任务计划",
+    "retrieve_query": "检索争议点证据",
+    "merge_retrieval": "合并法律证据",
+    "analyze_issue": "分析争议点与法律前提",
+    "execute_tool": "执行任务工具",
+    "synthesize": "综合案件法律意见",
+    "blocked": "任务受阻，保留已完成结果",
     "understand": "整理案情",
+    "await_input": "等待补充必要事实",
     "retrieve": "检索与重排",
     "choose_tools": "选择工具",
     "tools": "执行工具",

@@ -297,6 +297,22 @@ class V4KnowledgeBase:
     async def asearch(self, query, limit=5, *, province=None, city=None, context_chars=12000):
         return (await self.asearch_with_trace(query, limit, province=province, city=city, context_chars=context_chars))[0]
 
+    async def acandidate_provisions(self, query, limit=5, *, province=None, city=None):
+        """复用同一子块检索；批量规划先合并父 ID，再统一恢复完整条文。"""
+        trace = {}
+        children = await self._achildren(query, min(200, max(self.settings.fusion_candidates, limit * 4)), province, city, trace)
+        ids = list(dict.fromkeys(child.metadata["provision_id"] for child in children))
+        return ids[:limit], trace
+
+    async def arecover_provisions(self, ids, *, province=None, city=None):
+        from .legal_storage import recover_parents
+        region_filter(province, city)
+        parents = await recover_parents(self.parent_engine, ids, self.generation)
+        # 缓存和批量恢复同样不能扩大子块检索使用的地域。
+        return [self._parent_item(doc) for doc in parents if doc.metadata["region_level"] == "national"
+                or province and doc.metadata.get("province") == province and (
+                    doc.metadata["region_level"] == "provincial" or city and doc.metadata.get("city") == city)]
+
     @staticmethod
     def _budget(parents, maximum):
         result, used = [], 0

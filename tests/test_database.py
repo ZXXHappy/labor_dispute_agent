@@ -88,7 +88,7 @@ async def test_new_database_creates_only_current_tables(tmp_path, analyzer_facto
     assert (await analyzer.get_conversation("empty")) == {}
     with sqlite3.connect(path) as connection:
         tables = {row[0] for row in connection.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-    assert tables == {"cases", "case_turns", "case_commits", "turn_events", "checkpoints", "writes"}
+    assert tables == {"cases", "case_turns", "case_commits", "turn_events", "case_attachments", "checkpoints", "writes"}
     await analyzer.checkpointer.conn.close()
     (await database.engine.dispose())
 

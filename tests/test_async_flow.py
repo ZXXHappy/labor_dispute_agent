@@ -28,11 +28,11 @@ async def test_waiting_analysis_keeps_health_list_and_detail_responsive(
     settings = Settings(api_key="test", checkpoint_db_path=tmp_path / "cases.sqlite3")
 
     class SlowTool(RemoteStub):
-        async def acalculate(self, arguments):
+        async def acalculate(self, name, arguments):
             if wait_at == "tool":
                 entered.set()
                 await release.wait()
-            return await super().acalculate(arguments)
+            return await super().acalculate(name, arguments)
 
     class SlowModel(SeveranceModel):
         def with_structured_output(self, schema, *, method):
@@ -68,7 +68,7 @@ async def test_waiting_analysis_keeps_health_list_and_detail_responsive(
         release.set()
         response = await task
         assert response.status_code == 200, response.text
-        assert response.json().get("result", response.json())["tool_results"][0]["result"]["data"]["grossSeverance"] == 27000
+        assert response.json().get("result", response.json())["tool_results"][0]["result"]["data"]["amount"] == 27000
     finally:
         release.set()
         task.cancel()

@@ -13,8 +13,8 @@ from backend.app.dependencies import get_analyzer, get_case_service
 from backend.app.main import app
 from backend.app.service.cases import CaseRepository, CaseService
 from backend.app.service.knowledge import BailianEmbeddings
-from backend.app.service.mcp_client import MCPServiceError, ShebaoMCPClient
-from backend.app.model.severance import SeveranceArguments
+from backend.app.service.mcp_client import MCPServiceError, WorkerRightsMCPClient
+from backend.app.model.calculation import CalculationInputs
 from backend.app.service.rerank import Reranker
 from tests.test_stream import frames
 from tests.test_workflow import FakeKnowledge
@@ -60,7 +60,7 @@ async def test_real_llm_timeout_keeps_commit_and_allows_next_turn(timeout_case, 
     response = await client.post("/api/case-turns/stream" if stream else "/api/case-turns", json=body)
     turn_id = response.headers["X-Turn-ID"]
     failed = await service.get_turn(turn_id)
-    assert failed["status"] == "failed" and failed["last_stage"] == "analyze"
+    assert failed["status"] == "failed" and failed["last_stage"] == "analyze_issue"
     assert failed["response"] is None and failed["checkpoint_id"] is None
     if stream:
         events = frames(response.text)
@@ -115,15 +115,18 @@ async def test_existing_sync_rerank_timeout_uses_http_transport(provider, blocki
     assert await blocking_io.run(ranker.rank, "查询", ["甲", "乙"]) == (None, "timeout")
 
 
-async def test_existing_mcp_timeout_uses_real_official_sdk_and_http(provider):
-    state, url = provider
-    client = ShebaoMCPClient(Settings(shebao_mcp_url=url + "/mcp", shebao_mcp_timeout=.12))
-    args = SeveranceArguments(monthlySalary=9000, workMonths=36, type="N", avgWage=10000, taxFreeLimit=360000)
+async def test_existing_mcp_timeout_uses_real_official_sdk_and_stdio():
+    import sys
+    from mcp import StdioServerParameters
+    from mcp.client.stdio import PROCESS_TERMINATION_TIMEOUT
+    client = WorkerRightsMCPClient(Settings(worker_rights_mcp_timeout=.12))
+    client.parameters = StdioServerParameters(command=sys.executable, args=["-c", "import time; time.sleep(5)"])
     started = time.perf_counter()
     with pytest.raises(MCPServiceError) as error:
-        await client.acalculate(args)
-    assert error.value.code == "timeout" and time.perf_counter() - started < .8
-    assert len(state.calls) == 1 and state.calls[0][0] == "mcp"
+        await client.acalculate("calculate_unpaid_wages", CalculationInputs(unpaid_wages=1))
+    # 官方 stdio 传输在超时后先给子进程关闭 stdin 的退出宽限，再终止进程。
+    # 必须早于 sleep(5) 返回，不能把这段必要清理时间当作调用未取消。
+    assert error.value.code == "timeout" and time.perf_counter() - started < .12 + PROCESS_TERMINATION_TIMEOUT + 1
 
 
 @pytest.mark.parametrize("key,value", [("chat_timeout", 0), ("embedding_timeout", -1),

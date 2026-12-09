@@ -2,7 +2,9 @@ from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field
 
+from ..model.calculation import CalculationData
 from ..model.severance import SeveranceArguments, SeveranceData
+from ..model.workflow import Clarification, IssuePlan
 
 
 class ArticleResponse(BaseModel):
@@ -78,7 +80,14 @@ class CompensationNeedsInput(BaseModel):
     basis: list[str]
 
 
-class LookupToolResponse(BaseModel):
+class ToolTaskMetadata(BaseModel):
+    issue_id: str | None = None
+    task_id: str | None = None
+    facts_version: str | None = None
+    execution_key: str | None = None
+
+
+class LookupToolResponse(ToolTaskMetadata):
     name: Literal["lookup_law_article"]
     tool_call_id: str
     result: Annotated[LookupSuccess | LookupNotFound | LookupAmbiguous, Field(discriminator="status")]
@@ -120,10 +129,25 @@ class SeveranceServiceError(BaseModel):
     message: str
 
 
-class SeveranceToolResponse(BaseModel):
+class CalculationSuccess(BaseModel):
+    status: Literal["ok"]
+    source: Literal["worker-rights-cn"]
+    arguments: dict
+    data: CalculationData
+    content: list[str]
+    limitations: list[str]
+
+
+class WorkerCalculationToolResponse(ToolTaskMetadata):
+    name: Literal["calculate_unpaid_wages", "calculate_unsigned_contract_wages", "calculate_annual_leave", "calculate_overtime_pay"]
+    tool_call_id: str
+    result: Annotated[CalculationSuccess | SeveranceNeedsInput | SeveranceUnsupported | SeveranceServiceError, Field(discriminator="status")]
+
+
+class SeveranceToolResponse(ToolTaskMetadata):
     name: Literal["calculate_severance_pay"]
     tool_call_id: str
-    result: Annotated[SeveranceSuccess | SeveranceNeedsInput | SeveranceUnsupported | SeveranceServiceError, Field(discriminator="status")]
+    result: Annotated[Annotated[SeveranceSuccess | CalculationSuccess, Field(discriminator="source")] | SeveranceNeedsInput | SeveranceUnsupported | SeveranceServiceError, Field(discriminator="status")]
 
 
 class AnalysisResponse(BaseModel):
@@ -133,16 +157,31 @@ class AnalysisResponse(BaseModel):
     analysis: str
     missing_information: list[str]
     suggestions: list[str] = []
-    tool_results: list[Annotated[LookupToolResponse | SeveranceToolResponse | CompensationToolResponse, Field(discriminator="name")]] = Field(default_factory=list)
+    tool_results: list[Annotated[LookupToolResponse | SeveranceToolResponse | WorkerCalculationToolResponse | CompensationToolResponse, Field(discriminator="name")]] = Field(default_factory=list)
+
+
+class LegacyAnalysisResponse(AnalysisResponse):
+    """旧成功字段保留，额外返回可继续同案的轮次标识。"""
+
+    case_id: str
+    turn_id: str
+    request_id: str
+    status: Literal["succeeded"] = "succeeded"
 
 
 class MessageRequest(BaseModel):
     message: str = Field(min_length=1, max_length=12000)
 
 
+class RecoveryRequest(BaseModel):
+    request_id: str | None = Field(default=None, min_length=1, max_length=200, pattern=r"\S")
+
+
 class CaseTurnRequest(MessageRequest):
     case_id: str | None = None
     request_id: str | None = Field(default=None, min_length=1, max_length=200, pattern=r"\S")
+    clarification_id: str | None = Field(default=None, min_length=1, max_length=200)
+    attachment_ids: list[str] | None = Field(default=None, max_length=10, description="所选材料完整快照；省略则沿用，空列表移除全部")
 
 
 class CaseSummaryResponse(BaseModel):
@@ -158,6 +197,7 @@ class CaseMessageResponse(BaseModel):
     content: str
     created_at: str
     result: AnalysisResponse | None = None
+    attachment_ids: list[str] = Field(default_factory=list)
 
 
 class CaseDetailResponse(BaseModel):
@@ -166,6 +206,16 @@ class CaseDetailResponse(BaseModel):
     facts: dict[str, str]
     question: str
     result: AnalysisResponse | None
+    pending_clarification: Clarification | None = None
+    issue_plans: list[IssuePlan] = Field(default_factory=list)
+    fact_history: list[dict] = Field(default_factory=list)
+    tasks: dict = Field(default_factory=dict)
+    issue_evidence: dict = Field(default_factory=dict)
+    execution_outcome: str | None = None
+    execution_turn_id: str | None = None
+    attachments: list[dict] = Field(default_factory=list)
+    attachment_ids: list[str] = Field(default_factory=list)
+    fact_sources: dict = Field(default_factory=dict)
 
 
 class CaseTurnResponse(BaseModel):
@@ -180,17 +230,45 @@ class CaseTurnResponse(BaseModel):
     turn_id: str | None = None
     request_id: str | None = None
     status: Literal["succeeded"] = "succeeded"
+    issue_plans: list[IssuePlan] = Field(default_factory=list)
+
+
+class CaseClarificationResponse(BaseModel):
+    case_id: str
+    turn_id: str
+    request_id: str
+    status: Literal["waiting_input"] = "waiting_input"
+    messages: list[CaseMessageResponse]
+    facts: dict[str, str]
+    question: str
+    pending_clarification: Clarification
+    issue_plans: list[IssuePlan]
+    result: None = None
+
+
+class CaseBlockedResponse(BaseModel):
+    case_id: str
+    turn_id: str
+    request_id: str
+    status: Literal["blocked"] = "blocked"
+    facts: dict[str, str]
+    question: str
+    messages: list[CaseMessageResponse]
+    issue_plans: list[IssuePlan]
+    tasks: dict
+    reasons: list[str]
+    result: None = None
 
 
 class TurnStatusResponse(BaseModel):
     turn_id: str
     request_id: str
     case_id: str
-    status: Literal["pending", "running", "succeeded", "failed"]
+    status: Literal["pending", "running", "succeeded", "waiting_input", "blocked", "failed"]
     last_stage: str
     checkpoint_id: str | None
     facts_version: str | None
     error_code: str | None
     created_at: str
     updated_at: str
-    response: CaseTurnResponse | None = None
+    response: CaseTurnResponse | CaseClarificationResponse | CaseBlockedResponse | None = None

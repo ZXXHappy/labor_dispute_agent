@@ -1,0 +1,356 @@
+{
+  "cases": {
+    "0": {
+      "live_case": 0,
+      "status": "succeeded",
+      "seconds": 18.02,
+      "issues": [
+        "unpaid_wages",
+        "written_contract"
+      ],
+      "tool_statuses": [],
+      "citations": 7,
+      "required_questions": null,
+      "input": "仅咨询一般法律规则，不判断我的个案事实：公司拖欠工资与一直未签书面劳动合同，劳动者分别有哪些权利？请分开分析两个争议，不计算金额。",
+      "result": {
+        "facts": [],
+        "issues": [
+          "用人单位拖欠劳动报酬的法定义务及救济途径",
+          "未签订书面劳动合同的双倍工资差额权利及无固定期限合同认定"
+        ],
+        "articles": [
+          {
+            "id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "三十",
+            "article_label": "第三十条",
+            "text": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。\n用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "0e0ca0a5401760c6219026daed5c293c20a5f2c1c4528ba3aa0ab9282fa1a5ba",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十五",
+            "article_label": "第八十五条",
+            "text": "用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：\n（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；\n（二）低于当地最低工资标准支付劳动者工资的；\n（三）安排加班不支付加班费的；\n（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "be13ca0fde25f81ac722f8398b2fe00b02edc4c90b2c705438c6f1f6421257ec",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "62ef08d8cf19ca62315815154b173f43832749aaae60ab951562efee84aac6d9",
+            "law_name": "劳动保障监察条例",
+            "article_number": "二十六",
+            "article_label": "第二十六条",
+            "text": "用人单位有下列行为之一的，由劳动保障行政部门分别责令限期支付劳动者的工资报酬、劳动者工资低于当地最低工资标准的差额或者解除劳动合同的经济补偿；逾期不支付的，责令用人单位按照应付金额50%以上1倍以下的标准计算，向劳动者加付赔偿金：\n(一)克扣或者无故拖欠劳动者工资报酬的；\n(二)支付劳动者的工资低于当地最低工资标准的；\n(三)解除劳动合同未依法给予劳动者经济补偿的。",
+            "source_file": "flk-ff8080816f3cbb3c016f41114fec14e9.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f41114fec14e9",
+            "provision_id": "62ef08d8cf19ca62315815154b173f43832749aaae60ab951562efee84aac6d9",
+            "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41114fec14e9",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "b358bcb7b6de2640192b08a309d46c50d11106c7eccdf6f22b8d3bbe25f430a0",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "十",
+            "article_label": "第十条",
+            "text": "建立劳动关系，应当订立书面劳动合同。\n已建立劳动关系，未同时订立书面劳动合同的，应当自用工之日起一个月内订立书面劳动合同。\n用人单位与劳动者在用工前订立劳动合同的，劳动关系自用工之日起建立。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "b358bcb7b6de2640192b08a309d46c50d11106c7eccdf6f22b8d3bbe25f430a0",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "八十二",
+            "article_label": "第八十二条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当向劳动者每月支付二倍的工资。\n用人单位违反本法规定不与劳动者订立无固定期限劳动合同的，自应当订立无固定期限劳动合同之日起向劳动者每月支付二倍的工资。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "522ddc73b4516f2ad4ab67161690803809cd52da26a993e831f6996253072efa",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "六",
+            "article_label": "第六条",
+            "text": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当依照劳动合同法第八十二条的规定向劳动者每月支付两倍的工资，并与劳动者补订书面劳动合同；劳动者不与用人单位订立书面劳动合同的，用人单位应当书面通知劳动者终止劳动关系，并依照劳动合同法第四十七条的规定支付经济补偿。\n前款规定的用人单位向劳动者每月支付两倍工资的起算时间为用工之日起满一个月的次日，截止时间为补订书面劳动合同的前一日。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "fe57d033310474dae94ee567b39057b796f55cc75d32a8d56eba5be479278955",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "05ceace4d1d7666c33e554cd8ee6e5adf63a67b8dff9740bd8a8ad560002e003",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "七",
+            "article_label": "第七条",
+            "text": "用人单位自用工之日起满一年未与劳动者订立书面劳动合同的，自用工之日起满一个月的次日至满一年的前一日应当依照劳动合同法第八十二条的规定向劳动者每月支付两倍的工资，并视为自用工之日起满一年的当日已经与劳动者订立无固定期限劳动合同，应当立即与劳动者补订书面劳动合同。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "05ceace4d1d7666c33e554cd8ee6e5adf63a67b8dff9740bd8a8ad560002e003",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "针对咨询目标，依据《劳动合同法》第三十条，用人单位应当及时足额支付劳动报酬；若拖欠或未足额支付，劳动者可向人民法院申请支付令。依据《劳动合同法》第八十五条及《劳动保障监察条例》第二十六条，劳动行政部门可责令限期支付，逾期不支付的，责令按应付金额50%以上100%以下标准加付赔偿金。关于未签书面劳动合同，依据《劳动合同法》第十条、第八十二条及《实施条例》第六条、第七条，建立劳动关系应订立书面合同；用工超过一个月不满一年未订立的，应向劳动者每月支付二倍工资；满一年未订立的，视为已订立无固定期限劳动合同，且双倍工资支付期间为用工之日起满一个月的次日至满一年的前一日。本分析仅阐述一般法律规则，具体责任认定需结合个案事实（如实际用工时间、欠薪金额等）。因缺乏具体案件事实及本轮远程试算结果，不涉及具体金额计算或特定主体法律责任的最终判定。",
+        "missing_information": [
+          "实际用工起始日期",
+          "是否曾补签书面劳动合同及补签日期",
+          "争议发生时的劳动关系存续状态",
+          "具体的欠薪时间段及金额（用于后续可能的个案评估）"
+        ],
+        "suggestions": [
+          "建议收集并保留工资发放记录、银行流水、考勤记录或工作沟通记录，以证明实际用工起止时间及欠薪事实。",
+          "注意双倍工资差额的仲裁时效通常为一年，从知道或应当知道权利被侵害之日起计算，建议及时主张权利。"
+        ],
+        "tool_results": []
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 0
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 0
+        }
+      ]
+    },
+    "1": {
+      "live_case": 1,
+      "status": "succeeded",
+      "seconds": 22.72,
+      "issues": [
+        "termination"
+      ],
+      "tool_statuses": [
+        "ok"
+      ],
+      "citations": 2,
+      "required_questions": null,
+      "input": "仅做明确选择的N方案条件试算，不要求认定现实法律责任。已确认计入工龄36个月整、余天0，解除前平均应得月工资9000元，当地最低月工资2500元，上年度职工月平均工资10000元，单独提供税务免税额度360000元。这些是固定测试标准，不对应真实地区年度。假设双方协商解除且公司同意给付N，请调用现有工具试算。",
+      "result": {
+        "facts": [
+          "工作年限：36个月0天",
+          "解除前十二个月平均工资：9000.0",
+          "当地最低月工资：2500.0",
+          "上年度职工月平均工资：10000元",
+          "税务免税额度：360000.0",
+          "补偿类型：N",
+          "标准适用说明：固定测试标准，不对应真实地区年度",
+          "当地上年度职工月平均工资：10000.0",
+          "工资标准适用说明：固定测试标准，不对应真实地区年度"
+        ],
+        "issues": [
+          "协商解除下N方案经济补偿试算"
+        ],
+        "articles": [
+          {
+            "id": "31249a85ce4f4885b39f78bb623ad67827a52d51da6f8c967ac166f2a2091768",
+            "law_name": "中华人民共和国劳动合同法",
+            "article_number": "四十七",
+            "article_label": "第四十七条",
+            "text": "经济补偿按劳动者在本单位工作的年限，每满一年支付一个月工资的标准向劳动者支付。六个月以上不满一年的，按一年计算；不满六个月的，向劳动者支付半个月工资的经济补偿。\n劳动者月工资高于用人单位所在直辖市、设区的市级人民政府公布的本地区上年度职工月平均工资三倍的，向其支付经济补偿的标准按职工月平均工资三倍的数额支付，向其支付经济补偿的年限最高不超过十二年。\n本条所称月工资是指劳动者在劳动合同解除或者终止前十二个月的平均工资。",
+            "source_file": "flk-2c909fdd678bf17901678bf74d7106b3.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-2c909fdd678bf17901678bf74d7106b3",
+            "provision_id": "31249a85ce4f4885b39f78bb623ad67827a52d51da6f8c967ac166f2a2091768",
+            "source_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          },
+          {
+            "id": "cab2852e19d8c395bc21b8595209a940cf44902c8c0399134996096860d4ac21",
+            "law_name": "中华人民共和国劳动合同法实施条例",
+            "article_number": "二十七",
+            "article_label": "第二十七条",
+            "text": "劳动合同法第四十七条规定的经济补偿的月工资按照劳动者应得工资计算，包括计时工资或者计件工资以及奖金、津贴和补贴等货币性收入。劳动者在劳动合同解除或者终止前12个月的平均工资低于当地最低工资标准的，按照当地最低工资标准计算。劳动者工作不满12个月的，按照实际工作的月数计算平均工资。",
+            "source_file": "flk-ff8080816f3cbb3c016f40927caf049c.md",
+            "source_type": "legal",
+            "pages": [],
+            "law_id": "flk-ff8080816f3cbb3c016f40927caf049c",
+            "provision_id": "cab2852e19d8c395bc21b8595209a940cf44902c8c0399134996096860d4ac21",
+            "source_url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=284",
+            "region_level": "national",
+            "province": "",
+            "city": "",
+            "unit_kind": "article"
+          }
+        ],
+        "analysis": "远程N方案试算：应发27000元，税额0元，预估到手27000元。 采用参数及服务原文见远程试算卡片；结果不代表解除性质已获认定。",
+        "missing_information": [],
+        "suggestions": [],
+        "tool_results": [
+          {
+            "issue_id": "9a871fb5-29a0-4b84-8fc4-8b2e03b1657b",
+            "task_id": "1888d8f2-c71d-5dfb-bcde-4731869ea4a6",
+            "facts_version": "e3b3ac209facd6f104689839a7ff0cdb42c6b5835e06d6abcb513ab0d9596dd7",
+            "execution_key": "6c8782b0f1adc2a53902fae1e27d1105de05754791ef038563fa8b3702d01d55",
+            "name": "calculate_severance_pay",
+            "tool_call_id": "call_44fff76012ca422aa515b5b5",
+            "result": {
+              "status": "ok",
+              "source": "china-shebao-mcp",
+              "arguments": {
+                "monthlySalary": 9000.0,
+                "workMonths": 36,
+                "type": "N",
+                "avgWage": 10000.0,
+                "taxFreeLimit": 360000.0
+              },
+              "data": {
+                "grossSeverance": 27000.0,
+                "netSeverance": 27000.0,
+                "tax": 0.0,
+                "taxFreeLimit": 360000.0,
+                "canonicalUrl": "https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=3&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000",
+                "type": "N",
+                "nMultiplier": 3.0,
+                "severanceBase": 9000.0,
+                "applicableMonths": 3.0,
+                "isBaseCapped": false,
+                "isYearsCapped": false,
+                "nPay": 27000.0,
+                "plusMonths": 0.0,
+                "plusPay": 0.0,
+                "city": null,
+                "monthlySalary": 9000,
+                "workMonths": 36,
+                "workYears": 3,
+                "localAvgMonthlyWage": 10000,
+                "isTaxExempt": true,
+                "taxableAmount": 0,
+                "taxRate": 0,
+                "quickDeduction": 0
+              },
+              "content": [
+                "### 💼 经济补偿金与裁员赔偿测算（N）\n- **离职前12个月月均工资**：**¥9,000.00 / 月**\n- **工作年限折算**：3 年 0 个月 ➔ **法定 N = 3 个月**（满1年算1个月，6-12个月算1年，不满6个月算0.5个月）\n- **月度补偿基数**：**¥9,000.00**（按实际月均工资计发）\n#### 📊 补偿构成与税费明细：\n1. **法定经济补偿（N部分）**：**¥27,000.00**（¥9,000.00 × 3个月）\n3. **应发补偿总计**：**¥27,000.00**\n4. **免税额度上限**：**¥360,000.00**（按传入的当地税务年度公告额度，不由补偿社平工资或社保缴费上限推算）\n5. **个人所得税**：**¥0.00**（✅ 全额免税）\n### 💰 预估实际到手补偿总额：**¥27,000.00**\n🔗 [在社保薪税通在线查看经济补偿金计算器与城市社平数据](https://www.shebao.org/buchang?from=mcp_agent#salary=9000&years=3&months=0&type=N&noticeSalary=9000&avgWage=10000&taxFreeLimit=360000)\n> 法定依据：《中华人民共和国劳动合同法》第40、47、87条及财税〔2018〕164号文。测算结果仅供参考，实际发放请结合劳动合同、解约协议及当地司法仲裁实践。"
+              ],
+              "minimum_wage": 2500.0,
+              "standard_context": "固定测试标准，不对应真实地区年度",
+              "limitations": [
+                "按用户选择的方案试算，不代表解除性质或应赔方案已经认定。",
+                "地方标准与免税额度由用户提供，未由城市名推算；不处理余天、历史分段及特殊工龄。"
+              ]
+            }
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "retrieve",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "assessment",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "calculate_severance_pay",
+          "status": "succeeded",
+          "attempts": 1
+        },
+        {
+          "kind": "analysis",
+          "status": "succeeded",
+          "attempts": 1
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-07T18:39:48.287745+00:00",
+  "chat_model": "qwen3.8-flash",
+  "embedding_model": "text-embedding-v3",
+  "rerank_model": "qwen3-rerank",
+  "business_database": "labor_business_test",
+  "note": "真实模型、Embedding、Rerank、业务/法律MySQL、Milvus与MCP端到端；仅两个合成样例，不构成法律意见质量验收。"
+}

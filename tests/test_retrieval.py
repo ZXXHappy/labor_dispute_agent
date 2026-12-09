@@ -5,7 +5,7 @@ import httpx
 import pytest
 
 from backend.app.config import Settings
-from backend.app.dependencies import get_analyzer
+from backend.app.dependencies import get_case_service
 from backend.app.exceptions import KnowledgeServiceError
 from backend.app.main import app
 from backend.app.service.rerank import Reranker
@@ -68,10 +68,10 @@ async def test_rerank_timeout_not_configured_and_valid_response(monkeypatch):
 
 
 async def test_milvus_failure_is_503_instead_of_empty_hits(http_client_factory):
-    class FailedAnalyzer:
-        async def run(self, case):
+    class FailedCaseService:
+        async def turn(self, case, *args):
             raise KnowledgeServiceError("sensitive transport detail")
-    app.dependency_overrides[get_analyzer] = lambda: FailedAnalyzer()
+    app.dependency_overrides[get_case_service] = lambda: FailedCaseService()
     try:
         client = await http_client_factory()
         response = (await client.post("/api/analyze", json={"case": "公司解除劳动合同，想知道是否合法"}))

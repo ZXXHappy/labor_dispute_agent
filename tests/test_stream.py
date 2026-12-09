@@ -51,7 +51,7 @@ async def test_progress_precedes_result_and_disconnected_observer_does_not_cance
         events = frames("".join([part async for part in service.stream_events(turn["turn_id"])]))
         starts = [event["data"]["node"] for event in events if event["event"] == "node_start"]
         ends = [event["data"]["node"] for event in events if event["event"] == "node_end"]
-        assert starts == ends == ["understand", "retrieve", "choose_tools", "analyze", "record"]
+        assert starts == ends == ["understand", "prepare_execution", "retrieve", "retrieve_query", "merge_retrieval", "analyze", "analyze_issue", "analyze", "synthesize", "record"]
         assert next(event["data"]["label"] for event in events if event["data"].get("node") == "retrieve") == "检索与重排"
         assert events[-2]["event"] == "result" and events[-1]["event"] == "done"
         stored = await service.get_turn(turn["turn_id"])

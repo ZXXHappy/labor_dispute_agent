@@ -1,5 +1,6 @@
 """Domain-neutral retrieval and calculator eligibility without changing persistence contracts."""
 
+
 import json
 
 import pytest
@@ -11,6 +12,7 @@ from backend.app.model.workflow import TurnUnderstanding
 from backend.app.service.cases import CaseRepository, CaseService
 from tests.test_severance import INPUTS, RemoteStub, SeveranceModel
 from tests.test_tools import ToolModel
+from tests.planning_support import issue_draft
 
 
 class DomainKnowledge:
@@ -50,9 +52,9 @@ class DomainModel(ToolModel):
 
         class Runnable:
             async def ainvoke(self, prompt):
-                return TurnUnderstanding(
+                return TurnUnderstanding(issues=[issue_draft()],
                     fact_updates=owner.facts, question=owner.goal, search_query=owner.goal,
-                    severance_inputs=owner.snapshot, request_severance=False,
+                    calculation_inputs=owner.snapshot, request_severance=False,
                 )
 
         return Runnable()
@@ -84,9 +86,9 @@ async def test_six_domains_retrieve_and_publish_without_severance_parameters(
         assert turn["result"]["missing_information"] == []
         assert turn["result"]["articles"][0]["article_number"] == number
         state = await analyzer.get_conversation(turn["case_id"])
-        assert knowledge.queries == [state["search_query"]]
+        assert knowledge.queries == state["issue_plans"][0]["retrieval_queries"]
         assert "劳动合同解除" not in knowledge.queries[0]
-        assert model.available == ["lookup_law_article"]
+        assert model.available == []
         assert remote.calls == []
         assert (await service.get_turn(turn["turn_id"]))["checkpoint_id"]
         assert (await service.get_case(turn["case_id"])).result == turn["result"]
@@ -116,7 +118,7 @@ async def test_prior_calculator_snapshot_does_not_authorize_unrequested_tool(
         with pytest.raises(ModelOutputError, match="not allowed"):
             await service.turn("改问工资拖欠", first["case_id"], "unrequested")
         assert len(remote.calls) == 1
-        assert model.available == ["lookup_law_article"]
+        assert model.available == []
         assert (await service.get_case(first["case_id"])).result == first["result"]
         assert (await service.get_turn(first["turn_id"]))["checkpoint_id"] == approved
         model.selected_calls = []

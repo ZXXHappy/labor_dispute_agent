@@ -1,3 +1,5 @@
+> 2026-12-08 计算服务更新：已使用 Worker Rights CN 替换 Shebao。本文有关 Shebao HTTP、旧参数模型和工具范围的段落保留为历史学习记录，不是当前实现或部署依据；当前传输、能力、参数、许可和边界见 [Worker Rights CN 接入说明](WORKER_RIGHTS_CN_INTEGRATION.md)。
+>
 > 2026-12-07 第三阶段更新：当前正式架构为 MySQL 业务库 + MySQL 法律父文档库 + Milvus v4；Checkpoint 保留 SQLite。先阅读 [当前系统架构](SYSTEM_ARCHITECTURE.md) 和 [第三阶段报告](KNOWLEDGE_UPGRADE_PHASE3.md)。下文中的旧文件入库、同库 SQLite 业务表及旧来源接口说明属于历史实现，不作为当前部署依据。
 
 # 《劳动合同争议助手》源码学习指南

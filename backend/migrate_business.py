@@ -141,6 +141,9 @@ def source_rows(path):
         ):
             raise ValueError("发现未评估的业务表，停止迁移")
         for table in Base.metadata.sorted_tables:
+            if table.name not in actual:
+                result[table.name] = []
+                continue
             rows = [dict(r) for r in conn.execute(f'SELECT * FROM "{table.name}"')]
             for row in rows:
                 for col in table.c:

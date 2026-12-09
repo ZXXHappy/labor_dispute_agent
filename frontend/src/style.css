@@ -66,3 +66,9 @@ a { color: #176b5b; }
 .node-progress { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 20px; font-size: 14px; color: #667085; }
 .node-progress .complete { color: #176b5b; }
 .pending-jobs { border-top: 1px solid #dce7e1; margin-top: 16px; }
+.attachment-button { margin: 0 0 8px 12px; }
+.attachment-list { list-style: none; padding: 0; margin: 10px 0 18px; font-size: 13px; }
+.attachment-list li { padding: 7px 10px; border: 1px solid #dce7e1; border-radius: 8px; margin: 6px 0; overflow-wrap: anywhere; }
+.attachment-list input { margin-right: 8px; }
+.attachment-list .text-button { margin-left: 10px; }
+.material-source { display: block; color: #667085; line-height: 1.6; overflow-wrap: anywhere; }

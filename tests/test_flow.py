@@ -45,7 +45,7 @@ async def test_api_key_is_required(monkeypatch):
 
 
 
-async def test_one_shot_uses_current_input_without_persisting_history(tmp_path, analyzer_factory):
+async def test_legacy_python_entry_uses_case_service_and_persists_checkpoint(tmp_path, analyzer_factory):
     settings = Settings(api_key="test-key", checkpoint_db_path=tmp_path / "cases.sqlite3")
     from tests.test_workflow import FakeKnowledge
     knowledge = FakeKnowledge()
@@ -70,6 +70,7 @@ async def test_one_shot_uses_current_input_without_persisting_history(tmp_path, 
                 return self.schema.model_validate({
                     "fact_updates": {"解除情况": "公司解除合同", "工作年限": "三年"},
                     "question": "经济补偿",
+                    "issues": [{"issue_type": "termination", "title": "consultation", "basis_facts": [], "retrieval_queries": ["law"], "analysis_goal": "consultation"}],
                     "search_query": "劳动合同解除 工作年限",
                 })
             return self.schema.model_validate({
@@ -90,7 +91,7 @@ async def test_one_shot_uses_current_input_without_persisting_history(tmp_path, 
     assert (await analyzer.get_conversation("not-a-persisted-case")) == {}
     assert result["facts"] == ["解除情况：公司解除合同", "工作年限：三年"]
     with sqlite3.connect(settings.checkpoint_db_path) as connection:
-        assert connection.execute("SELECT count(*) FROM checkpoints").fetchone()[0] == 0
+        assert connection.execute("SELECT count(*) FROM checkpoints").fetchone()[0] > 0
     await analyzer.checkpointer.conn.close()
 
 

@@ -1,5 +1,6 @@
 from dataclasses import dataclass, field
 import os
+import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -16,8 +17,8 @@ class Settings:
     chat_timeout: float = field(default_factory=lambda: float(os.getenv("CHAT_TIMEOUT", "60")))
     embedding_model: str = field(default_factory=lambda: os.getenv("EMBEDDING_MODEL", "text-embedding-v3"))
     embedding_timeout: float = field(default_factory=lambda: float(os.getenv("EMBEDDING_TIMEOUT", "30")))
-    shebao_mcp_url: str = field(default_factory=lambda: os.getenv("SHEBAO_MCP_URL", "https://www.shebao.org/mcp"))
-    shebao_mcp_timeout: float = field(default_factory=lambda: float(os.getenv("SHEBAO_MCP_TIMEOUT", "30")))
+    worker_rights_mcp_command: str = field(default_factory=lambda: os.getenv("WORKER_RIGHTS_MCP_COMMAND", sys.executable))
+    worker_rights_mcp_timeout: float = field(default_factory=lambda: float(os.getenv("WORKER_RIGHTS_MCP_TIMEOUT", "30")))
     
     
     milvus_uri: str = field(default_factory=lambda: os.getenv("MILVUS_URI", "http://127.0.0.1:19530"))
@@ -34,7 +35,12 @@ class Settings:
     rerank_url: str = field(default_factory=lambda: os.getenv("RERANK_URL", ""))
     rerank_timeout: float = field(default_factory=lambda: float(os.getenv("RERANK_TIMEOUT", "10")))
     blocking_io_workers: int = field(default_factory=lambda: int(os.getenv("BLOCKING_IO_WORKERS", "8")))
+    agent_concurrency: int = field(default_factory=lambda: int(os.getenv("AGENT_CONCURRENCY", "4")))
+    agent_max_cycles: int = field(default_factory=lambda: int(os.getenv("AGENT_MAX_CYCLES", "64")))
+    agent_max_tool_calls: int = field(default_factory=lambda: int(os.getenv("AGENT_MAX_TOOL_CALLS", "24")))
+    agent_tool_attempts: int = field(default_factory=lambda: int(os.getenv("AGENT_TOOL_ATTEMPTS", "2")))
     checkpoint_db_path: Path = field(default_factory=lambda: Path(os.getenv("CHECKPOINT_DB_PATH", "./data/cases.sqlite3")))
+    attachment_dir: Path = field(default_factory=lambda: Path(os.getenv("CASE_ATTACHMENT_DIR", "./data/attachments")))
     business_mysql_database: str = field(default_factory=lambda: os.getenv("BUSINESS_MYSQL_DATABASE", "labor_business"))
     business_mysql_user: str = field(default_factory=lambda: os.getenv("BUSINESS_MYSQL_USER", ""))
     business_mysql_password: str = field(repr=False, default_factory=lambda: os.getenv("BUSINESS_MYSQL_PASSWORD", ""))
@@ -49,6 +55,12 @@ class Settings:
     embedding_tpm: int = field(default_factory=lambda: int(os.getenv("EMBEDDING_TPM", "1200000")))
 
     def validate(self) -> None:
+        if not self.worker_rights_mcp_command.strip() or not 0 < self.worker_rights_mcp_timeout <= 120:
+            raise ValueError("WORKER_RIGHTS_MCP_COMMAND 不能为空，WORKER_RIGHTS_MCP_TIMEOUT 必须大于0且不超过120秒")
+        if not 1 <= self.agent_concurrency <= 16 or not 1 <= self.agent_tool_attempts <= 3:
+            raise ValueError("Agent 并发或工具重试配置无效")
+        if not 8 <= self.agent_max_cycles <= 128 or not 1 <= self.agent_max_tool_calls <= 48:
+            raise ValueError("Agent 执行预算无效")
         if not self.api_key:
             raise ValueError("必须设置 DASHSCOPE_API_KEY")
         if not 1 <= self.blocking_io_workers <= 64:

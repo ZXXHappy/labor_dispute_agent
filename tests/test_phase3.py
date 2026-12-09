@@ -1,5 +1,6 @@
 """真实 MySQL 业务事务和 v4 运行接口；不调用付费 Embedding。"""
 
+
 import asyncio
 from dataclasses import replace
 import json
@@ -26,6 +27,7 @@ from backend.app.service.regions import case_region
 from backend.migrate_business import migrate
 from tests.test_case_concurrency import GatedModel
 from tests.test_workflow import FakeKnowledge
+from tests.planning_support import issue_draft
 
 
 @pytest.fixture
@@ -54,6 +56,78 @@ async def mysql_business():
     finally:
         await clear()
         await db.engine.dispose()
+
+
+@pytest.mark.mysql
+async def test_native_business_clarification_checkpoint_restart_and_optional_followup(
+    mysql_business, tmp_path, analyzer_factory, blocking_io,
+):
+    from tests.test_issue_planning import PlanningModel, required_question
+
+    settings, database = mysql_business
+    settings = replace(settings, checkpoint_db_path=tmp_path / "clarification.sqlite3")
+    analyzer = await analyzer_factory(settings, FakeKnowledge())
+    analyzer.model = PlanningModel()
+    analyzer.model.outputs["需要确认解除理由"] = {"required_questions": [required_question()]}
+    service = CaseService(CaseRepository(database), analyzer, blocking_io)
+    first = await service.turn("需要确认解除理由", request_id="native-pause")
+    assert first["status"] == "waiting_input"
+    async with database.session() as session:
+        commit = await session.get(CaseCommitRecord, first["case_id"])
+        assert commit.checkpoint_id is None  # 追问不发布最终分析。
+    await analyzer.checkpointer.conn.close()
+    restored = await analyzer_factory(settings, FakeKnowledge())
+    restored.model = PlanningModel()
+    resumed = CaseService(CaseRepository(database), restored, blocking_io)
+    await resumed.repository.recover_incomplete_turns()
+    assert (await resumed.get_turn(first["turn_id"]))["status"] == "waiting_input"
+    assert await resumed.turn("需要确认解除理由", request_id="native-pause") == first
+    token = first["pending_clarification"]["clarification_id"]
+    final = await resumed.turn("已经补充解除理由", first["case_id"], "native-answer", token)
+    assert final["status"] == "succeeded"
+    assert len((await resumed.get_case(first["case_id"])).messages) == 4
+    followup = await resumed.turn("继续咨询程序", first["case_id"], "native-optional")
+    assert followup["status"] == "succeeded"
+    assert (await resumed.get_case(first["case_id"])).pending_clarification is None
+
+
+@pytest.mark.mysql
+async def test_native_tool_receipt_crash_restart_and_recovery_idempotence(mysql_business, tmp_path, analyzer_factory, blocking_io):
+    from sqlalchemy import select
+    from backend.app.model.case import TurnRecord
+    from tests.test_agent_execution import ExecutionModel
+    from tests.test_severance import RemoteStub
+
+    settings, database = mysql_business
+    settings = replace(settings, checkpoint_db_path=tmp_path / "tool-recovery.sqlite3")
+    remote = RemoteStub()
+    analyzer = await analyzer_factory(settings, FakeKnowledge(), remote)
+    issues = [issue_draft("补偿", calculation_requirements=["calculate_severance_pay"])]
+    analyzer.model = ExecutionModel(issues, calculate=True)
+    service = CaseService(CaseRepository(database), analyzer, blocking_io)
+    save = service.repository.save_tool_receipt
+    async def save_then_crash(turn_id, key, status, result=None):
+        await save(turn_id, key, status, result)
+        if status == "finished":
+            raise RuntimeError("simulate process loss after durable receipt")
+    service.repository.save_tool_receipt = save_then_crash
+    with pytest.raises(RuntimeError):
+        await service.turn("按明确的N假设试算", request_id="native-tool-crash")
+    async with database.session() as session:
+        record = await session.scalar(select(TurnRecord).where(TurnRecord.request_id == "native-tool-crash"))
+        turn_id = record.turn_id
+    await analyzer.checkpointer.conn.close()
+    restored = await analyzer_factory(settings, FakeKnowledge(), remote)
+    restored.model = ExecutionModel(issues, calculate=True)
+    recovered_service = CaseService(CaseRepository(database), restored, blocking_io)
+    await recovered_service.repository.recover_incomplete_turns()
+    recovered = await recovered_service.resume_turn(turn_id, "native-recovery-once")
+    assert recovered["status"] == "succeeded" and len(remote.calls) == 1
+    assert not restored.model.assessments or all(row["stage"] == "analysis" for row in restored.model.assessments)
+    assert await recovered_service.resume_turn(turn_id, "native-recovery-once") == recovered
+    events = [event async for event in recovered_service.stream_events(turn_id)]
+    assert not any('_tool_receipt' in event or '_recovery' in event for event in events)
+    assert any('event: result' in event for event in events)
 
 
 @pytest.mark.mysql
@@ -144,7 +218,7 @@ async def test_business_migration_repeat_is_full_content_identical(
     second = json.loads((tmp_path / "audit2.json").read_text("utf-8"))
     assert first["tables"] == second["tables"]
     async with db.engine.connect() as conn:
-        assert len((await conn.execute(text("SHOW TABLES"))).all()) == 4
+        assert len((await conn.execute(text("SHOW TABLES"))).all()) == 5
 
 
 def test_region_is_from_work_facts_and_conflicts_never_guess():
@@ -177,7 +251,7 @@ async def test_conflicting_case_region_uses_existing_followup_without_local_law(
     analyzer = await analyzer_factory(Settings(api_key="test", checkpoint_db_path=tmp_path / "checkpoint.sqlite3"), kb)
     analyzer.model = GatedModel()
     async def understanding(*args, **kwargs):
-        return TurnUnderstanding(fact_updates={"工作地点": "深圳", "劳动合同履行地": "广州"},
+        return TurnUnderstanding(issues=[issue_draft()], fact_updates={"工作地点": "深圳", "劳动合同履行地": "广州"},
                                  question="工资", search_query="拖欠工资")
     analyzer._understand_turn = understanding
     state = await analyzer.run_turn("conflicting", "工作及履行地点存在冲突")
